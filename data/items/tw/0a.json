@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T05:11:49.502Z",
+  "generatedAt": "2026-11-28T13:35:20.012Z",
   "items": [
     {
       "id": "eKDd4unR8Yg",
@@ -4431,6 +4431,53 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-26T23:49:54.532Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315735142127",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC0hS8ZGEcMeHgrmQlYkeZqg",
+      "channelName": "ミミmiiimiii Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【3+3】11/28 摸摸魚 等非常好同事回嘎｜ミミ",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0hS8ZGEcMeHgrmQlYkeZqg",
+          "name": "ミミmiiimiii Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 29,
+      "source": "api",
+      "addedAt": "2026-11-28T13:35:20.012Z",
+      "updatedAt": "2026-11-28T13:35:20.012Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T05:11:49.502Z",
+  "generatedAt": "2026-11-28T13:35:20.012Z",
   "items": [
     {
       "id": "laSJQjHKKl0",
@@ -4205,6 +4205,53 @@
       "source": "api",
       "addedAt": "2026-11-27T14:18:38.980Z",
       "updatedAt": "2026-11-27T14:18:38.980Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316409159018",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC_wYNJH1klwYc401dXdjO7w",
+      "channelName": "Invidia 伊薇狄亞 Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【11.28】打打打 ｜伊薇狄亞｜!DC !愛你 !想吃 !洗拔辣 !道歉 !抽 !UID !我有多大",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_wYNJH1klwYc401dXdjO7w",
+          "name": "Invidia 伊薇狄亞 Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 13,
+      "source": "api",
+      "addedAt": "2026-11-28T13:35:20.012Z",
+      "updatedAt": "2026-11-28T13:35:20.012Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T05:11:49.502Z",
+  "generatedAt": "2026-11-28T13:35:20.012Z",
   "items": [
     {
       "id": "15tH25OZ8gc",
@@ -3936,6 +3936,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:19.448Z",
       "updatedAt": "2026-11-27T23:15:31.872Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316773072497",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC0wPgYCiEaP61-B4AYYqREA",
+      "channelName": "艾洛克Irroc",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【Irroc艾洛克】【瓦】瓦瓦人 FT.  @hueiyueh0526 @nichiitenai @irrocouo @autumnal713 @yaka486",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0wPgYCiEaP61-B4AYYqREA",
+          "name": "艾洛克Irroc",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 5,
+      "source": "api",
+      "addedAt": "2026-11-28T13:35:20.012Z",
+      "updatedAt": "2026-11-28T13:35:20.012Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

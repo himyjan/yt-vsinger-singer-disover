@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T05:11:49.502Z",
+  "generatedAt": "2026-11-28T13:35:20.012Z",
   "items": [
     {
       "id": "_DETkWcliK0",
@@ -3832,6 +3832,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
       "updatedAt": "2026-11-02T12:03:06.070Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316784971506",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC_rnV2ssyjcjaCmSYjr8jlg",
+      "channelName": "楓糖渺 / 𝘔𝘦𝘱𝘶𝘳𝘶 𝘔𝘺𝘰 𝘊𝘩.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "ʚ Placid Plastic Duck Simulator  ɞ 忘記改標題ㄌ  歡迎陪渺渺一起同步視聽 .ᐟ.ᐟ丨☆聖誕節限定轉輪開轉☆丨指令 !布丁 !排單 !作品集 !dc",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_rnV2ssyjcjaCmSYjr8jlg",
+          "name": "楓糖渺 / 𝘔𝘦𝘱𝘶𝘳𝘶 𝘔𝘺𝘰 𝘊𝘩.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 3,
+      "source": "api",
+      "addedAt": "2026-11-28T13:35:20.012Z",
+      "updatedAt": "2026-11-28T13:35:20.012Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
