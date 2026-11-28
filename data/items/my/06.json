@@ -1,7 +1,60 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:15:59.180Z",
+  "generatedAt": "2026-11-28T21:54:45.003Z",
   "items": [
+    {
+      "id": "316410045418",
+      "platform": "twitch",
+      "url": "https://twitch.tv/asahiten",
+      "type": "live",
+      "channelId": "UC_uonkL8p4djiInZ2zPN0LQ",
+      "channelName": "Asahiten",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Feeling a lil violent | Overwatch 2 & League of Legends",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asahiten-640x360.jpg",
+      "publishedAt": "2026-11-28T18:31:41Z",
+      "scheduledStart": "2026-11-28T18:31:41Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_uonkL8p4djiInZ2zPN0LQ",
+          "name": "Asahiten",
+          "kind": "virtual",
+          "region": "my"
+        },
+        {
+          "channelId": null,
+          "name": "League of Legends",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 12,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T21:34:55.519Z",
+      "updatedAt": "2026-11-28T21:34:55.519Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316383701737",
       "platform": "twitch",
@@ -23,9 +76,9 @@
       "publishedAt": "2026-11-28T13:03:58Z",
       "scheduledStart": "2026-11-28T13:03:58Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-28T21:34:59.872Z",
+      "duration": 30661,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -45,7 +98,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T13:55:01.462Z",
-      "updatedAt": "2026-11-28T13:55:01.462Z",
+      "updatedAt": "2026-11-28T21:34:59.872Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -607,7 +660,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
-      "updatedAt": "2026-11-28T13:55:12.316Z",
+      "updatedAt": "2026-11-28T21:34:50.368Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -654,7 +707,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.693Z",
-      "updatedAt": "2026-11-28T04:54:08.843Z",
+      "updatedAt": "2026-11-28T21:34:59.872Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

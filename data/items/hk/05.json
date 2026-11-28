@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:15:59.180Z",
+  "generatedAt": "2026-11-28T21:54:45.003Z",
   "items": [
+    {
+      "id": "fetx6ie_AzI",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC2OOWNzhtODpvvSHuqj5O_A",
+      "channelName": "Makoto / 虚言まこと ch.",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【暈暈電波症候群】暈暈暈暈暈暈～？ EP.6【虚言まこと】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-28T21:35:03.788Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-28T21:35:03.788Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC2OOWNzhtODpvvSHuqj5O_A",
+          "name": "Makoto / 虚言まこと ch.",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:07.486Z",
+      "updatedAt": "2026-11-28T21:35:03.788Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316356113384",
       "platform": "twitch",
@@ -23,9 +70,9 @@
       "publishedAt": "2026-11-28T12:02:24Z",
       "scheduledStart": "2026-11-28T12:02:24Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-28T21:34:59.872Z",
+      "duration": 34355,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -45,7 +92,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T13:55:01.462Z",
-      "updatedAt": "2026-11-28T13:55:01.462Z",
+      "updatedAt": "2026-11-28T21:34:59.872Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -929,7 +976,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:17.489Z",
-      "updatedAt": "2026-11-28T13:55:15.729Z",
+      "updatedAt": "2026-11-28T21:34:59.020Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -977,53 +1024,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
       "updatedAt": "2026-11-02T11:59:31.129Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "fetx6ie_AzI",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC2OOWNzhtODpvvSHuqj5O_A",
-      "channelName": "Makoto / 虚言まこと ch.",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【暈暈電波症候群】暈暈暈暈暈暈～？ EP.6【虚言まこと】",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC2OOWNzhtODpvvSHuqj5O_A",
-          "name": "Makoto / 虚言まこと ch.",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-28T13:55:07.486Z",
-      "updatedAt": "2026-11-28T13:55:07.486Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1117,7 +1117,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-11-28T13:55:01.462Z",
+      "updatedAt": "2026-11-28T21:34:59.872Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1164,7 +1164,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-11-28T13:55:15.729Z",
+      "updatedAt": "2026-11-28T21:34:59.020Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1276,7 +1276,7 @@
       ],
       "isAi": false,
       "variant": "vtuber",
-      "title": "艾麟·史達斯《Time City 2.0 「80's Retro」(GTARP)》Day 1 -大鄉里出城 #hkvtuber  #粵語 #GTAV #gtarp #timecity",
+      "title": "盧凱諾《Time City 2.0 「80's Retro」(GTARP)》Day 1 -大鄉里出城 #hkvtuber  #粵語 #GTAV #gtarp #timecity",
       "description": null,
       "thumbnail": null,
       "publishedAt": null,
@@ -1305,7 +1305,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T13:55:07.486Z",
-      "updatedAt": "2026-11-28T13:55:07.486Z",
+      "updatedAt": "2026-11-28T21:35:03.788Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1352,7 +1352,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T18:28:42.047Z",
-      "updatedAt": "2026-11-28T13:55:10.674Z",
+      "updatedAt": "2026-11-28T21:34:58.143Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

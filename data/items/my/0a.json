@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:15:59.180Z",
+  "generatedAt": "2026-11-28T21:54:45.003Z",
   "items": [
+    {
+      "id": "316357871848",
+      "platform": "twitch",
+      "url": "https://twitch.tv/soutatechiro",
+      "type": "live",
+      "channelId": "UCn97bewNiS9iobGAUP19HZQ",
+      "channelName": "Souta Techiro [VTBN]",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "[EN-MY] SHORT BROADCAST | VUPECHAT",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_soutatechiro-640x360.jpg",
+      "publishedAt": "2026-11-28T21:09:27Z",
+      "scheduledStart": "2026-11-28T21:09:27Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCn97bewNiS9iobGAUP19HZQ",
+          "name": "Souta Techiro [VTBN]",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T21:34:59.020Z",
+      "updatedAt": "2026-11-28T21:34:59.020Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316409155946",
       "platform": "twitch",
@@ -23,9 +70,9 @@
       "publishedAt": "2026-11-28T13:00:38Z",
       "scheduledStart": "2026-11-28T13:00:38Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-28T21:35:01.256Z",
+      "duration": 30863,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -45,7 +92,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T13:55:04.953Z",
-      "updatedAt": "2026-11-28T13:55:04.953Z",
+      "updatedAt": "2026-11-28T21:35:01.256Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -303,7 +350,7 @@
       "publishedAt": null,
       "scheduledStart": "2027-05-14T13:00:00.000Z",
       "actualStart": null,
-      "isMember": false,
+      "isMember": null,
       "actualEnd": null,
       "duration": null,
       "status": "upcoming",
@@ -326,7 +373,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:33.129Z",
-      "updatedAt": "2026-11-02T11:59:30.570Z",
+      "updatedAt": "2026-11-28T21:34:58.143Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -397,7 +444,7 @@
       "publishedAt": null,
       "scheduledStart": "2027-06-01T15:00:00.000Z",
       "actualStart": null,
-      "isMember": false,
+      "isMember": null,
       "actualEnd": null,
       "duration": null,
       "status": "upcoming",
@@ -420,7 +467,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-02T11:59:27.393Z",
+      "updatedAt": "2026-11-28T21:34:59.020Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

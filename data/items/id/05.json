@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:15:59.180Z",
+  "generatedAt": "2026-11-28T21:54:45.003Z",
   "items": [
+    {
+      "id": "5TPyZip0p30",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCgwGK0-6q1PdLBEoE5rUylg",
+      "channelName": "RainKeyy【VORAX】",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "✦【KARAOKE STREAM】✦ LIVE MUSIC MALAM MINGGU ✦ DUAL STREAM ✦",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-28T21:34:55.519Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-28T21:34:55.519Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCgwGK0-6q1PdLBEoE5rUylg",
+          "name": "RainKeyy【VORAX】",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:54:57.700Z",
+      "updatedAt": "2026-11-28T21:34:55.519Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316407881194",
       "platform": "twitch",
@@ -23,9 +70,9 @@
       "publishedAt": "2026-11-28T07:28:08Z",
       "scheduledStart": "2026-11-28T07:28:08Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-28T21:34:59.872Z",
+      "duration": 50811,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -45,7 +92,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T13:55:01.462Z",
-      "updatedAt": "2026-11-28T13:55:01.462Z",
+      "updatedAt": "2026-11-28T21:34:59.872Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -517,53 +564,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "5TPyZip0p30",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCgwGK0-6q1PdLBEoE5rUylg",
-      "channelName": "RainKeyy【VORAX】",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "unknown",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "unknown",
-      "title": "✦【KARAOKE STREAM】✦ LIVE MUSIC MALAM MINGGU ✦ DUAL STREAM ✦",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCgwGK0-6q1PdLBEoE5rUylg",
-          "name": "RainKeyy【VORAX】",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-28T13:54:57.700Z",
-      "updatedAt": "2026-11-28T13:54:57.700Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "BEbAnvu_4kw",
       "platform": "youtube",
       "type": "live",
@@ -606,7 +606,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-28T13:55:10.674Z",
+      "updatedAt": "2026-11-28T21:34:58.143Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -794,7 +794,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-11-28T13:55:07.486Z",
+      "updatedAt": "2026-11-28T21:35:03.788Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -841,7 +841,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-11-28T13:55:04.953Z",
+      "updatedAt": "2026-11-28T21:35:01.256Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

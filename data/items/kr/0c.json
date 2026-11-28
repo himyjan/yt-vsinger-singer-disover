@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:15:59.180Z",
+  "generatedAt": "2026-11-28T21:54:45.003Z",
   "items": [
+    {
+      "id": "321347550430",
+      "platform": "twitch",
+      "url": "https://twitch.tv/sanasunako",
+      "type": "live",
+      "channelId": "UCsuuYbtolt3bUdRJEQ5EOsQ",
+      "channelName": "Sana Sunako",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "unknown",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "🌊Chat picks the difficulty RE4R Run! Ya girl got this for her husband!🌊 18+〖VTUBER〗 | !clip !merch !tip",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sanasunako-640x360.jpg",
+      "publishedAt": "2026-11-28T15:56:12Z",
+      "scheduledStart": "2026-11-28T15:56:12Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCsuuYbtolt3bUdRJEQ5EOsQ",
+          "name": "Sana Sunako",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 15,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T21:34:55.519Z",
+      "updatedAt": "2026-11-28T21:34:55.519Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "315723789934",
       "platform": "twitch",
@@ -23,9 +70,9 @@
       "publishedAt": "2026-11-28T13:34:43Z",
       "scheduledStart": "2026-11-28T13:34:43Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-28T21:34:59.872Z",
+      "duration": 28816,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -45,7 +92,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T13:55:01.462Z",
-      "updatedAt": "2026-11-28T13:55:01.462Z",
+      "updatedAt": "2026-11-28T21:34:59.872Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

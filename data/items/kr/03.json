@@ -1,7 +1,60 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:15:59.180Z",
+  "generatedAt": "2026-11-28T21:54:45.003Z",
   "items": [
+    {
+      "id": "319409775975",
+      "platform": "twitch",
+      "url": "https://twitch.tv/ayaneska",
+      "type": "live",
+      "channelId": "UCnKj0cysJoXGUOfhQQ1LlQA",
+      "channelName": "ayaneska 🐏🫧",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "female",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "we're finally back to this (*ˊᗜˋ*) | with @chocoboccobow",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ayaneska-640x360.jpg",
+      "publishedAt": "2026-11-28T18:48:44Z",
+      "scheduledStart": "2026-11-28T18:48:44Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCnKj0cysJoXGUOfhQQ1LlQA",
+          "name": "ayaneska 🐏🫧",
+          "kind": "virtual",
+          "region": "kr"
+        },
+        {
+          "channelId": null,
+          "name": "@chocoboccobow",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 12,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T21:34:50.368Z",
+      "updatedAt": "2026-11-28T21:34:50.368Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "318491772260",
       "platform": "twitch",
@@ -278,7 +331,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.228Z",
-      "updatedAt": "2026-11-28T13:55:01.462Z",
+      "updatedAt": "2026-11-28T21:34:59.872Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:15:59.180Z",
+  "generatedAt": "2026-11-28T21:54:45.003Z",
   "items": [
     {
       "id": "rVL5-QTY32o",
@@ -748,7 +748,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-11-28T13:55:12.316Z",
+      "updatedAt": "2026-11-28T21:34:50.368Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -795,7 +795,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-11-28T13:55:10.674Z",
+      "updatedAt": "2026-11-28T21:34:58.143Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -842,7 +842,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:17.489Z",
-      "updatedAt": "2026-11-28T13:55:15.729Z",
+      "updatedAt": "2026-11-28T21:34:59.020Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -890,6 +890,53 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-02T11:59:31.129Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "oeaaWpuGJdg",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCweHXTXCAayLzqkMgz4cg3Q",
+      "channelName": "【井上エンタ】Inoueenta ch.",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【井上エンタ】無定向雜題(一時間限定)",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCweHXTXCAayLzqkMgz4cg3Q",
+          "name": "【井上エンタ】Inoueenta ch.",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T21:34:50.368Z",
+      "updatedAt": "2026-11-28T21:34:50.368Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

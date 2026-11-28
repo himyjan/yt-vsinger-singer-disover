@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:15:59.180Z",
+  "generatedAt": "2026-11-28T21:54:45.003Z",
   "items": [
     {
       "id": "g4jHwGYSBS0",
@@ -332,6 +332,194 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "hhWtCtCDlTs",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCmjY9GWkKeCC48dOn9msptA",
+      "channelName": "角神莫 Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【角神莫】國際絕伊甸",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-28T21:35:03.788Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-28T21:35:03.788Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCmjY9GWkKeCC48dOn9msptA",
+          "name": "角神莫 Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-27T04:48:36.197Z",
+      "updatedAt": "2026-11-28T21:35:03.788Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "mVDeE3rmXW4",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCV-DfkzGmpUJU8cf9rnyo_Q",
+      "channelName": "璃鈴・すず乃 RirinSuzuno",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【麥塊】  w/まきなちゃん 🎐  【マイクラ】 w/まきなちゃん【璃鈴．すず乃】#ASTARTE #Astarte2",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-28T21:35:03.788Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-28T21:35:03.788Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCV-DfkzGmpUJU8cf9rnyo_Q",
+          "name": "璃鈴・すず乃 RirinSuzuno",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:07.486Z",
+      "updatedAt": "2026-11-28T21:35:03.788Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315724132334",
+      "platform": "twitch",
+      "url": "https://twitch.tv/q20781",
+      "type": "live",
+      "channelId": "UCN6BUpbIMvS1bvk1MKx2XFQ",
+      "channelName": "阿宏遊戲實況 hong's Game Channel",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【 藍色星原：旅謠 】 Azur Promilia  新手 菜鳥 vtuber 台v 台灣vtuber 【 2026/11/29 】",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_q20781-640x360.jpg",
+      "publishedAt": "2026-11-28T15:41:36Z",
+      "scheduledStart": "2026-11-28T15:41:36Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCN6BUpbIMvS1bvk1MKx2XFQ",
+          "name": "阿宏遊戲實況 hong's Game Channel",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 5,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T21:35:03.788Z",
+      "updatedAt": "2026-11-28T21:35:03.788Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316384219753",
+      "platform": "twitch",
+      "url": "https://twitch.tv/characat_vtuber",
+      "type": "live",
+      "channelId": "UCQZG4cTJKFPbA_hgb0Fc20Q",
+      "channelName": "小貓查拉",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "明天要上班是時候睡覺了[睡覺台]🩷｜歡迎初見",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_characat_vtuber-640x360.jpg",
+      "publishedAt": "2026-11-28T15:13:29Z",
+      "scheduledStart": "2026-11-28T15:13:29Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCQZG4cTJKFPbA_hgb0Fc20Q",
+          "name": "小貓查拉",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 3,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T21:34:59.020Z",
+      "updatedAt": "2026-11-28T21:34:59.020Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "949ecZy3tmY",
       "platform": "youtube",
       "type": "live",
@@ -399,9 +587,9 @@
       "publishedAt": "2026-11-28T13:41:37Z",
       "scheduledStart": "2026-11-28T13:41:37Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-28T21:35:03.788Z",
+      "duration": 28406,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -421,7 +609,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T13:55:07.486Z",
-      "updatedAt": "2026-11-28T13:55:07.486Z",
+      "updatedAt": "2026-11-28T21:35:03.788Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -446,9 +634,9 @@
       "publishedAt": "2026-11-28T11:27:59Z",
       "scheduledStart": "2026-11-28T11:27:59Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-28T21:34:58.999Z",
+      "duration": 36419,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -468,7 +656,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T13:55:13.893Z",
-      "updatedAt": "2026-11-28T13:55:13.893Z",
+      "updatedAt": "2026-11-28T21:34:58.999Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3841,7 +4029,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-28T13:55:15.729Z",
+      "updatedAt": "2026-11-28T21:34:59.020Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3888,7 +4076,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-11-28T13:55:12.316Z",
+      "updatedAt": "2026-11-28T21:34:50.368Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3935,7 +4123,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-11-28T13:55:07.486Z",
+      "updatedAt": "2026-11-28T21:35:03.788Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4029,7 +4217,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-24T05:10:16.208Z",
-      "updatedAt": "2026-11-28T13:54:57.700Z",
+      "updatedAt": "2026-11-28T21:34:55.519Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4076,7 +4264,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-24T09:06:25.613Z",
-      "updatedAt": "2026-11-28T13:55:01.462Z",
+      "updatedAt": "2026-11-28T21:34:59.872Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4170,7 +4358,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-11-28T13:55:12.316Z",
+      "updatedAt": "2026-11-28T21:34:50.368Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4405,7 +4593,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.117Z",
-      "updatedAt": "2026-11-28T13:55:12.316Z",
+      "updatedAt": "2026-11-28T21:34:50.368Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4461,7 +4649,7 @@
       "platform": "youtube",
       "type": "live",
       "channelId": "UC_YhXTq9Ss_HH7Nj1B90r-Q",
-      "channelName": "詠血ノアNoa",
+      "channelName": "詠血諾啊Noa",
       "channelKind": "virtual",
       "region": "tw",
       "gender": "unknown",
@@ -4476,7 +4664,7 @@
       "publishedAt": null,
       "scheduledStart": "2027-02-25T03:00:00.000Z",
       "actualStart": null,
-      "isMember": false,
+      "isMember": null,
       "actualEnd": null,
       "duration": null,
       "status": "upcoming",
@@ -4487,7 +4675,7 @@
       "collaborators": [
         {
           "channelId": "UC_YhXTq9Ss_HH7Nj1B90r-Q",
-          "name": "詠血ノアNoa",
+          "name": "詠血諾啊Noa",
           "kind": "virtual",
           "region": "tw"
         }
@@ -4499,7 +4687,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-11-02T11:59:32.996Z",
+      "updatedAt": "2026-11-28T21:34:50.368Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4640,7 +4828,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:17.489Z",
-      "updatedAt": "2026-11-28T04:53:59.935Z",
+      "updatedAt": "2026-11-28T21:34:59.020Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4828,7 +5016,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:17.489Z",
-      "updatedAt": "2026-11-28T13:55:15.729Z",
+      "updatedAt": "2026-11-28T21:34:59.020Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5016,7 +5204,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-11-28T13:55:07.486Z",
+      "updatedAt": "2026-11-28T21:35:03.788Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5064,53 +5252,6 @@
       "source": "api",
       "addedAt": "2026-11-28T04:53:59.935Z",
       "updatedAt": "2026-11-28T04:53:59.935Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "hhWtCtCDlTs",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCmjY9GWkKeCC48dOn9msptA",
-      "channelName": "角神莫 Ch.",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "male",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "【角神莫】國際絕伊甸",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCmjY9GWkKeCC48dOn9msptA",
-          "name": "角神莫 Ch.",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-27T04:48:36.197Z",
-      "updatedAt": "2026-11-28T13:55:07.486Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5251,7 +5392,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-11-28T13:55:10.674Z",
+      "updatedAt": "2026-11-28T21:34:58.143Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5303,53 +5444,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "mVDeE3rmXW4",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCV-DfkzGmpUJU8cf9rnyo_Q",
-      "channelName": "璃鈴・すず乃 RirinSuzuno",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "unknown",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【麥塊】  w/まきなちゃん 🎐  【マイクラ】 w/まきなちゃん【璃鈴．すず乃】#ASTARTE #Astarte2",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": true,
-      "collaborators": [
-        {
-          "channelId": "UCV-DfkzGmpUJU8cf9rnyo_Q",
-          "name": "璃鈴・すず乃 RirinSuzuno",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-28T13:55:07.486Z",
-      "updatedAt": "2026-11-28T13:55:07.486Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "Npb3gUnq2R4",
       "platform": "youtube",
       "type": "live",
@@ -5392,7 +5486,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-11-28T13:55:12.316Z",
+      "updatedAt": "2026-11-28T21:34:50.368Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5533,7 +5627,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.117Z",
-      "updatedAt": "2026-11-28T13:55:07.486Z",
+      "updatedAt": "2026-11-28T21:35:03.788Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5674,7 +5768,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-11-28T13:54:57.700Z",
+      "updatedAt": "2026-11-28T21:34:55.519Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5721,7 +5815,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-11-28T13:54:57.700Z",
+      "updatedAt": "2026-11-28T21:34:55.519Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5909,7 +6003,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-11-28T13:55:15.729Z",
+      "updatedAt": "2026-11-28T21:34:59.020Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6144,7 +6238,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-28T13:54:57.700Z",
+      "updatedAt": "2026-11-28T21:34:55.519Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:15:59.180Z",
+  "generatedAt": "2026-11-28T21:54:45.003Z",
   "items": [
     {
       "id": "CCnU3p-PcY0",
@@ -144,6 +144,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "zHlPvpU7El4",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCFxjEIUsDYLUeIlc_8oMtIg",
+      "channelName": "神霧冰封ch.【HKvtuber】",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【DAVE THE DIVER 叢林DLC 】今次探索叢林湖泊,班喬轉行要開燒烤店?! ||#冰封Live",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-28T21:35:03.788Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-28T21:35:03.788Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCFxjEIUsDYLUeIlc_8oMtIg",
+          "name": "神霧冰封ch.【HKvtuber】",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-27T14:44:02.595Z",
+      "updatedAt": "2026-11-28T21:35:03.788Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315735297391",
       "platform": "twitch",
       "url": "https://twitch.tv/solusorphe",
@@ -164,9 +211,9 @@
       "publishedAt": "2026-11-28T12:29:18Z",
       "scheduledStart": "2026-11-28T12:29:18Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-28T21:35:03.788Z",
+      "duration": 32745,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T13:55:07.486Z",
-      "updatedAt": "2026-11-28T13:55:07.486Z",
+      "updatedAt": "2026-11-28T21:35:03.788Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -983,7 +1030,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-11-28T13:54:57.700Z",
+      "updatedAt": "2026-11-28T21:34:55.519Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1077,7 +1124,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-28T13:55:10.674Z",
+      "updatedAt": "2026-11-28T21:34:58.143Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1266,53 +1313,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
       "updatedAt": "2026-11-02T11:59:32.996Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "zHlPvpU7El4",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCFxjEIUsDYLUeIlc_8oMtIg",
-      "channelName": "神霧冰封ch.【HKvtuber】",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【DAVE THE DIVER 叢林DLC 】今次探索叢林湖泊,班喬轉行要開燒烤店?! ||#冰封Live",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCFxjEIUsDYLUeIlc_8oMtIg",
-          "name": "神霧冰封ch.【HKvtuber】",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-27T14:44:02.595Z",
-      "updatedAt": "2026-11-28T04:54:08.052Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

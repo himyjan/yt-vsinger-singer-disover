@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T20:13:55.134Z",
+  "generatedAt": "2026-11-28T21:54:45.003Z",
   "counts": {
     "channels": 75809,
     "channelsVirtual": 75771,
     "channelsReal": 38,
     "channelsSinging": 13005,
-    "items": 19606,
-    "itemsLive": 1331,
-    "itemsUpcoming": 3900,
+    "items": 20621,
+    "itemsLive": 1187,
+    "itemsUpcoming": 3949,
     "itemsVideo": 0,
     "itemsPlaylist": 922,
     "itemsCover": 0,
-    "itemsMv": 8,
+    "itemsMv": 9,
     "itemsOriginal": 1
   },
   "regions": [
@@ -21,70 +21,70 @@
       "label": "Japan",
       "badge": "🇯🇵",
       "channels": 11992,
-      "items": 17020
+      "items": 25862
     },
     {
       "code": "cn",
       "label": "China",
       "badge": "🇨🇳",
       "channels": 8762,
-      "items": 152
+      "items": 229
     },
     {
       "code": "tw",
       "label": "Taiwan",
       "badge": "🇹🇼",
       "channels": 4316,
-      "items": 4026
+      "items": 6092
     },
     {
       "code": "hk",
       "label": "Hong Kong",
       "badge": "🇭🇰",
       "channels": 709,
-      "items": 736
+      "items": 1111
     },
     {
       "code": "kr",
       "label": "Korea",
       "badge": "🇰🇷",
       "channels": 414,
-      "items": 114
+      "items": 177
     },
     {
       "code": "en",
       "label": "English",
       "badge": "🌐",
       "channels": 39155,
-      "items": 10808
+      "items": 16899
     },
     {
       "code": "id",
       "label": "Indonesia",
       "badge": "🇮🇩",
       "channels": 1130,
-      "items": 660
+      "items": 1005
     },
     {
       "code": "my",
       "label": "Malaysia",
       "badge": "🇲🇾",
       "channels": 618,
-      "items": 319
+      "items": 490
     },
     {
       "code": "sea",
       "label": "SEA",
       "badge": "🌏",
       "channels": 2044,
-      "items": 1014
+      "items": 1581
     },
     {
       "code": "unknown",
       "label": "Unknown",
       "badge": "❔",
       "channels": 6669,
-      "items": 3143
+      "items": 5167
     }
   ],
   "quota": {

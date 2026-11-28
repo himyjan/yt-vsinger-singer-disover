@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:15:59.180Z",
+  "generatedAt": "2026-11-28T21:54:45.003Z",
   "items": [
+    {
+      "id": "bamB0Ma9lWk",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCBQi4hldyh7jrIU07hL_EbQ",
+      "channelName": "MaewBaew",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[🔴Live] MingYue | EP.13 | ไป๋หู่ | MaewBaew Vtuber |",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-28T21:34:59.020Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-28T21:34:59.020Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCBQi4hldyh7jrIU07hL_EbQ",
+          "name": "MaewBaew",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:15.729Z",
+      "updatedAt": "2026-11-28T21:34:59.020Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316383835113",
       "platform": "twitch",
@@ -23,9 +70,9 @@
       "publishedAt": "2026-11-28T13:32:43Z",
       "scheduledStart": "2026-11-28T13:32:43Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-28T21:34:58.143Z",
+      "duration": 28935,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -45,7 +92,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T13:55:10.674Z",
-      "updatedAt": "2026-11-28T13:55:10.674Z",
+      "updatedAt": "2026-11-28T21:34:58.143Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -70,9 +117,9 @@
       "publishedAt": "2026-11-28T07:38:13Z",
       "scheduledStart": "2026-11-28T07:38:13Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-28T21:34:50.368Z",
+      "duration": 50197,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -92,7 +139,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T13:55:12.316Z",
-      "updatedAt": "2026-11-28T13:55:12.316Z",
+      "updatedAt": "2026-11-28T21:34:50.368Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1134,53 +1181,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "bamB0Ma9lWk",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCBQi4hldyh7jrIU07hL_EbQ",
-      "channelName": "MaewBaew",
-      "channelKind": "virtual",
-      "region": "sea",
-      "gender": "unknown",
-      "languages": [
-        "en"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "[🔴Live] MingYue | EP.13 | ไป๋หู่ | MaewBaew Vtuber |",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCBQi4hldyh7jrIU07hL_EbQ",
-          "name": "MaewBaew",
-          "kind": "virtual",
-          "region": "sea"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-28T13:55:15.729Z",
-      "updatedAt": "2026-11-28T13:55:15.729Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "MtYJSkrwILw",
       "platform": "youtube",
       "type": "live",
@@ -1270,7 +1270,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-11-28T04:54:08.843Z",
+      "updatedAt": "2026-11-28T21:34:59.872Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:15:59.180Z",
+  "generatedAt": "2026-11-28T21:54:45.003Z",
   "items": [
+    {
+      "id": "XzhTKTGqvq4",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCqfmSgWmX4e_wUylAazxrpQ",
+      "channelName": "Hezaki Ch.鬣崎ミナミ",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【Scawy game】晚好🌙老子帶著北極熊一起住新屋子啦！【鬣崎米娜米】#挂台歡迎 #funnyjumpscare",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-28T21:34:59.020Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-28T21:34:59.020Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCqfmSgWmX4e_wUylAazxrpQ",
+          "name": "Hezaki Ch.鬣崎ミナミ",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:15.729Z",
+      "updatedAt": "2026-11-28T21:34:59.020Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "318504148835",
       "platform": "twitch",
@@ -23,9 +70,9 @@
       "publishedAt": "2026-11-28T13:05:45Z",
       "scheduledStart": "2026-11-28T13:05:45Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-28T21:35:03.788Z",
+      "duration": 30558,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -45,7 +92,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T13:55:07.486Z",
-      "updatedAt": "2026-11-28T13:55:07.486Z",
+      "updatedAt": "2026-11-28T21:35:03.788Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -328,53 +375,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
       "updatedAt": "2026-11-26T23:49:29.115Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "XzhTKTGqvq4",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCqfmSgWmX4e_wUylAazxrpQ",
-      "channelName": "Hezaki Ch.鬣崎ミナミ",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "female",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【Scawy game】晚好🌙老子帶著北極熊一起住新屋子啦！【鬣崎米娜米】#挂台歡迎 #funnyjumpscare",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCqfmSgWmX4e_wUylAazxrpQ",
-          "name": "Hezaki Ch.鬣崎ミナミ",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-28T13:55:15.729Z",
-      "updatedAt": "2026-11-28T13:55:15.729Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }
