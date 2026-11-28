@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T05:11:49.502Z",
+  "generatedAt": "2026-11-28T14:15:59.180Z",
   "items": [
     {
       "id": "BM05TTv7eXM",
@@ -164,9 +164,9 @@
       "publishedAt": "2026-11-28T02:01:48Z",
       "scheduledStart": "2026-11-28T02:01:48Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-28T13:55:01.462Z",
+      "duration": 42793,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T04:54:08.843Z",
-      "updatedAt": "2026-11-28T04:54:08.843Z",
+      "updatedAt": "2026-11-28T13:55:01.462Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -795,7 +795,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-11-28T04:54:08.843Z",
+      "updatedAt": "2026-11-28T13:55:01.462Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -822,8 +822,8 @@
       "isMember": null,
       "actualEnd": null,
       "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
+      "status": "live",
+      "category": "live",
       "songTitle": null,
       "originalArtist": null,
       "isCollab": false,
@@ -842,7 +842,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T04:54:02.780Z",
-      "updatedAt": "2026-11-28T04:54:02.780Z",
+      "updatedAt": "2026-11-28T13:55:13.893Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1030,7 +1030,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-11-28T04:53:59.935Z",
+      "updatedAt": "2026-11-28T13:55:15.729Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1171,7 +1171,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-27T14:44:03.304Z",
-      "updatedAt": "2026-11-28T04:53:59.935Z",
+      "updatedAt": "2026-11-28T13:55:15.729Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,7 +1,101 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T23:35:09.322Z",
+  "generatedAt": "2026-11-28T14:15:59.180Z",
   "items": [
+    {
+      "id": "316383682409",
+      "platform": "twitch",
+      "url": "https://twitch.tv/ayasunrise_",
+      "type": "live",
+      "channelId": "UC19qGl9QS_08RuOawEcozpw",
+      "channelName": "Ayasunrise",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【DEADLOCK】GRANNY PLAYS AS A GRANNY ✨ @ayasunrise_",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ayasunrise_-640x360.jpg",
+      "publishedAt": "2026-11-28T13:00:30Z",
+      "scheduledStart": "2026-11-28T13:00:30Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC19qGl9QS_08RuOawEcozpw",
+          "name": "Ayasunrise",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 15,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:10.674Z",
+      "updatedAt": "2026-11-28T13:55:10.674Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316407640170",
+      "platform": "twitch",
+      "url": "https://twitch.tv/yueri",
+      "type": "live",
+      "channelId": "UC0Qm65MIBJscUW-lSNfcXog",
+      "channelName": "yueri Reacts",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "Ultimatum farmer CoC Necro EN/中文 | !adv",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yueri-640x360.jpg",
+      "publishedAt": "2026-11-28T06:27:27Z",
+      "scheduledStart": "2026-11-28T06:27:27Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0Qm65MIBJscUW-lSNfcXog",
+          "name": "yueri Reacts",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 113,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:10.674Z",
+      "updatedAt": "2026-11-28T13:55:10.674Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316403719786",
       "platform": "twitch",

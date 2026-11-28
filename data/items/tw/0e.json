@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:35:20.012Z",
+  "generatedAt": "2026-11-28T14:15:59.180Z",
   "items": [
     {
       "id": "_DETkWcliK0",
@@ -426,6 +426,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316785306226",
+      "platform": "twitch",
+      "url": "https://twitch.tv/shimotsuki_myia",
+      "type": "live",
+      "channelId": "UChg9n-VBueOdNqi2--9JArQ",
+      "channelName": "霜月彌亞",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【FF14繁中版】鬼轉FF14 | @shimotsuki_myia |想要紫勾勾~自主訂閱",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shimotsuki_myia-640x360.jpg",
+      "publishedAt": "2026-11-28T12:32:37Z",
+      "scheduledStart": "2026-11-28T12:32:37Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UChg9n-VBueOdNqi2--9JArQ",
+          "name": "霜月彌亞",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 15,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:04.953Z",
+      "updatedAt": "2026-11-28T13:55:04.953Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315756839408",
       "platform": "twitch",
       "url": "https://twitch.tv/vtuberbanana",
@@ -463,12 +510,12 @@
       ],
       "isAcoustic": false,
       "tags": [],
-      "viewCount": 6,
+      "viewCount": 3,
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T04:53:57.228Z",
-      "updatedAt": "2026-11-28T04:53:57.228Z",
+      "updatedAt": "2026-11-28T13:55:12.316Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -493,9 +540,9 @@
       "publishedAt": "2026-11-28T02:04:23Z",
       "scheduledStart": "2026-11-28T02:04:23Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-28T13:55:07.486Z",
+      "duration": 42644,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -515,7 +562,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T04:54:08.052Z",
-      "updatedAt": "2026-11-28T04:54:08.052Z",
+      "updatedAt": "2026-11-28T13:55:07.486Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -540,9 +587,9 @@
       "publishedAt": "2026-11-28T01:35:30Z",
       "scheduledStart": "2026-11-28T01:35:30Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-28T13:55:13.893Z",
+      "duration": 44383,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -562,7 +609,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T04:54:02.780Z",
-      "updatedAt": "2026-11-28T04:54:02.780Z",
+      "updatedAt": "2026-11-28T13:55:13.893Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3784,7 +3831,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.228Z",
-      "updatedAt": "2026-11-28T04:54:08.843Z",
+      "updatedAt": "2026-11-28T13:55:01.462Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4066,7 +4113,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-11-28T04:53:59.935Z",
+      "updatedAt": "2026-11-28T13:55:15.729Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4113,7 +4160,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-11-28T04:53:57.228Z",
+      "updatedAt": "2026-11-28T13:55:12.316Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4160,7 +4207,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-11-28T04:53:59.935Z",
+      "updatedAt": "2026-11-28T13:55:15.729Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4865,7 +4912,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-11-27T23:15:31.872Z",
+      "updatedAt": "2026-11-28T13:55:10.674Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5053,7 +5100,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-11-28T04:54:08.843Z",
+      "updatedAt": "2026-11-28T13:55:01.462Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5100,7 +5147,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
-      "updatedAt": "2026-11-28T04:53:46.749Z",
+      "updatedAt": "2026-11-28T13:54:57.700Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5241,7 +5288,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-11-28T04:53:57.228Z",
+      "updatedAt": "2026-11-28T13:55:12.316Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5335,7 +5382,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
-      "updatedAt": "2026-11-28T04:54:08.052Z",
+      "updatedAt": "2026-11-28T13:55:07.486Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5429,7 +5476,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-27T23:15:31.872Z",
+      "updatedAt": "2026-11-28T13:55:10.674Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5594,7 +5641,7 @@
       "publishedAt": null,
       "scheduledStart": "2028-07-31T15:45:00.000Z",
       "actualStart": null,
-      "isMember": false,
+      "isMember": null,
       "actualEnd": null,
       "duration": null,
       "status": "upcoming",
@@ -5617,7 +5664,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-11-02T11:59:30.785Z",
+      "updatedAt": "2026-11-28T13:55:04.953Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5716,6 +5763,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "wQSeas5rq6k",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCY-e-w28EfNTZBvU32fgYWQ",
+      "channelName": "柚鈴Yuurei【Vsupport】",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【突發雜談】應該是一些11月的亂七八糟感想【柚鈴Yuurei / Vsupport】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCY-e-w28EfNTZBvU32fgYWQ",
+          "name": "柚鈴Yuurei【Vsupport】",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:15.729Z",
+      "updatedAt": "2026-11-28T13:55:15.729Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "YffQcTFg_Sw",
       "platform": "youtube",
       "type": "live",
@@ -5758,7 +5852,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
-      "updatedAt": "2026-11-28T04:53:46.749Z",
+      "updatedAt": "2026-11-28T13:54:57.700Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5852,7 +5946,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-28T04:53:46.749Z",
+      "updatedAt": "2026-11-28T13:54:57.700Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

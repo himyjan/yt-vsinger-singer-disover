@@ -1,7 +1,107 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T05:11:49.502Z",
+  "generatedAt": "2026-11-28T14:15:59.180Z",
   "items": [
+    {
+      "id": "316409220330",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kingzapdos_vt",
+      "type": "live",
+      "channelId": "UCGSaseGisG8jj47yExQFSew",
+      "channelName": "KuraMaker",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "CONTROLLER IN APEX ?? LETS GIVE IT A TRY !!",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kingzapdos_vt-640x360.jpg",
+      "publishedAt": "2026-11-28T13:20:15Z",
+      "scheduledStart": "2026-11-28T13:20:15Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCGSaseGisG8jj47yExQFSew",
+          "name": "KuraMaker",
+          "kind": "virtual",
+          "region": "my"
+        },
+        {
+          "channelId": null,
+          "name": "?? LETS GIVE IT A TRY !!",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 5,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:12.316Z",
+      "updatedAt": "2026-11-28T13:55:12.316Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316383268201",
+      "platform": "twitch",
+      "url": "https://twitch.tv/redhooves",
+      "type": "live",
+      "channelId": "UCYktTJRhKflxxot18PkVM-g",
+      "channelName": "RedHooves",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🏝️ SO HOT TODAY.. GAD DAM..",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_redhooves-640x360.jpg",
+      "publishedAt": "2026-11-28T11:32:01Z",
+      "scheduledStart": "2026-11-28T11:32:01Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCYktTJRhKflxxot18PkVM-g",
+          "name": "RedHooves",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:15.729Z",
+      "updatedAt": "2026-11-28T13:55:15.729Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316405358442",
       "platform": "twitch",

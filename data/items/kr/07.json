@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T23:35:09.322Z",
+  "generatedAt": "2026-11-28T14:15:59.180Z",
   "items": [
+    {
+      "id": "315723352302",
+      "platform": "twitch",
+      "url": "https://twitch.tv/nuna_nunchi",
+      "type": "live",
+      "channelId": "UCrPj2ZjINAYarXDbXI2Ri2w",
+      "channelName": "Nuna Nunchi",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "unknown",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Season 1 of \"From\" is absolutely SILLY -- then we fight Lace until my hand falls off",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nuna_nunchi-640x360.jpg",
+      "publishedAt": "2026-11-28T11:16:38Z",
+      "scheduledStart": "2026-11-28T11:16:38Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCrPj2ZjINAYarXDbXI2Ri2w",
+          "name": "Nuna Nunchi",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 58,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:15.729Z",
+      "updatedAt": "2026-11-28T13:55:15.729Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "315719980014",
       "platform": "twitch",
@@ -46,6 +93,53 @@
       "source": "api",
       "addedAt": "2026-11-27T14:43:54.264Z",
       "updatedAt": "2026-11-27T23:15:25.843Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "NRApSxU_8so",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCX0cTk3wGstI7MbvJJKxwnA",
+      "channelName": "베르티엔",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "unknown",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[2026.11.26]",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCX0cTk3wGstI7MbvJJKxwnA",
+          "name": "베르티엔",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:01.462Z",
+      "updatedAt": "2026-11-28T13:55:01.462Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-01T19:04:35.774Z",
+  "generatedAt": "2026-11-28T14:15:59.180Z",
   "items": [
     {
       "id": "lF8chzkk8Ys",
@@ -92,6 +92,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.228Z",
       "updatedAt": "2026-10-31T10:12:54.366Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "8rv70BXMUyY",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCnzZmBOSrQf2wDBbnsDajVw",
+      "channelName": "ジユ / Jiyu 【にじさんじ】",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "female",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【고요한 시골 정원 이야기】23. 오랜만에 정원으로 돌아왔습니다!【스포일러 주의!!!】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCnzZmBOSrQf2wDBbnsDajVw",
+          "name": "ジユ / Jiyu 【にじさんじ】",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:01.462Z",
+      "updatedAt": "2026-11-28T13:55:01.462Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

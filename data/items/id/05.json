@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T05:11:49.502Z",
+  "generatedAt": "2026-11-28T14:15:59.180Z",
   "items": [
+    {
+      "id": "316407881194",
+      "platform": "twitch",
+      "url": "https://twitch.tv/raddtrap",
+      "type": "live",
+      "channelId": "UCnwavubhNGv15HlChfaZ2jA",
+      "channelName": "raddtrap",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[Movie Night Watchalong] I want to eat your pancreas | Spoopy Saturday, Movie Night || !yt !socials !MomCrowdfund",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raddtrap-640x360.jpg",
+      "publishedAt": "2026-11-28T07:28:08Z",
+      "scheduledStart": "2026-11-28T07:28:08Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCnwavubhNGv15HlChfaZ2jA",
+          "name": "raddtrap",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 21,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:01.462Z",
+      "updatedAt": "2026-11-28T13:55:01.462Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "AYs8qvdINtQ",
       "platform": "youtube",
@@ -470,6 +517,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "5TPyZip0p30",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCgwGK0-6q1PdLBEoE5rUylg",
+      "channelName": "RainKeyy【VORAX】",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "✦【KARAOKE STREAM】✦ LIVE MUSIC MALAM MINGGU ✦ DUAL STREAM ✦",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCgwGK0-6q1PdLBEoE5rUylg",
+          "name": "RainKeyy【VORAX】",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:54:57.700Z",
+      "updatedAt": "2026-11-28T13:54:57.700Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "BEbAnvu_4kw",
       "platform": "youtube",
       "type": "live",
@@ -512,7 +606,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-27T23:15:31.872Z",
+      "updatedAt": "2026-11-28T13:55:10.674Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -539,8 +633,8 @@
       "isMember": null,
       "actualEnd": null,
       "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
+      "status": "live",
+      "category": "live",
       "songTitle": null,
       "originalArtist": null,
       "isCollab": false,
@@ -559,7 +653,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-27T23:15:31.815Z",
-      "updatedAt": "2026-11-28T04:54:02.780Z",
+      "updatedAt": "2026-11-28T13:55:13.893Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -700,7 +794,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-11-28T04:54:08.052Z",
+      "updatedAt": "2026-11-28T13:55:07.486Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -747,7 +841,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-11-28T04:54:07.453Z",
+      "updatedAt": "2026-11-28T13:55:04.953Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

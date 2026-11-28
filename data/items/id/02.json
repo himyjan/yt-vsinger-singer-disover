@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T05:11:49.502Z",
+  "generatedAt": "2026-11-28T14:15:59.180Z",
   "items": [
+    {
+      "id": "316356112104",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kuuciel99",
+      "type": "live",
+      "channelId": "UC_6jqe3krs802vSC2Ht576Q",
+      "channelName": "Kuu Ciel [Vtuber]",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "o-Kay Vtuber Kuli Susah Arknigts: Endfield Story",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuuciel99-640x360.jpg",
+      "publishedAt": "2026-11-28T12:02:02Z",
+      "scheduledStart": "2026-11-28T12:02:02Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_6jqe3krs802vSC2Ht576Q",
+          "name": "Kuu Ciel [Vtuber]",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 2,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:54:57.700Z",
+      "updatedAt": "2026-11-28T13:54:57.700Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316379593065",
       "platform": "twitch",
@@ -889,7 +936,54 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-11-28T04:53:57.228Z",
+      "updatedAt": "2026-11-28T13:55:12.316Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "qy8eXD1yruI",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCD2QR0VZN-jfSavZ7kN-8dQ",
+      "channelName": "Mishika Aya",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "UDA SEBULAN AJA????? + handstrim anboksing【Freetalk】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCD2QR0VZN-jfSavZ7kN-8dQ",
+          "name": "Mishika Aya",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:10.674Z",
+      "updatedAt": "2026-11-28T13:55:10.674Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T05:11:49.502Z",
+  "generatedAt": "2026-11-28T14:15:59.180Z",
   "items": [
+    {
+      "id": "316409093354",
+      "platform": "twitch",
+      "url": "https://twitch.tv/waomeo",
+      "type": "live",
+      "channelId": "UCJH9finOkkcBQe4EoTTgfMQ",
+      "channelName": "waomeo Ch. ワオメオ 🍊",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【REPO Night】WE LOOT!",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_waomeo-640x360.jpg",
+      "publishedAt": "2026-11-28T12:42:06Z",
+      "scheduledStart": "2026-11-28T12:42:06Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCJH9finOkkcBQe4EoTTgfMQ",
+          "name": "waomeo Ch. ワオメオ 🍊",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 40,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:54:57.700Z",
+      "updatedAt": "2026-11-28T13:54:57.700Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316404915178",
       "platform": "twitch",
@@ -232,7 +279,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-11-28T04:54:08.052Z",
+      "updatedAt": "2026-11-28T13:55:07.486Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

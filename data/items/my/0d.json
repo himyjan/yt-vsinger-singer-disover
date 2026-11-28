@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T05:11:49.502Z",
+  "generatedAt": "2026-11-28T14:15:59.180Z",
   "items": [
     {
       "id": "913ZKnn-pbs",
@@ -46,6 +46,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
       "updatedAt": "2026-11-27T23:15:34.053Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316407863914",
+      "platform": "twitch",
+      "url": "https://twitch.tv/hanamaru1009",
+      "type": "live",
+      "channelId": "UCVjjP8jORY13H5pgZ44F8ig",
+      "channelName": "HanaMaru@花丸",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "亲爱的队友们初见安安",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hanamaru1009-640x360.jpg",
+      "publishedAt": "2026-11-28T07:23:20Z",
+      "scheduledStart": "2026-11-28T07:23:20Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCVjjP8jORY13H5pgZ44F8ig",
+          "name": "HanaMaru@花丸",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 7,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:04.953Z",
+      "updatedAt": "2026-11-28T13:55:04.953Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -427,7 +474,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-24T09:06:25.613Z",
-      "updatedAt": "2026-11-28T04:54:08.843Z",
+      "updatedAt": "2026-11-28T13:55:01.462Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

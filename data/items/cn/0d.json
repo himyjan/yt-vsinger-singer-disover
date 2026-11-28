@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T05:11:49.502Z",
+  "generatedAt": "2026-11-28T14:15:59.180Z",
   "items": [
     {
       "id": "316783346034",
@@ -40,12 +40,12 @@
       ],
       "isAcoustic": false,
       "tags": [],
-      "viewCount": 7,
+      "viewCount": 5,
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T04:53:59.935Z",
-      "updatedAt": "2026-11-28T04:53:59.935Z",
+      "updatedAt": "2026-11-28T13:55:15.729Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -242,6 +242,53 @@
       "source": "api",
       "addedAt": "2026-10-25T07:43:14.768Z",
       "updatedAt": "2026-10-25T07:43:14.768Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "rWV7tfU1urQ",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCw-jEa3_788VkvM2zHzrDnw",
+      "channelName": "Tenten Ch. / 鳳玲天々",
+      "channelKind": "virtual",
+      "region": "cn",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hans"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【 #ストグラ】君生あいす・ドパりたい！ Day37【鳳玲天々 / Vtuber】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCw-jEa3_788VkvM2zHzrDnw",
+          "name": "Tenten Ch. / 鳳玲天々",
+          "kind": "virtual",
+          "region": "cn"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:07.486Z",
+      "updatedAt": "2026-11-28T13:55:07.486Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

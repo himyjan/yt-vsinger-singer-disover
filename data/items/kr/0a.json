@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T05:11:58.713Z",
+  "generatedAt": "2026-11-28T14:15:59.180Z",
   "items": [
     {
       "id": "317317969621",
@@ -139,6 +139,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
       "updatedAt": "2026-10-31T18:28:52.690Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "2gZHhYlM90k",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCCxJ0F7M8e3ZH4oHbQgv2AQ",
+      "channelName": "카엘 라일리 KaelReilly",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "male",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "몬헌 라이즈 다시 한번 가보자",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCCxJ0F7M8e3ZH4oHbQgv2AQ",
+          "name": "카엘 라일리 KaelReilly",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:10.674Z",
+      "updatedAt": "2026-11-28T13:55:10.674Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

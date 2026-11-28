@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T05:11:49.502Z",
+  "generatedAt": "2026-11-28T14:15:59.180Z",
   "items": [
+    {
+      "id": "GEw-ODKXVdA",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCiRT23TiAvcQ5RlyOcu6Z8A",
+      "channelName": "Renneedhealing",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vsinger",
+      "title": "Weekly Schedule┃16 FEB - 22 FEB【 RenNeedHealing 】",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/GEw-ODKXVdA/hq720.jpg",
+      "publishedAt": "2027-04-06T16:00:00.000Z",
+      "scheduledStart": "2027-04-06T16:00:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-11-28T13:54:57.700Z",
+      "duration": -11153103,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": "Weekly Schedule┃16 FEB",
+      "originalArtist": "22 FEB【 RenNeedHealing 】",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCiRT23TiAvcQ5RlyOcu6Z8A",
+          "name": "Renneedhealing",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-30T04:35:35.383Z",
+      "updatedAt": "2026-11-28T13:54:57.700Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "GSN2s1QnRSA",
       "platform": "youtube",
@@ -233,53 +280,6 @@
       "source": "api",
       "addedAt": "2026-10-31T10:13:08.637Z",
       "updatedAt": "2026-10-31T18:28:51.592Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "GEw-ODKXVdA",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCiRT23TiAvcQ5RlyOcu6Z8A",
-      "channelName": "Renneedhealing",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "male",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "male_vsinger",
-      "title": "Weekly Schedule┃16 FEB - 22 FEB【 RenNeedHealing 】",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/GEw-ODKXVdA/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-04-06T16:00:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": "Weekly Schedule┃16 FEB",
-      "originalArtist": "22 FEB【 RenNeedHealing 】",
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCiRT23TiAvcQ5RlyOcu6Z8A",
-          "name": "Renneedhealing",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-02T11:59:40.570Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
