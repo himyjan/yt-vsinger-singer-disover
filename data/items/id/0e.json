@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:11:34.683Z",
+  "generatedAt": "2026-11-29T11:52:16.078Z",
   "items": [
     {
       "id": "lWRcrK0CkT4",
@@ -166,7 +166,7 @@
       "isMember": null,
       "actualEnd": "2026-11-29T02:51:22.863Z",
       "duration": 0,
-      "status": "past",
+      "status": "upcoming",
       "category": "premiere",
       "songTitle": "【GTA ROLEPLAY】Kehidupan Baru Wupi",
       "originalArtist": "EPS.1 || #satumimpirp",
@@ -186,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T21:34:58.143Z",
-      "updatedAt": "2026-11-29T02:51:22.863Z",
+      "updatedAt": "2026-11-29T11:33:10.695Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -211,9 +211,9 @@
       "publishedAt": "2026-11-28T23:07:24Z",
       "scheduledStart": "2026-11-28T23:07:24Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-29T11:33:05.264Z",
+      "duration": 44741,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -233,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-29T02:51:28.141Z",
-      "updatedAt": "2026-11-29T02:51:28.141Z",
+      "updatedAt": "2026-11-29T11:33:05.264Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -980,7 +980,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-29T02:51:18.696Z",
+      "updatedAt": "2026-11-29T11:33:04.777Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1122,6 +1122,53 @@
       "source": "api",
       "addedAt": "2026-10-25T11:22:49.894Z",
       "updatedAt": "2026-11-28T04:53:46.749Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "UGuY6GkIf_U",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCySnv7mCLvWFG7AjZJuWDFQ",
+      "channelName": "Hirari Octavia Ch.【R𝄢VERIE】",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vsinger",
+      "title": "【VALORANT】MENUJU TAK TERBATAS",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCySnv7mCLvWFG7AjZJuWDFQ",
+          "name": "Hirari Octavia Ch.【R𝄢VERIE】",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:33:10.695Z",
+      "updatedAt": "2026-11-29T11:33:10.695Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

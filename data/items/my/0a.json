@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:11:34.683Z",
+  "generatedAt": "2026-11-29T11:52:16.078Z",
   "items": [
     {
       "id": "C75X6E9zs6g",
@@ -97,6 +97,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316412629610",
+      "platform": "twitch",
+      "url": "https://twitch.tv/redhooves",
+      "type": "live",
+      "channelId": "UCYktTJRhKflxxot18PkVM-g",
+      "channelName": "RedHooves",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🏝️ LAST STREAM OF NOVEMBER..",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_redhooves-640x360.jpg",
+      "publishedAt": "2026-11-29T11:33:34Z",
+      "scheduledStart": "2026-11-29T11:33:34Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCYktTJRhKflxxot18PkVM-g",
+          "name": "RedHooves",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 0,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:33:01.075Z",
+      "updatedAt": "2026-11-29T11:33:01.075Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316359736424",
+      "platform": "twitch",
+      "url": "https://twitch.tv/emilymyc",
+      "type": "live",
+      "channelId": "UCiu6qVLb8CQw-rudyhKGhMA",
+      "channelName": "Emilymyc",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "[EN/中文/粤语] sunday genshin, mats/arti grind a little and some other things~ :D !social !artcom !schedule !kofi",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emilymyc-640x360.jpg",
+      "publishedAt": "2026-11-29T08:05:13Z",
+      "scheduledStart": "2026-11-29T08:05:13Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCiu6qVLb8CQw-rudyhKGhMA",
+          "name": "Emilymyc",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 44,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:33:01.075Z",
+      "updatedAt": "2026-11-29T11:33:01.075Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316410817642",
       "platform": "twitch",
       "url": "https://twitch.tv/waomeo",
@@ -117,9 +211,9 @@
       "publishedAt": "2026-11-29T01:18:52Z",
       "scheduledStart": "2026-11-29T01:18:52Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-29T11:32:58.643Z",
+      "duration": 36846,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-29T02:51:29.251Z",
-      "updatedAt": "2026-11-29T02:51:29.251Z",
+      "updatedAt": "2026-11-29T11:32:58.643Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

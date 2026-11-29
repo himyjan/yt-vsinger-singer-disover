@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:11:34.683Z",
+  "generatedAt": "2026-11-29T11:52:16.078Z",
   "items": [
     {
       "id": "fGrZsf81Eiw",
@@ -426,6 +426,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "315726686958",
+      "platform": "twitch",
+      "url": "https://twitch.tv/ren0809k",
+      "type": "live",
+      "channelId": "UCgFfIQzgZn-kTKLlRLlMzSQ",
+      "channelName": "Ren",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "[中文/En] 11/29 GTA6 Day3！前進第二章 等等偷看歌的新衣裝  @ren0809k ◆ 看臺記得安裝7tv｜!RX計畫 !7tv !youtube !Exitlag",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ren0809k-640x360.jpg",
+      "publishedAt": "2026-11-29T11:46:24Z",
+      "scheduledStart": "2026-11-29T11:46:24Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCgFfIQzgZn-kTKLlRLlMzSQ",
+          "name": "Ren",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:33:05.264Z",
+      "updatedAt": "2026-11-29T11:33:05.264Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315738304239",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kuronyako0423",
+      "type": "live",
+      "channelId": "UCzxml5u7w-1kMU_L0nRhKag",
+      "channelName": "子音ろく",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【超級槍彈辯駁2】聽說是推理遊戲，動動大腦",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuronyako0423-640x360.jpg",
+      "publishedAt": "2026-11-29T11:39:55Z",
+      "scheduledStart": "2026-11-29T11:39:55Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCzxml5u7w-1kMU_L0nRhKag",
+          "name": "子音ろく",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:33:05.264Z",
+      "updatedAt": "2026-11-29T11:33:05.264Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "hpa1wl5PdP8",
       "platform": "youtube",
       "type": "live",
@@ -493,9 +587,9 @@
       "publishedAt": "2026-11-29T01:58:32Z",
       "scheduledStart": "2026-11-29T01:58:32Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-29T11:33:04.777Z",
+      "duration": 34472,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -515,7 +609,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-29T02:51:18.696Z",
-      "updatedAt": "2026-11-29T02:51:18.696Z",
+      "updatedAt": "2026-11-29T11:33:04.777Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4166,7 +4260,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-11-29T02:51:18.696Z",
+      "updatedAt": "2026-11-29T11:33:04.777Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4401,7 +4495,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.228Z",
-      "updatedAt": "2026-11-29T02:51:41.582Z",
+      "updatedAt": "2026-11-29T11:32:58.430Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5015,7 +5109,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-11-29T02:51:21.024Z",
+      "updatedAt": "2026-11-29T11:32:58.066Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5297,7 +5391,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-11-29T02:51:21.024Z",
+      "updatedAt": "2026-11-29T11:32:58.066Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5579,7 +5673,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-11-29T02:51:29.251Z",
+      "updatedAt": "2026-11-29T11:32:58.643Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5861,7 +5955,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T21:34:58.999Z",
-      "updatedAt": "2026-11-28T21:34:58.999Z",
+      "updatedAt": "2026-11-29T11:32:57.338Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

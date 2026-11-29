@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:11:34.683Z",
+  "generatedAt": "2026-11-29T11:52:16.078Z",
   "items": [
     {
       "id": "25wkOy0dA04",
@@ -983,7 +983,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-11-29T02:51:41.582Z",
+      "updatedAt": "2026-11-29T11:32:58.430Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1030,7 +1030,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-11-29T02:51:21.024Z",
+      "updatedAt": "2026-11-29T11:32:58.066Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1266,6 +1266,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
       "updatedAt": "2026-11-02T11:59:39.129Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "URveb3vIY2I",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCIjHIYWdBjMsSWAUDPgECBQ",
+      "channelName": "明央 [香港Vtuber]",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[Dark Souls 黑暗靈魂3] #2 不死街最美的風景不是人",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCIjHIYWdBjMsSWAUDPgECBQ",
+          "name": "明央 [香港Vtuber]",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:33:04.777Z",
+      "updatedAt": "2026-11-29T11:33:04.777Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

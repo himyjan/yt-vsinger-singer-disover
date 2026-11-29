@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:11:34.683Z",
+  "generatedAt": "2026-11-29T11:52:16.078Z",
   "items": [
     {
       "id": "7PsneKntpV4",
@@ -614,6 +614,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "315760797296",
+      "platform": "twitch",
+      "url": "https://twitch.tv/q20781",
+      "type": "live",
+      "channelId": "UCN6BUpbIMvS1bvk1MKx2XFQ",
+      "channelName": "阿宏遊戲實況 hong's Game Channel",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "桌面放置 休閒遊戲 美少女放置PLAY 【 桌面遠征少女 】 Desktop Maidens 新手 菜鳥 vtuber 台v 台灣vtuber 【 2026/11/29 】",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_q20781-640x360.jpg",
+      "publishedAt": "2026-11-29T10:33:36Z",
+      "scheduledStart": "2026-11-29T10:33:36Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCN6BUpbIMvS1bvk1MKx2XFQ",
+          "name": "阿宏遊戲實況 hong's Game Channel",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:33:05.264Z",
+      "updatedAt": "2026-11-29T11:33:05.264Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316387170921",
+      "platform": "twitch",
+      "url": "https://twitch.tv/momoihaku",
+      "type": "live",
+      "channelId": "UCKBmfzQoAXWqrAoC8AWDBIA",
+      "channelName": "桃井 陌 Momoi Haku ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【工作】摸摸摸摸 ❗委託開放中🔶",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_momoihaku-640x360.jpg",
+      "publishedAt": "2026-11-29T09:02:09Z",
+      "scheduledStart": "2026-11-29T09:02:09Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCKBmfzQoAXWqrAoC8AWDBIA",
+          "name": "桃井 陌 Momoi Haku ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 12,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:33:10.695Z",
+      "updatedAt": "2026-11-29T11:33:10.695Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315736914799",
       "platform": "twitch",
       "url": "https://twitch.tv/nabiusagi",
@@ -634,9 +728,9 @@
       "publishedAt": "2026-11-29T01:16:09Z",
       "scheduledStart": "2026-11-29T01:16:09Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-29T11:33:05.264Z",
+      "duration": 37016,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -656,7 +750,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-29T02:51:28.141Z",
-      "updatedAt": "2026-11-29T02:51:28.141Z",
+      "updatedAt": "2026-11-29T11:33:05.264Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3657,6 +3751,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "-mJbTIOOu3I",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCxm2qC7Z7cjDAd6yPyl-sKQ",
+      "channelName": "Asa Ifrit Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "《瑪奇mobile》初見艾明馬夏！周末深淵+團隊副本支援 #瑪奇手遊",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCxm2qC7Z7cjDAd6yPyl-sKQ",
+          "name": "Asa Ifrit Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:32:58.643Z",
+      "updatedAt": "2026-11-29T11:32:58.643Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "0dNXlZKfnPI",
       "platform": "youtube",
       "type": "live",
@@ -3934,7 +4075,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
-      "updatedAt": "2026-11-29T02:51:18.696Z",
+      "updatedAt": "2026-11-29T11:33:04.777Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4075,7 +4216,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.693Z",
-      "updatedAt": "2026-11-29T02:51:18.696Z",
+      "updatedAt": "2026-11-29T11:33:04.777Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4122,7 +4263,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-11-29T02:51:41.582Z",
+      "updatedAt": "2026-11-29T11:32:58.430Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4169,7 +4310,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-11-29T02:51:21.024Z",
+      "updatedAt": "2026-11-29T11:32:58.066Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4264,6 +4405,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.693Z",
       "updatedAt": "2026-11-02T11:59:32.231Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "G_L6K4XRKig",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCTCQYZ0r50ED7G4XPKEOrNQ",
+      "channelName": "御飯糰 阿御 Onigiri Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【#異環 】飯糰在海特洛迷路好久了~是時候該回來認認路了WWW【#御飯糰阿御】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCTCQYZ0r50ED7G4XPKEOrNQ",
+          "name": "御飯糰 阿御 Onigiri Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:32:58.066Z",
+      "updatedAt": "2026-11-29T11:32:58.066Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4404,7 +4592,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
-      "updatedAt": "2026-11-29T02:51:29.251Z",
+      "updatedAt": "2026-11-29T11:32:58.643Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4451,7 +4639,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
-      "updatedAt": "2026-11-29T02:51:29.251Z",
+      "updatedAt": "2026-11-29T11:32:58.643Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4498,7 +4686,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-11-29T02:51:25.349Z",
+      "updatedAt": "2026-11-29T11:32:57.338Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4686,7 +4874,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-11-29T02:51:28.141Z",
+      "updatedAt": "2026-11-29T11:33:05.264Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5203,7 +5391,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-11-29T02:51:21.024Z",
+      "updatedAt": "2026-11-29T11:32:58.066Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5250,7 +5438,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
-      "updatedAt": "2026-11-29T02:51:29.251Z",
+      "updatedAt": "2026-11-29T11:32:58.643Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5297,7 +5485,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-11-29T02:51:18.696Z",
+      "updatedAt": "2026-11-29T11:33:04.777Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

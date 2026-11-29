@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:11:34.683Z",
+  "generatedAt": "2026-11-29T11:52:16.078Z",
   "items": [
     {
       "id": "PoHghGKU55Q",
@@ -93,6 +93,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:19.448Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "_y9rnehgaeg",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCmp1vw137-GvWyrBFraXQUw",
+      "channelName": "Maudy Sukaiga",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【Lullaby ASMR】Sweet Lullaby Before Sleep",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-29T11:32:58.066Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-29T11:32:58.066Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCmp1vw137-GvWyrBFraXQUw",
+          "name": "Maudy Sukaiga",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-27T14:44:02.999Z",
+      "updatedAt": "2026-11-29T11:32:58.066Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -893,53 +940,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "_y9rnehgaeg",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCmp1vw137-GvWyrBFraXQUw",
-      "channelName": "Maudy Sukaiga",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "female",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【Lullaby ASMR】Sweet Lullaby Before Sleep",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCmp1vw137-GvWyrBFraXQUw",
-          "name": "Maudy Sukaiga",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-27T14:44:02.999Z",
-      "updatedAt": "2026-11-27T14:44:02.999Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "0jy91MtnsBs",
       "platform": "youtube",
       "type": "live",
@@ -982,7 +982,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-27T14:44:02.595Z",
-      "updatedAt": "2026-11-29T02:51:28.141Z",
+      "updatedAt": "2026-11-29T11:33:05.264Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1076,7 +1076,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.228Z",
-      "updatedAt": "2026-11-29T02:51:41.582Z",
+      "updatedAt": "2026-11-29T11:32:58.430Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1123,7 +1123,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
-      "updatedAt": "2026-11-29T02:51:29.251Z",
+      "updatedAt": "2026-11-29T11:32:58.643Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

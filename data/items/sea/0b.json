@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:11:34.683Z",
+  "generatedAt": "2026-11-29T11:52:16.078Z",
   "items": [
     {
       "id": "arbL44yuez0",
@@ -45,6 +45,153 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
       "updatedAt": "2026-10-31T18:28:52.210Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316387655273",
+      "platform": "twitch",
+      "url": "https://twitch.tv/martinicapyni",
+      "type": "live",
+      "channelId": "UCAh6wRJjHmjONBgsoXxqhjg",
+      "channelName": "Martini Capyni",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Reed, Sing me a Night Song【Cyberpunk 2077 and Slay the Spire 2 | #20 | ENG/FIL】",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_martinicapyni-640x360.jpg",
+      "publishedAt": "2026-11-29T11:00:20Z",
+      "scheduledStart": "2026-11-29T11:00:20Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCAh6wRJjHmjONBgsoXxqhjg",
+          "name": "Martini Capyni",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 3,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:32:58.066Z",
+      "updatedAt": "2026-11-29T11:32:58.066Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316387557609",
+      "platform": "twitch",
+      "url": "https://twitch.tv/yuusnail",
+      "type": "live",
+      "channelId": "UCp3K9J6uwJfmHqLqSjgR99g",
+      "channelName": "Yuusnail Vtuber Ch.",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Come and chill with me | Village in the Shade with @yuusnail | Live now ~ EN/PH | !discord !lurk !TTS !fish",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuusnail-640x360.jpg",
+      "publishedAt": "2026-11-29T10:35:02Z",
+      "scheduledStart": "2026-11-29T10:35:02Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCp3K9J6uwJfmHqLqSjgR99g",
+          "name": "Yuusnail Vtuber Ch.",
+          "kind": "virtual",
+          "region": "sea"
+        },
+        {
+          "channelId": null,
+          "name": "me",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:32:58.066Z",
+      "updatedAt": "2026-11-29T11:32:58.066Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316360307944",
+      "platform": "twitch",
+      "url": "https://twitch.tv/mrpokke",
+      "type": "live",
+      "channelId": "UCcNEVMzChgSSVN9fyGYNr6A",
+      "channelName": "MrPokke",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "DROPS | BACK TO SOME CURRENCYWAR - CYBERPUNK TOMORRROWWWWW | !GS",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mrpokke-640x360.jpg",
+      "publishedAt": "2026-11-29T10:27:20Z",
+      "scheduledStart": "2026-11-29T10:27:20Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCcNEVMzChgSSVN9fyGYNr6A",
+          "name": "MrPokke",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 431,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:32:58.066Z",
+      "updatedAt": "2026-11-29T11:32:58.066Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

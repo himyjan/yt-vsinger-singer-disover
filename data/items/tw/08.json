@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:11:34.683Z",
+  "generatedAt": "2026-11-29T11:52:16.078Z",
   "items": [
     {
       "id": "wzjk1KfJKSA",
@@ -379,6 +379,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316387655913",
+      "platform": "twitch",
+      "url": "https://twitch.tv/uchuujin_ai",
+      "type": "live",
+      "channelId": "UC-3KUD8HDCaBSkIbbdCF7ig",
+      "channelName": "Uchuujin Ai [宇宙人愛] EN",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "♡ YOOO IS THAT ANOTHER VTUBER DEBUT?!? New Outfit! Birthday Celebration! ♡",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_uchuujin_ai-640x360.jpg",
+      "publishedAt": "2026-11-29T11:00:26Z",
+      "scheduledStart": "2026-11-29T11:00:26Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-3KUD8HDCaBSkIbbdCF7ig",
+          "name": "Uchuujin Ai [宇宙人愛] EN",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 92,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:33:05.264Z",
+      "updatedAt": "2026-11-29T11:33:05.264Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315726263150",
+      "platform": "twitch",
+      "url": "https://twitch.tv/nolz_bb",
+      "type": "live",
+      "channelId": "UCL9E_Xd0XOCtlJsd-kL-tBQ",
+      "channelName": "巧酥脆片",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "✦ʚ♡ɞ✦1129｜藍色星原終於修好了 嚴肅狂推走起.ᐟ.ᐟ｜自主訂閱拚拚｜掛台聲音記得開5%呀ꕤ˚⊹₊ @nolz_bb",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nolz_bb-640x360.jpg",
+      "publishedAt": "2026-11-29T08:42:42Z",
+      "scheduledStart": "2026-11-29T08:42:42Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCL9E_Xd0XOCtlJsd-kL-tBQ",
+          "name": "巧酥脆片",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 15,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:32:58.643Z",
+      "updatedAt": "2026-11-29T11:32:58.643Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316787819762",
       "platform": "twitch",
       "url": "https://twitch.tv/raven_ouo",
@@ -399,9 +493,9 @@
       "publishedAt": "2026-11-29T02:58:49Z",
       "scheduledStart": "2026-11-29T02:58:49Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-29T11:33:01.075Z",
+      "duration": 30852,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -421,7 +515,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-29T02:51:25.005Z",
-      "updatedAt": "2026-11-29T02:51:25.005Z",
+      "updatedAt": "2026-11-29T11:33:01.075Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3977,7 +4071,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-29T02:51:28.141Z",
+      "updatedAt": "2026-11-29T11:33:05.264Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4447,7 +4541,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-11-29T02:51:18.696Z",
+      "updatedAt": "2026-11-29T11:33:04.777Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4640,6 +4734,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "OdE66n6eMrc",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCDb47NT3QzoCiorDtK9C_qg",
+      "channelName": "蕾兒 Rayer - ACGlive",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【Vtuber】午安! 週末你在做什麼呀，要不要來聊聊天呀【雜談 | SC回顧9月】#ACGlive #蕾兒",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCDb47NT3QzoCiorDtK9C_qg",
+          "name": "蕾兒 Rayer - ACGlive",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:33:10.695Z",
+      "updatedAt": "2026-11-29T11:33:10.695Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "oFDyqzs-wHk",
       "platform": "youtube",
       "type": "live",
@@ -4682,7 +4823,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
-      "updatedAt": "2026-11-29T02:51:29.251Z",
+      "updatedAt": "2026-11-29T11:32:58.643Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4870,7 +5011,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-29T02:51:18.696Z",
+      "updatedAt": "2026-11-29T11:33:04.777Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

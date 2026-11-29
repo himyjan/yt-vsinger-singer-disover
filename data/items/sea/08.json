@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:11:34.683Z",
+  "generatedAt": "2026-11-29T11:52:16.078Z",
   "items": [
     {
       "id": "kAfkdrlU5Og",
@@ -93,6 +93,153 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-28T04:53:59.935Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316412656618",
+      "platform": "twitch",
+      "url": "https://twitch.tv/athrunvt",
+      "type": "live",
+      "channelId": "UCdpc--XnQwiZf-ilDnNIVuw",
+      "channelName": "AthrunVT | Athrun Pendragon Ch. | アスラン・ペンドラゴン",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Wuthering Waves : 3.7 – Prism's Illusion, Heart's Illumination",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_athrunvt-640x360.jpg",
+      "publishedAt": "2026-11-29T11:41:09Z",
+      "scheduledStart": "2026-11-29T11:41:09Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCdpc--XnQwiZf-ilDnNIVuw",
+          "name": "AthrunVT | Athrun Pendragon Ch. | アスラン・ペンドラゴン",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 2,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:33:04.777Z",
+      "updatedAt": "2026-11-29T11:33:04.777Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316412611178",
+      "platform": "twitch",
+      "url": "https://twitch.tv/jeiahn",
+      "type": "live",
+      "channelId": "UCa0WKtQxZqG8SsQMPb71DSA",
+      "channelName": "Jei",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "♡ GAMING ♡ deadlock weeee  | !asmr !voicepack !gank !throne !socials @jeiahn",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jeiahn-640x360.jpg",
+      "publishedAt": "2026-11-29T11:29:19Z",
+      "scheduledStart": "2026-11-29T11:29:19Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCa0WKtQxZqG8SsQMPb71DSA",
+          "name": "Jei",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 16,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:33:05.264Z",
+      "updatedAt": "2026-11-29T11:33:05.264Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316412393834",
+      "platform": "twitch",
+      "url": "https://twitch.tv/maselch",
+      "type": "live",
+      "channelId": "UCflcFkCnktz5qH3ub3Lg9kA",
+      "channelName": "Masel Cruz Ch.",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[Abiotic Factor]First time playing with @luna_tic_exe",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maselch-640x360.jpg",
+      "publishedAt": "2026-11-29T10:18:41Z",
+      "scheduledStart": "2026-11-29T10:18:41Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCflcFkCnktz5qH3ub3Lg9kA",
+          "name": "Masel Cruz Ch.",
+          "kind": "virtual",
+          "region": "sea"
+        },
+        {
+          "channelId": null,
+          "name": "@luna_tic_exe",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 6,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:33:04.777Z",
+      "updatedAt": "2026-11-29T11:33:04.777Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1919,7 +2066,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.117Z",
-      "updatedAt": "2026-11-29T02:51:29.251Z",
+      "updatedAt": "2026-11-29T11:32:58.643Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

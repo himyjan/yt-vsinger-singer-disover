@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:11:34.683Z",
+  "generatedAt": "2026-11-29T11:52:16.078Z",
   "items": [
+    {
+      "id": "NRApSxU_8so",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCX0cTk3wGstI7MbvJJKxwnA",
+      "channelName": "베르티엔",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "unknown",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[2026.11.26]",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-29T11:32:58.430Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-29T11:32:58.430Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCX0cTk3wGstI7MbvJJKxwnA",
+          "name": "베르티엔",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-28T13:55:01.462Z",
+      "updatedAt": "2026-11-29T11:32:58.430Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "317988058999",
       "platform": "twitch",
@@ -23,9 +70,9 @@
       "publishedAt": "2026-11-29T01:14:37Z",
       "scheduledStart": "2026-11-29T01:14:37Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-29T11:32:58.066Z",
+      "duration": 37101,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -45,7 +92,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-29T02:51:21.024Z",
-      "updatedAt": "2026-11-29T02:51:21.024Z",
+      "updatedAt": "2026-11-29T11:32:58.066Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -144,20 +191,20 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "NRApSxU_8so",
+      "id": "8M2BEO6dw-A",
       "platform": "youtube",
       "type": "live",
-      "channelId": "UCX0cTk3wGstI7MbvJJKxwnA",
-      "channelName": "베르티엔",
+      "channelId": "UC7Bb4I4tUzj1ftJI918QJsA",
+      "channelName": "Seldea Ch. 셀데아",
       "channelKind": "virtual",
       "region": "kr",
-      "gender": "unknown",
+      "gender": "female",
       "languages": [
         "ko"
       ],
       "isAi": false,
-      "variant": "unknown",
-      "title": "[2026.11.26]",
+      "variant": "female_vtuber",
+      "title": "【黑3DIO/ASMR】so cold...【#Vtuber】",
       "description": null,
       "thumbnail": null,
       "publishedAt": null,
@@ -173,8 +220,8 @@
       "isCollab": false,
       "collaborators": [
         {
-          "channelId": "UCX0cTk3wGstI7MbvJJKxwnA",
-          "name": "베르티엔",
+          "channelId": "UC7Bb4I4tUzj1ftJI918QJsA",
+          "name": "Seldea Ch. 셀데아",
           "kind": "virtual",
           "region": "kr"
         }
@@ -185,8 +232,55 @@
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
-      "addedAt": "2026-11-28T13:55:01.462Z",
-      "updatedAt": "2026-11-29T02:51:41.582Z",
+      "addedAt": "2026-11-29T11:33:10.695Z",
+      "updatedAt": "2026-11-29T11:33:10.695Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "HgoKjpGvwA4",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC-s5vxXTaXyFLw8CZtzl_Fw",
+      "channelName": "유초린 Yuchorin",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "female",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "같이 노는 날",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-s5vxXTaXyFLw8CZtzl_Fw",
+          "name": "유초린 Yuchorin",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:32:58.430Z",
+      "updatedAt": "2026-11-29T11:32:58.430Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }
