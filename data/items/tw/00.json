@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T11:52:16.078Z",
+  "generatedAt": "2026-11-29T13:46:08.301Z",
   "items": [
     {
       "id": "VwQXd3pe9Mo",
@@ -4537,6 +4537,53 @@
       "source": "api",
       "addedAt": "2026-11-28T13:35:20.012Z",
       "updatedAt": "2026-11-28T13:35:20.012Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316850372851",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC_U1k4TURcVrxzr8AJGf52Q",
+      "channelName": "伊恩 ‧ 法爾曼 / Aeon Falmen",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "1129【雰】狐仙遊戲冷氣卡爭奪戰！→ 雜 → RE4 愛沒事找事做的愛事莉",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_U1k4TURcVrxzr8AJGf52Q",
+          "name": "伊恩 ‧ 法爾曼 / Aeon Falmen",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 32,
+      "source": "api",
+      "addedAt": "2026-11-29T13:46:08.301Z",
+      "updatedAt": "2026-11-29T13:46:08.301Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

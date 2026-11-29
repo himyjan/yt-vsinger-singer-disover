@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T11:52:16.078Z",
+  "generatedAt": "2026-11-29T13:46:08.301Z",
   "items": [
     {
       "id": "O6AsvPpnGcY",
@@ -4631,6 +4631,53 @@
       "source": "api",
       "addedAt": "2026-11-27T14:18:38.980Z",
       "updatedAt": "2026-11-27T14:18:38.980Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316777635441",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC-BEqmEu9tMo2EfWyuiD6zA",
+      "channelName": "赤羽亞矢 Akahane Aya Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "♦ 2026.11.29 ♦ 燕雲支援DLSS5了欸!!｜ @ayaakahane ｜!軟性加班 !周邊【赤羽亞矢】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-BEqmEu9tMo2EfWyuiD6zA",
+          "name": "赤羽亞矢 Akahane Aya Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 165,
+      "source": "api",
+      "addedAt": "2026-11-29T13:46:08.301Z",
+      "updatedAt": "2026-11-29T13:46:08.301Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

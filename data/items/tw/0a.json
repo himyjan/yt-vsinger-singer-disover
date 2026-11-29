@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T11:52:16.078Z",
+  "generatedAt": "2026-11-29T13:46:08.301Z",
   "items": [
     {
       "id": "eKDd4unR8Yg",
@@ -5183,6 +5183,53 @@
       "source": "api",
       "addedAt": "2026-11-27T14:18:38.980Z",
       "updatedAt": "2026-11-27T14:18:38.980Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316790052466",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC1e5ekJ4223wPx3mZ6viTIA",
+      "channelName": "霓奈KIKIRARA",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【悖論Z2 - 野望】 - F18｜20261129 最終回｜晶落主題企劃｜GTA RP",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": "【悖論Z2",
+      "originalArtist": "野望】 - F18｜20261129 最終回｜晶落主題企劃｜GTA RP",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC1e5ekJ4223wPx3mZ6viTIA",
+          "name": "霓奈KIKIRARA",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 9,
+      "source": "api",
+      "addedAt": "2026-11-29T13:46:08.301Z",
+      "updatedAt": "2026-11-29T13:46:08.301Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

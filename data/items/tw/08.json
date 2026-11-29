@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T11:52:16.078Z",
+  "generatedAt": "2026-11-29T13:46:08.301Z",
   "items": [
     {
       "id": "wzjk1KfJKSA",
@@ -3743,6 +3743,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.228Z",
       "updatedAt": "2026-11-02T11:59:25.595Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316790071922",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC_KEI-aB1kt0qHnVC2xuX8g",
+      "channelName": "Gokusai Amae Ch. 極彩天繪",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【雜談】AI動物塗鴉才不是文創!我乾脆自己開一個品牌算了!【極彩天繪】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_KEI-aB1kt0qHnVC2xuX8g",
+          "name": "Gokusai Amae Ch. 極彩天繪",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 6,
+      "source": "api",
+      "addedAt": "2026-11-29T13:46:08.301Z",
+      "updatedAt": "2026-11-29T13:46:08.301Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316852086899",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC0rXfqm9zSH-XcGiQNq1q0g",
+      "channelName": "帕芙亞",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "11/29【帕芙亞 】| AI帕帕亂說話 | 全職無性無聲 | 賽博乞丐",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0rXfqm9zSH-XcGiQNq1q0g",
+          "name": "帕芙亞",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 19,
+      "source": "api",
+      "addedAt": "2026-11-29T13:46:08.301Z",
+      "updatedAt": "2026-11-29T13:46:08.301Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T11:52:16.078Z",
+  "generatedAt": "2026-11-29T13:46:08.301Z",
   "items": [
     {
       "id": "7PsneKntpV4",
@@ -3888,6 +3888,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
       "updatedAt": "2026-11-02T12:03:06.070Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315726621678",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC0Y6F96OILeUKJM2IPCEJ5g",
+      "channelName": "Enola Ch. 愛諾拉",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "11/29 @beibei69 地陪人終於有電腦了 !桌布圖 !鼠標 !魔儲┃掛台感謝♡ @enola0305 ｜愛諾拉ღ",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0Y6F96OILeUKJM2IPCEJ5g",
+          "name": "Enola Ch. 愛諾拉",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 20,
+      "source": "api",
+      "addedAt": "2026-11-29T13:46:08.301Z",
+      "updatedAt": "2026-11-29T13:46:08.301Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
