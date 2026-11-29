@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T21:54:45.003Z",
+  "generatedAt": "2026-11-29T03:11:34.683Z",
   "items": [
     {
       "id": "SMMBLZ_evZg",
@@ -46,6 +46,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316385916905",
+      "platform": "twitch",
+      "url": "https://twitch.tv/yudineaki",
+      "type": "live",
+      "channelId": "UCa2U4kUvnv3B7Tq18ATxCbw",
+      "channelName": "YudineAki ユディーン秋",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "Valheim day five ~ Mountain ~",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yudineaki-640x360.jpg",
+      "publishedAt": "2026-11-29T03:07:48Z",
+      "scheduledStart": "2026-11-29T03:07:48Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCa2U4kUvnv3B7Tq18ATxCbw",
+          "name": "YudineAki ユディーン秋",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 0,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T02:51:25.349Z",
+      "updatedAt": "2026-11-29T02:51:25.349Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -117,9 +164,9 @@
       "publishedAt": "2026-11-28T20:17:48Z",
       "scheduledStart": "2026-11-28T20:17:48Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-29T02:51:28.141Z",
+      "duration": 23620,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T21:35:03.788Z",
-      "updatedAt": "2026-11-28T21:35:03.788Z",
+      "updatedAt": "2026-11-29T02:51:28.141Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1644,7 +1691,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T21:35:03.788Z",
-      "updatedAt": "2026-11-28T21:35:03.788Z",
+      "updatedAt": "2026-11-29T02:51:28.141Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1691,7 +1738,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:33.129Z",
-      "updatedAt": "2026-11-28T21:34:59.020Z",
+      "updatedAt": "2026-11-29T02:51:25.005Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1785,7 +1832,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-27T17:58:40.188Z",
-      "updatedAt": "2026-11-28T21:34:59.020Z",
+      "updatedAt": "2026-11-29T02:51:25.005Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1809,7 +1856,7 @@
       "publishedAt": null,
       "scheduledStart": "2027-01-01T16:45:00.000Z",
       "actualStart": null,
-      "isMember": false,
+      "isMember": null,
       "actualEnd": null,
       "duration": null,
       "status": "upcoming",
@@ -1832,7 +1879,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
-      "updatedAt": "2026-11-02T11:59:29.225Z",
+      "updatedAt": "2026-11-29T02:51:41.582Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

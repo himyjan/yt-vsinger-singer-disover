@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:15:59.180Z",
+  "generatedAt": "2026-11-29T03:11:34.683Z",
   "items": [
     {
       "id": "GEw-ODKXVdA",
@@ -46,6 +46,53 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-28T13:54:57.700Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "yU-qEzQQAm4",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCYPJKyflH1e8nG3HfQTr6ew",
+      "channelName": "摩西子Moseko ch.",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【 周表 】此直播顯示僅用於聊天與更新周表",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/yU-qEzQQAm4/hq720.jpg",
+      "publishedAt": "2027-02-20T09:00:00.000Z",
+      "scheduledStart": "2027-02-20T09:00:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-11-29T02:51:22.863Z",
+      "duration": -7193318,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCYPJKyflH1e8nG3HfQTr6ew",
+          "name": "摩西子Moseko ch.",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:16.423Z",
+      "updatedAt": "2026-11-29T02:51:22.863Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -327,53 +374,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:33.129Z",
       "updatedAt": "2026-11-28T04:53:57.228Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "yU-qEzQQAm4",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCYPJKyflH1e8nG3HfQTr6ew",
-      "channelName": "摩西子Moseko ch.",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "unknown",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【 周表 】此直播顯示僅用於聊天與更新周表",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/yU-qEzQQAm4/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-02-20T09:00:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCYPJKyflH1e8nG3HfQTr6ew",
-          "name": "摩西子Moseko ch.",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:16.423Z",
-      "updatedAt": "2026-11-02T11:59:31.129Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

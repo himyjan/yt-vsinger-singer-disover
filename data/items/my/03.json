@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T21:54:45.003Z",
+  "generatedAt": "2026-11-29T03:11:34.683Z",
   "items": [
+    {
+      "id": "f4voFGlbDKA",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC6K8U2nr5v6lGJscsy3wGEA",
+      "channelName": "NOIR 諾厄",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【行程表】",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/f4voFGlbDKA/hq720.jpg",
+      "publishedAt": "2028-08-31T12:00:00.000Z",
+      "scheduledStart": "2028-08-31T12:00:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-11-29T02:51:22.863Z",
+      "duration": -55415318,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC6K8U2nr5v6lGJscsy3wGEA",
+          "name": "NOIR 諾厄",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:19.448Z",
+      "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "eUyNq6i53bU",
       "platform": "youtube",
@@ -93,6 +140,53 @@
       "source": "api",
       "addedAt": "2026-11-02T05:52:58.691Z",
       "updatedAt": "2026-11-27T23:15:34.053Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316385605865",
+      "platform": "twitch",
+      "url": "https://twitch.tv/hybridstew",
+      "type": "live",
+      "channelId": "UCUcQHMD9zDU2J-pQsnTR8gg",
+      "channelName": "HybridStew",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Hunting or something else? | Caption available | !youtube !burn",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hybridstew-640x360.jpg",
+      "publishedAt": "2026-11-29T01:19:56Z",
+      "scheduledStart": "2026-11-29T01:19:56Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCUcQHMD9zDU2J-pQsnTR8gg",
+          "name": "HybridStew",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 3,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T02:51:41.582Z",
+      "updatedAt": "2026-11-29T02:51:41.582Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -611,53 +705,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "f4voFGlbDKA",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC6K8U2nr5v6lGJscsy3wGEA",
-      "channelName": "NOIR 諾厄",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "unknown",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【行程表】",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/f4voFGlbDKA/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2028-08-31T12:00:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC6K8U2nr5v6lGJscsy3wGEA",
-          "name": "NOIR 諾厄",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:19.448Z",
-      "updatedAt": "2026-11-02T11:59:38.249Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "gNQhzPwiwtM",
       "platform": "youtube",
       "type": "live",
@@ -747,7 +794,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-11-28T21:34:55.519Z",
+      "updatedAt": "2026-11-29T02:51:29.251Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

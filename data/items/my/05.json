@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T21:54:45.003Z",
+  "generatedAt": "2026-11-29T03:11:34.683Z",
   "items": [
+    {
+      "id": "fOoSqyr8QAA",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCuLeScJPrKN6X2yCMKcP2DA",
+      "channelName": "Yui Ch.華宮結",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【FREE CHAT/周表】此待機閒不直播 只更新周表",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/fOoSqyr8QAA/hq720.jpg",
+      "publishedAt": "2027-11-26T15:45:00.000Z",
+      "scheduledStart": "2027-11-26T15:45:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-29T02:51:22.863Z",
+      "duration": -31323218,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCuLeScJPrKN6X2yCMKcP2DA",
+          "name": "Yui Ch.華宮結",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:33.129Z",
+      "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316405399530",
       "platform": "twitch",
@@ -619,53 +666,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
       "updatedAt": "2026-11-26T23:49:54.532Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "fOoSqyr8QAA",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCuLeScJPrKN6X2yCMKcP2DA",
-      "channelName": "Yui Ch.華宮結",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "female",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【FREE CHAT/周表】此待機閒不直播 只更新周表",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/fOoSqyr8QAA/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-11-26T15:45:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCuLeScJPrKN6X2yCMKcP2DA",
-          "name": "Yui Ch.華宮結",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:33.129Z",
-      "updatedAt": "2026-11-28T21:34:58.143Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

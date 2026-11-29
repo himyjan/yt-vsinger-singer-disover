@@ -1,7 +1,101 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T21:54:45.003Z",
+  "generatedAt": "2026-11-29T03:11:34.683Z",
   "items": [
+    {
+      "id": "BEbAnvu_4kw",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCgexPS9fwEtLTCM8VZnEpjA",
+      "channelName": "Marin Goldlock Ch.『 Re:Memories 』",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "SATU MALAM BERSAMA PACARMU...... ♡",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/BEbAnvu_4kw/hq720.jpg",
+      "publishedAt": "2028-09-30T13:00:00.000Z",
+      "scheduledStart": "2028-09-30T13:00:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-29T02:51:22.863Z",
+      "duration": -58010918,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCgexPS9fwEtLTCM8VZnEpjA",
+          "name": "Marin Goldlock Ch.『 Re:Memories 』",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-30T04:35:35.383Z",
+      "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "322649363163",
+      "platform": "twitch",
+      "url": "https://twitch.tv/veraxli",
+      "type": "live",
+      "channelId": "UCJuVUm2Bl9gzzLOWPgtPATQ",
+      "channelName": "veraxli",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[18+] retired libero attempts to play dont let the balloon touch the floor again w/ @shojussy | Just Volleyball",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_veraxli-640x360.jpg",
+      "publishedAt": "2026-11-29T02:59:30Z",
+      "scheduledStart": "2026-11-29T02:59:30Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCJuVUm2Bl9gzzLOWPgtPATQ",
+          "name": "veraxli",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 14,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T02:51:28.141Z",
+      "updatedAt": "2026-11-29T02:51:28.141Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "5TPyZip0p30",
       "platform": "youtube",
@@ -564,53 +658,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "BEbAnvu_4kw",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCgexPS9fwEtLTCM8VZnEpjA",
-      "channelName": "Marin Goldlock Ch.『 Re:Memories 』",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "female",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "SATU MALAM BERSAMA PACARMU...... ♡",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/BEbAnvu_4kw/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2028-09-30T13:00:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCgexPS9fwEtLTCM8VZnEpjA",
-          "name": "Marin Goldlock Ch.『 Re:Memories 』",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-28T21:34:58.143Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "CU9VErwsdeg",
       "platform": "youtube",
       "type": "live",
@@ -654,6 +701,53 @@
       "source": "api",
       "addedAt": "2026-11-27T23:15:31.815Z",
       "updatedAt": "2026-11-28T13:55:13.893Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "DLQNue-5pJs",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCNxVjO6s2S73xxtifqK6XNA",
+      "channelName": "Luciel R.",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【MORNING STREAM】UCAPIN SELAMAT PAGI KE VIEWER YANG BARU MASUK 😮‍💨😊",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCNxVjO6s2S73xxtifqK6XNA",
+          "name": "Luciel R.",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T02:51:25.005Z",
+      "updatedAt": "2026-11-29T02:51:25.005Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -794,7 +888,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-11-28T21:35:03.788Z",
+      "updatedAt": "2026-11-29T02:51:28.141Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -841,7 +935,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-11-28T21:35:01.256Z",
+      "updatedAt": "2026-11-29T02:51:21.024Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

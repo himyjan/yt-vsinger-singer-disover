@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T21:54:45.003Z",
+  "generatedAt": "2026-11-29T03:11:34.683Z",
   "items": [
+    {
+      "id": "316358424168",
+      "platform": "twitch",
+      "url": "https://twitch.tv/nekomeenn",
+      "type": "live",
+      "channelId": "UCaLZjpbuvXEffFXqlxHiWjA",
+      "channelName": "Neko meen",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "มาวาดเล่นก่อน อยากวาดเล่นมานานแระ เสร็จเดี๋ยวเคลียร์งานมอที่เหลือต่อคั้บผ้ม",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nekomeenn-640x360.jpg",
+      "publishedAt": "2026-11-29T01:15:59Z",
+      "scheduledStart": "2026-11-29T01:15:59Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCaLZjpbuvXEffFXqlxHiWjA",
+          "name": "Neko meen",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 65,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T02:51:28.141Z",
+      "updatedAt": "2026-11-29T02:51:28.141Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "bamB0Ma9lWk",
       "platform": "youtube",
@@ -1270,7 +1317,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-11-28T21:34:59.872Z",
+      "updatedAt": "2026-11-29T02:51:41.582Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

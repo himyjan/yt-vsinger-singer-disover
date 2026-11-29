@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T21:54:45.003Z",
+  "generatedAt": "2026-11-29T03:11:34.683Z",
   "items": [
+    {
+      "id": "6I0N5aAw_fs",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCegLyS8Y2RXmq2rTTKzKmEA",
+      "channelName": "Chiyo ch. 羽狐神ちよ",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "female",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "💙 ᴍᴏɴᴛʜ ꜱᴄʜᴇᴅᴜʟᴇ 𝕄𝔸𝕐    ✨ 𝙁𝙍𝙀𝙀 𝘾𝙃𝘼𝙏✨",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/6I0N5aAw_fs/hq720.jpg",
+      "publishedAt": "2026-12-31T15:45:00.000Z",
+      "scheduledStart": "2026-12-31T15:45:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-11-29T02:51:22.863Z",
+      "duration": -2811218,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCegLyS8Y2RXmq2rTTKzKmEA",
+          "name": "Chiyo ch. 羽狐神ちよ",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:23.567Z",
+      "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "315754773104",
       "platform": "twitch",
@@ -931,54 +978,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
-      "updatedAt": "2026-11-28T21:34:55.519Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "6I0N5aAw_fs",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCegLyS8Y2RXmq2rTTKzKmEA",
-      "channelName": "Chiyo ch. 羽狐神ちよ",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "female",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "💙 ᴍᴏɴᴛʜ ꜱᴄʜᴇᴅᴜʟᴇ 𝕄𝔸𝕐    ✨ 𝙁𝙍𝙀𝙀 𝘾𝙃𝘼𝙏✨",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/6I0N5aAw_fs/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2026-12-31T15:45:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCegLyS8Y2RXmq2rTTKzKmEA",
-          "name": "Chiyo ch. 羽狐神ちよ",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-11-02T11:59:39.129Z",
+      "updatedAt": "2026-11-29T02:51:29.251Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1119,7 +1119,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-11-28T21:34:50.368Z",
+      "updatedAt": "2026-11-29T02:51:18.696Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T21:54:45.003Z",
+  "generatedAt": "2026-11-29T03:11:34.683Z",
   "items": [
     {
       "id": "l8ZkSW7XTvM",
@@ -46,6 +46,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "DFV0Ki7_GT8",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCUoxyUU0ikJ3a_Mi_elYAIQ",
+      "channelName": "月川 MoonRiver 【直播區】 VTuber",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "⏰月川的本周直播時間表⏰（非待機室）",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/DFV0Ki7_GT8/hq720.jpg",
+      "publishedAt": "2026-12-31T15:59:00.000Z",
+      "scheduledStart": "2026-12-31T15:59:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-11-29T02:51:22.863Z",
+      "duration": -2812058,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCUoxyUU0ikJ3a_Mi_elYAIQ",
+          "name": "月川 MoonRiver 【直播區】 VTuber",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-01T04:35:27.571Z",
+      "updatedAt": "2026-11-29T02:51:22.863Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -608,54 +655,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:17.489Z",
-      "updatedAt": "2026-11-28T21:34:59.020Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "DFV0Ki7_GT8",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCUoxyUU0ikJ3a_Mi_elYAIQ",
-      "channelName": "月川 MoonRiver 【直播區】 VTuber",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "⏰月川的本周直播時間表⏰（非待機室）",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/DFV0Ki7_GT8/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2026-12-31T15:59:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCUoxyUU0ikJ3a_Mi_elYAIQ",
-          "name": "月川 MoonRiver 【直播區】 VTuber",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-01T04:35:27.571Z",
-      "updatedAt": "2026-11-02T11:59:38.249Z",
+      "updatedAt": "2026-11-29T02:51:25.005Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T14:18:38.980Z",
+  "generatedAt": "2026-11-29T03:11:34.683Z",
   "items": [
+    {
+      "id": "A6m56-riMjQ",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCnzKoy4Lgvxpz8Vlks9dXvg",
+      "channelName": "Zuri Fuyuki Ch.【V2V】",
+      "channelKind": "virtual",
+      "region": "cn",
+      "gender": "female",
+      "languages": [
+        "zh-Hans"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【Weekly Schedule 🐚🫧】",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/A6m56-riMjQ/hq720.jpg",
+      "publishedAt": "2027-07-14T11:00:00.000Z",
+      "scheduledStart": "2027-07-14T11:00:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-11-29T02:51:22.863Z",
+      "duration": -19642118,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCnzKoy4Lgvxpz8Vlks9dXvg",
+          "name": "Zuri Fuyuki Ch.【V2V】",
+          "kind": "virtual",
+          "region": "cn"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:20.180Z",
+      "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "0ueX0qTPH1Y",
       "platform": "youtube",
@@ -46,53 +93,6 @@
       "source": "api",
       "addedAt": "2026-10-27T17:58:40.188Z",
       "updatedAt": "2026-11-26T23:49:45.482Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "A6m56-riMjQ",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCnzKoy4Lgvxpz8Vlks9dXvg",
-      "channelName": "Zuri Fuyuki Ch.【V2V】",
-      "channelKind": "virtual",
-      "region": "cn",
-      "gender": "female",
-      "languages": [
-        "zh-Hans"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【Weekly Schedule 🐚🫧】",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/A6m56-riMjQ/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-07-14T11:00:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCnzKoy4Lgvxpz8Vlks9dXvg",
-          "name": "Zuri Fuyuki Ch.【V2V】",
-          "kind": "virtual",
-          "region": "cn"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-11-02T11:59:38.335Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

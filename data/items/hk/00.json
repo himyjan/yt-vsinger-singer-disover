@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T21:54:45.003Z",
+  "generatedAt": "2026-11-29T03:11:34.683Z",
   "items": [
     {
       "id": "CCnU3p-PcY0",
@@ -93,6 +93,53 @@
       "source": "api",
       "addedAt": "2026-11-02T11:59:40.570Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "BHn9Nppt3RE",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCrvKw1lyyvTOu_4133QmAsw",
+      "channelName": "DS VPet ch.",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "被社會選中的大人...",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/BHn9Nppt3RE/hqdefault.jpg",
+      "publishedAt": "2027-08-01T04:00:00.000Z",
+      "scheduledStart": "2027-08-01T04:00:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-29T02:51:22.863Z",
+      "duration": -21172118,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCrvKw1lyyvTOu_4133QmAsw",
+          "name": "DS VPet ch.",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-30T04:35:35.383Z",
+      "updatedAt": "2026-11-29T02:51:22.863Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1030,7 +1077,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-11-28T21:34:55.519Z",
+      "updatedAt": "2026-11-29T02:51:29.251Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1078,53 +1125,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
       "updatedAt": "2026-11-02T11:59:34.145Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "BHn9Nppt3RE",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCrvKw1lyyvTOu_4133QmAsw",
-      "channelName": "DS VPet ch.",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "被社會選中的大人...",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/BHn9Nppt3RE/hqdefault.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-08-01T04:00:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCrvKw1lyyvTOu_4133QmAsw",
-          "name": "DS VPet ch.",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-28T21:34:58.143Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

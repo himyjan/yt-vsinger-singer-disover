@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T21:54:45.003Z",
+  "generatedAt": "2026-11-29T03:11:34.683Z",
   "items": [
     {
       "id": "X4-YLkBo52Y",
@@ -97,6 +97,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "oYvIxFUiwWY",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCeRQQKNN3gS84gHWmyO2egg",
+      "channelName": "Naffy ch. Euphora",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【Schedule - ตารางประจำอาทิตย์】",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/oYvIxFUiwWY/hq720.jpg",
+      "publishedAt": "2027-10-25T17:00:00.000Z",
+      "scheduledStart": "2027-10-25T17:00:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-11-29T02:51:22.863Z",
+      "duration": -28562918,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": "【Schedule",
+      "originalArtist": "ตารางประจำอาทิตย์】",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCeRQQKNN3gS84gHWmyO2egg",
+          "name": "Naffy ch. Euphora",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:25.311Z",
+      "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316356952040",
       "platform": "twitch",
       "url": "https://twitch.tv/kaimonvt",
@@ -117,9 +164,9 @@
       "publishedAt": "2026-11-28T15:00:06Z",
       "scheduledStart": "2026-11-28T15:00:06Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-29T02:51:18.696Z",
+      "duration": 42672,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T21:34:50.368Z",
-      "updatedAt": "2026-11-28T21:34:50.368Z",
+      "updatedAt": "2026-11-29T02:51:18.696Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1646,7 +1693,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-11-28T21:34:55.519Z",
+      "updatedAt": "2026-11-29T02:51:29.251Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1788,53 +1835,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
       "updatedAt": "2026-11-02T11:59:40.570Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "oYvIxFUiwWY",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCeRQQKNN3gS84gHWmyO2egg",
-      "channelName": "Naffy ch. Euphora",
-      "channelKind": "virtual",
-      "region": "sea",
-      "gender": "unknown",
-      "languages": [
-        "en"
-      ],
-      "isAi": false,
-      "variant": "unknown",
-      "title": "【Schedule - ตารางประจำอาทิตย์】",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/oYvIxFUiwWY/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-10-25T17:00:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": "【Schedule",
-      "originalArtist": "ตารางประจำอาทิตย์】",
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCeRQQKNN3gS84gHWmyO2egg",
-          "name": "Naffy ch. Euphora",
-          "kind": "virtual",
-          "region": "sea"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:25.311Z",
-      "updatedAt": "2026-11-02T11:59:29.225Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }
