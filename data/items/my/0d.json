@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T11:52:16.078Z",
+  "generatedAt": "2026-11-29T20:18:42.483Z",
   "items": [
     {
       "id": "913ZKnn-pbs",
@@ -50,6 +50,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "OgUkM9tIG-A",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCDVE5wD1AU2RMcarC3i7h3A",
+      "channelName": "Eiten Dylus Ch.",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "MERCENARY'S STREAM SCHEDULE! (19/10- 23/10)",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/OgUkM9tIG-A/hq720.jpg",
+      "publishedAt": "2027-04-27T16:00:00.000Z",
+      "scheduledStart": "2027-04-27T16:00:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-11-29T19:58:51.308Z",
+      "duration": -12859269,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCDVE5wD1AU2RMcarC3i7h3A",
+          "name": "Eiten Dylus Ch.",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:17.489Z",
+      "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316411293802",
       "platform": "twitch",
       "url": "https://twitch.tv/mofusakura",
@@ -70,9 +117,9 @@
       "publishedAt": "2026-11-29T04:19:34Z",
       "scheduledStart": "2026-11-29T04:19:34Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-29T19:58:56.387Z",
+      "duration": 56362,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -92,7 +139,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-29T11:32:58.430Z",
-      "updatedAt": "2026-11-29T11:32:58.430Z",
+      "updatedAt": "2026-11-29T19:58:56.387Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -521,54 +568,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-24T09:06:25.613Z",
-      "updatedAt": "2026-11-29T11:32:58.430Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "OgUkM9tIG-A",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCDVE5wD1AU2RMcarC3i7h3A",
-      "channelName": "Eiten Dylus Ch.",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "male",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "MERCENARY'S STREAM SCHEDULE! (19/10- 23/10)",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/OgUkM9tIG-A/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-04-27T16:00:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCDVE5wD1AU2RMcarC3i7h3A",
-          "name": "Eiten Dylus Ch.",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:17.489Z",
-      "updatedAt": "2026-11-02T11:59:30.862Z",
+      "updatedAt": "2026-11-29T19:58:56.387Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

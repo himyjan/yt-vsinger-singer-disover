@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T21:54:45.003Z",
+  "generatedAt": "2026-11-29T20:18:42.483Z",
   "items": [
+    {
+      "id": "YUoMGTOHolM",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCAvgb_vH6H-243fYGYXGbKQ",
+      "channelName": "彌亞Mia HKVtuber",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【お知らせ】Weekly Schedule",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/YUoMGTOHolM/hq720.jpg",
+      "publishedAt": "2027-12-31T15:45:00.000Z",
+      "scheduledStart": "2027-12-31T15:45:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-11-29T19:58:51.308Z",
+      "duration": -34285569,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCAvgb_vH6H-243fYGYXGbKQ",
+          "name": "彌亞Mia HKVtuber",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:17.489Z",
+      "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "27HPz2zeRak",
       "platform": "youtube",
@@ -46,6 +93,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "SkzBWlMP_tg",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCkrvEQBo801bueDFjwCCtWg",
+      "channelName": "綾野凜-Ayano Rin【Vtuber】",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "female",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "本周(2-8.11)的日程表~  【Vtuber/綾野凜 - Ayano Rin】",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/SkzBWlMP_tg/hq720.jpg",
+      "publishedAt": "2026-12-31T04:00:00.000Z",
+      "scheduledStart": "2026-12-31T04:00:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-11-29T19:58:51.308Z",
+      "duration": -2707269,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": "本周(2-8.11)的日程表~ 【Vtuber/綾野凜",
+      "originalArtist": "Ayano Rin】",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCkrvEQBo801bueDFjwCCtWg",
+          "name": "綾野凜-Ayano Rin【Vtuber】",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-30T04:35:35.383Z",
+      "updatedAt": "2026-11-29T19:58:51.308Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1034,53 +1128,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "SkzBWlMP_tg",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCkrvEQBo801bueDFjwCCtWg",
-      "channelName": "綾野凜-Ayano Rin【Vtuber】",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "female",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "本周(2-8.11)的日程表~  【Vtuber/綾野凜 - Ayano Rin】",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/SkzBWlMP_tg/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2026-12-31T04:00:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": "本周(2-8.11)的日程表~ 【Vtuber/綾野凜",
-      "originalArtist": "Ayano Rin】",
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCkrvEQBo801bueDFjwCCtWg",
-          "name": "綾野凜-Ayano Rin【Vtuber】",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-02T11:59:39.129Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "W1zUC69gYVk",
       "platform": "youtube",
       "type": "live",
@@ -1124,53 +1171,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
       "updatedAt": "2026-11-02T11:59:42.767Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "YUoMGTOHolM",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCAvgb_vH6H-243fYGYXGbKQ",
-      "channelName": "彌亞Mia HKVtuber",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【お知らせ】Weekly Schedule",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/YUoMGTOHolM/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-12-31T15:45:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCAvgb_vH6H-243fYGYXGbKQ",
-          "name": "彌亞Mia HKVtuber",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:17.489Z",
-      "updatedAt": "2026-11-02T11:59:30.862Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

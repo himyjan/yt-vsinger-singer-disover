@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T11:52:16.078Z",
+  "generatedAt": "2026-11-29T20:18:42.483Z",
   "items": [
     {
       "id": "X4-YLkBo52Y",
@@ -144,6 +144,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "6LpaDtBo040",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCgbWEAdzyJvdTRHYscubh2g",
+      "channelName": "Shirone Mika",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "female",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "《 SCHEDULE 》 💖 HÀNH TRÌNH CỦA CHÚNG TA🌙",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/6LpaDtBo040/hq720.jpg",
+      "publishedAt": "2027-07-24T05:00:00.000Z",
+      "scheduledStart": "2027-07-24T05:00:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-11-29T19:58:51.308Z",
+      "duration": -20422869,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCgbWEAdzyJvdTRHYscubh2g",
+          "name": "Shirone Mika",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:20.283Z",
+      "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316411903338",
       "platform": "twitch",
       "url": "https://twitch.tv/flaminkovt",
@@ -164,9 +211,9 @@
       "publishedAt": "2026-11-29T07:28:39Z",
       "scheduledStart": "2026-11-29T07:28:39Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-29T19:58:56.544Z",
+      "duration": 45017,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-29T11:32:58.643Z",
-      "updatedAt": "2026-11-29T11:32:58.643Z",
+      "updatedAt": "2026-11-29T19:58:56.544Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1740,54 +1787,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-11-29T11:32:58.643Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "6LpaDtBo040",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCgbWEAdzyJvdTRHYscubh2g",
-      "channelName": "Shirone Mika",
-      "channelKind": "virtual",
-      "region": "sea",
-      "gender": "female",
-      "languages": [
-        "en"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "《 SCHEDULE 》 💖 HÀNH TRÌNH CỦA CHÚNG TA🌙",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/6LpaDtBo040/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-07-24T05:00:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCgbWEAdzyJvdTRHYscubh2g",
-          "name": "Shirone Mika",
-          "kind": "virtual",
-          "region": "sea"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-11-02T11:59:27.253Z",
+      "updatedAt": "2026-11-29T19:58:56.544Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

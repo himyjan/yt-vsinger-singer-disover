@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:11:34.683Z",
+  "generatedAt": "2026-11-29T20:18:42.483Z",
   "items": [
+    {
+      "id": "q8og5o3PoLw",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCIgThQA-Zdc-MILMwaJTHPw",
+      "channelName": "鴆咲 ToriTori Ch.【紀元錄 Epoch Log】",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【烟雲十六聲 EP10】終於有時間繼續燕雲！！！ | 不要劇透暴雷 | 【鴆咲 ToriTori】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-29T19:58:51.308Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-29T19:58:51.308Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCIgThQA-Zdc-MILMwaJTHPw",
+          "name": "鴆咲 ToriTori Ch.【紀元錄 Epoch Log】",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T02:51:25.005Z",
+      "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316382645097",
       "platform": "twitch",
@@ -473,20 +520,20 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "q8og5o3PoLw",
+      "id": "oOiT9P8y3Ow",
       "platform": "youtube",
       "type": "live",
-      "channelId": "UCIgThQA-Zdc-MILMwaJTHPw",
-      "channelName": "鴆咲 ToriTori Ch.【紀元錄 Epoch Log】",
+      "channelId": "UC_b8jZp1pX7Bxm2L40IkPzg",
+      "channelName": "Amayuki Shiina Ch. 天雪夕納",
       "channelKind": "virtual",
       "region": "my",
-      "gender": "unknown",
+      "gender": "male",
       "languages": [
         "ms"
       ],
       "isAi": false,
-      "variant": "vtuber",
-      "title": "【烟雲十六聲 EP10】終於有時間繼續燕雲！！！ | 不要劇透暴雷 | 【鴆咲 ToriTori】",
+      "variant": "male_vtuber",
+      "title": "【一百万金币】我这个要捡到什么时候？！ | 天雪夕纳",
       "description": null,
       "thumbnail": null,
       "publishedAt": null,
@@ -502,8 +549,8 @@
       "isCollab": false,
       "collaborators": [
         {
-          "channelId": "UCIgThQA-Zdc-MILMwaJTHPw",
-          "name": "鴆咲 ToriTori Ch.【紀元錄 Epoch Log】",
+          "channelId": "UC_b8jZp1pX7Bxm2L40IkPzg",
+          "name": "Amayuki Shiina Ch. 天雪夕納",
           "kind": "virtual",
           "region": "my"
         }
@@ -514,8 +561,55 @@
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
-      "addedAt": "2026-11-29T02:51:25.005Z",
-      "updatedAt": "2026-11-29T02:51:25.005Z",
+      "addedAt": "2026-11-29T19:58:56.544Z",
+      "updatedAt": "2026-11-29T19:58:56.544Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "URdmeTPAtEA",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCC8mtSfYsfWVLEWjogA_vPA",
+      "channelName": "Haniartz",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[ Pusakversary 2026 ] HAPPY 5 YEARS!! ✨💙🎉",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCC8mtSfYsfWVLEWjogA_vPA",
+          "name": "Haniartz",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T19:58:51.323Z",
+      "updatedAt": "2026-11-29T19:58:51.323Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

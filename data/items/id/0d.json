@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T11:52:16.078Z",
+  "generatedAt": "2026-11-29T20:18:42.483Z",
   "items": [
     {
       "id": "5jm0l1pFpk4",
@@ -97,6 +97,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "q6ek1CJqnB0",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCPOwvJ2xelAGWyTEpRtlIAQ",
+      "channelName": "Jabberwock Tavern",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【THIS WEEK SCHEDULE】Also, free chat on the Tavern",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/q6ek1CJqnB0/hq720.jpg",
+      "publishedAt": "2026-12-31T17:00:00.000Z",
+      "scheduledStart": "2026-12-31T17:00:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-29T19:58:51.308Z",
+      "duration": -2754069,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCPOwvJ2xelAGWyTEpRtlIAQ",
+          "name": "Jabberwock Tavern",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-28T05:38:36.215Z",
+      "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316386681705",
       "platform": "twitch",
       "url": "https://twitch.tv/raddtrap",
@@ -117,9 +164,9 @@
       "publishedAt": "2026-11-29T07:08:52Z",
       "scheduledStart": "2026-11-29T07:08:52Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-29T19:58:56.387Z",
+      "duration": 46204,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-29T11:32:58.430Z",
-      "updatedAt": "2026-11-29T11:32:58.430Z",
+      "updatedAt": "2026-11-29T19:58:56.387Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -658,6 +705,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "h-qGFQilu_U",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCGorMsXpqD3Xu6-odQ70YvA",
+      "channelName": "Anyabunbun Ch.",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "(ID/EN) Setelah Kehilangan, Aku Memutuskan Untuk Mengembara | Where Winds Meet",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCGorMsXpqD3Xu6-odQ70YvA",
+          "name": "Anyabunbun Ch.",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T19:58:47.720Z",
+      "updatedAt": "2026-11-29T19:58:47.720Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "huBOWd40rjU",
       "platform": "youtube",
       "type": "live",
@@ -700,7 +794,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
-      "updatedAt": "2026-11-29T11:32:57.338Z",
+      "updatedAt": "2026-11-29T19:58:46.645Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -747,54 +841,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-29T02:51:21.024Z",
-      "updatedAt": "2026-11-29T11:32:58.066Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "q6ek1CJqnB0",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCPOwvJ2xelAGWyTEpRtlIAQ",
-      "channelName": "Jabberwock Tavern",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "male",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "unknown",
-      "title": "【THIS WEEK SCHEDULE】Also, free chat on the Tavern",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/q6ek1CJqnB0/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2026-12-31T17:00:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCPOwvJ2xelAGWyTEpRtlIAQ",
-          "name": "Jabberwock Tavern",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-28T05:38:36.215Z",
-      "updatedAt": "2026-11-28T04:53:59.935Z",
+      "updatedAt": "2026-11-29T19:58:56.053Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -841,7 +888,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-11-29T11:32:58.430Z",
+      "updatedAt": "2026-11-29T19:58:56.387Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

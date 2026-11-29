@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T11:52:16.078Z",
+  "generatedAt": "2026-11-29T20:18:42.483Z",
   "items": [
+    {
+      "id": "3TxNKzCYIDU",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC7CIrMkLDN8EpuhaL5i8kjw",
+      "channelName": "Tsukihara Yuika",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【 SCHEDULE 】 This is not a Stream~ You guys can Chat Here!",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/3TxNKzCYIDU/hq720.jpg",
+      "publishedAt": "2028-01-31T14:15:00.000Z",
+      "scheduledStart": "2028-01-31T14:15:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-11-29T19:58:51.308Z",
+      "duration": -36958569,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC7CIrMkLDN8EpuhaL5i8kjw",
+          "name": "Tsukihara Yuika",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:20.180Z",
+      "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "ongqpyQGFAc",
       "platform": "youtube",
@@ -794,53 +841,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:19.448Z",
       "updatedAt": "2026-11-02T11:59:38.249Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "3TxNKzCYIDU",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC7CIrMkLDN8EpuhaL5i8kjw",
-      "channelName": "Tsukihara Yuika",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "female",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【 SCHEDULE 】 This is not a Stream~ You guys can Chat Here!",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/3TxNKzCYIDU/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2028-01-31T14:15:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC7CIrMkLDN8EpuhaL5i8kjw",
-          "name": "Tsukihara Yuika",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-11-02T11:59:38.335Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

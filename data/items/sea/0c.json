@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T11:52:16.078Z",
+  "generatedAt": "2026-11-29T20:18:42.483Z",
   "items": [
+    {
+      "id": "a2_LMnZO2bE",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCmn9plmPAP1BsFyLe-Ji13g",
+      "channelName": "Micaela Michelle Ch.",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【🔴Drawquarium】ปลาหมมอคางคกขึ้นวอ「Micaela Michelle」",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-29T19:58:56.387Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-29T19:58:56.387Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCmn9plmPAP1BsFyLe-Ji13g",
+          "name": "Micaela Michelle Ch.",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:32:58.430Z",
+      "updatedAt": "2026-11-29T19:58:56.387Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "315738303983",
       "platform": "twitch",
@@ -40,12 +87,12 @@
       ],
       "isAcoustic": false,
       "tags": [],
-      "viewCount": 11,
+      "viewCount": 31,
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-29T11:33:10.695Z",
-      "updatedAt": "2026-11-29T11:33:10.695Z",
+      "updatedAt": "2026-11-29T19:58:57.142Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1275,53 +1322,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "a2_LMnZO2bE",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCmn9plmPAP1BsFyLe-Ji13g",
-      "channelName": "Micaela Michelle Ch.",
-      "channelKind": "virtual",
-      "region": "sea",
-      "gender": "unknown",
-      "languages": [
-        "en"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【🔴Drawquarium】ปลาหมมอคางคกขึ้นวอ「Micaela Michelle」",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCmn9plmPAP1BsFyLe-Ji13g",
-          "name": "Micaela Michelle Ch.",
-          "kind": "virtual",
-          "region": "sea"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-29T11:32:58.430Z",
-      "updatedAt": "2026-11-29T11:32:58.430Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "MtYJSkrwILw",
       "platform": "youtube",
       "type": "live",
@@ -1458,7 +1458,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-11-29T11:32:58.430Z",
+      "updatedAt": "2026-11-29T19:58:56.387Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }
