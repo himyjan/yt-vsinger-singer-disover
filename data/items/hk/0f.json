@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T20:18:42.483Z",
+  "generatedAt": "2026-11-30T02:21:00.330Z",
   "items": [
     {
       "id": "VBwlT0hvXxY",
@@ -234,6 +234,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316362472424",
+      "platform": "twitch",
+      "url": "https://twitch.tv/nixi",
+      "type": "live",
+      "channelId": "UCN33r-WunnmSp9_VE7b8LYg",
+      "channelName": "Nixi ASMR",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "(✿,,•ω•,,)♡ Get your tingles here |LIVE ASMR|NO ADS|NO GEN A.I| !tongue !merch !kofi !daily !d20 !dump !headpat !tingles !chomp",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nixi-640x360.jpg",
+      "publishedAt": "2026-11-30T00:55:53Z",
+      "scheduledStart": "2026-11-30T00:55:53Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCN33r-WunnmSp9_VE7b8LYg",
+          "name": "Nixi ASMR",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 222,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-30T01:52:49.222Z",
+      "updatedAt": "2026-11-30T01:52:49.222Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1077,7 +1124,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-11-29T19:58:51.323Z",
+      "updatedAt": "2026-11-30T01:53:11.621Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

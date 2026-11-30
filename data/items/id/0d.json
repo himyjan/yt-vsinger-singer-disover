@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T20:18:42.483Z",
+  "generatedAt": "2026-11-30T02:21:00.330Z",
   "items": [
     {
       "id": "5jm0l1pFpk4",
@@ -140,6 +140,53 @@
       "source": "api",
       "addedAt": "2026-10-28T05:38:36.215Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "kCRaE8xJSjc",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCI1EQcxft1T61sx3gT_tOrA",
+      "channelName": "Kapten Mala",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[ 艦これ | KanColle ] Mencari ikan sampai kelar",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-30T01:53:06.426Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-30T01:53:06.426Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCI1EQcxft1T61sx3gT_tOrA",
+          "name": "Kapten Mala",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T02:51:21.024Z",
+      "updatedAt": "2026-11-30T01:53:06.426Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -794,54 +841,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
-      "updatedAt": "2026-11-29T19:58:46.645Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "kCRaE8xJSjc",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCI1EQcxft1T61sx3gT_tOrA",
-      "channelName": "Kapten Mala",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "unknown",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "unknown",
-      "title": "[ 艦これ | KanColle ] Mencari ikan sampai kelar",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCI1EQcxft1T61sx3gT_tOrA",
-          "name": "Kapten Mala",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-29T02:51:21.024Z",
-      "updatedAt": "2026-11-29T19:58:56.053Z",
+      "updatedAt": "2026-11-30T01:53:08.300Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -888,7 +888,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-11-29T19:58:56.387Z",
+      "updatedAt": "2026-11-30T01:52:49.222Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

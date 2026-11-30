@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T20:18:42.483Z",
+  "generatedAt": "2026-11-30T02:21:00.330Z",
   "items": [
     {
       "id": "aixHSM-MMY4",
@@ -187,6 +187,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "Rzj7rv1_lVo",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCbZTKDpT_FeGnyanuwzUpYw",
+      "channelName": "神崎涼子【香港Vtuber】",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "female",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "縛 / 神崎涼子 cover",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-30T01:53:08.300Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-30T01:53:08.300Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCbZTKDpT_FeGnyanuwzUpYw",
+          "name": "神崎涼子【香港Vtuber】",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-27T04:48:42.823Z",
+      "updatedAt": "2026-11-30T01:53:08.300Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1305,54 +1352,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-11-29T19:58:56.387Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "Rzj7rv1_lVo",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCbZTKDpT_FeGnyanuwzUpYw",
-      "channelName": "神崎涼子【香港Vtuber】",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "female",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "縛 / 神崎涼子 cover",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCbZTKDpT_FeGnyanuwzUpYw",
-          "name": "神崎涼子【香港Vtuber】",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-27T04:48:42.823Z",
-      "updatedAt": "2026-11-27T14:44:11.832Z",
+      "updatedAt": "2026-11-30T01:52:49.222Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

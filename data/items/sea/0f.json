@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T20:18:42.483Z",
+  "generatedAt": "2026-11-30T02:21:00.330Z",
   "items": [
     {
       "id": "LUJdS4IMDd4",
@@ -191,6 +191,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "NYpdiyYFRaQ",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCSwMHPPYcYMUR36pEUM8NpQ",
+      "channelName": "sorapuff",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "cs2 weeklies",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-30T01:53:08.300Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-30T01:53:08.300Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCSwMHPPYcYMUR36pEUM8NpQ",
+          "name": "sorapuff",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-27T04:48:42.823Z",
+      "updatedAt": "2026-11-30T01:53:08.300Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316388166761",
       "platform": "twitch",
       "url": "https://twitch.tv/nocuttsu",
@@ -211,9 +258,9 @@
       "publishedAt": "2026-11-29T13:25:51Z",
       "scheduledStart": "2026-11-29T13:25:51Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-30T01:53:07.041Z",
+      "duration": 44836,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -233,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-29T19:58:51.308Z",
-      "updatedAt": "2026-11-29T19:58:51.308Z",
+      "updatedAt": "2026-11-30T01:53:07.041Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -448,7 +495,7 @@
       "isMember": null,
       "actualEnd": "2026-11-29T02:51:22.863Z",
       "duration": 0,
-      "status": "live",
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -468,7 +515,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-28T21:34:58.143Z",
-      "updatedAt": "2026-11-29T11:33:10.695Z",
+      "updatedAt": "2026-11-30T01:52:52.201Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1753,53 +1800,6 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-29T02:51:28.141Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "NYpdiyYFRaQ",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCSwMHPPYcYMUR36pEUM8NpQ",
-      "channelName": "sorapuff",
-      "channelKind": "virtual",
-      "region": "sea",
-      "gender": "unknown",
-      "languages": [
-        "en"
-      ],
-      "isAi": false,
-      "variant": "unknown",
-      "title": "cs2 weeklies",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCSwMHPPYcYMUR36pEUM8NpQ",
-          "name": "sorapuff",
-          "kind": "virtual",
-          "region": "sea"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-27T04:48:42.823Z",
-      "updatedAt": "2026-11-29T19:58:46.645Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
