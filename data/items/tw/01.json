@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T02:21:00.330Z",
+  "generatedAt": "2026-11-30T11:44:49.268Z",
   "items": [
     {
       "id": "G-0nfX2yXdo",
@@ -1362,6 +1362,53 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "1IlvLAdO89k",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC8ldmN1z2EW_LnHFsJvlDsg",
+      "channelName": "Ubi chan Ch.Ubitus",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【AI Vtuber】和大家一起聊聊天~下午來玩小遊戲   #橫型配信 #橫式配信  #aivtuber #ai #vtuber #初見歡迎",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-30T11:07:45.354Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-30T11:07:45.354Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC8ldmN1z2EW_LnHFsJvlDsg",
+          "name": "Ubi chan Ch.Ubitus",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-30T01:53:06.426Z",
+      "updatedAt": "2026-11-30T11:07:45.354Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4828,53 +4875,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "1IlvLAdO89k",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC8ldmN1z2EW_LnHFsJvlDsg",
-      "channelName": "Ubi chan Ch.Ubitus",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "female",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【AI Vtuber】和大家一起聊聊天~下午來玩小遊戲   #橫型配信 #橫式配信  #aivtuber #ai #vtuber #初見歡迎",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC8ldmN1z2EW_LnHFsJvlDsg",
-          "name": "Ubi chan Ch.Ubitus",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-30T01:53:06.426Z",
-      "updatedAt": "2026-11-30T01:53:06.426Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "23mDWWvz03o",
       "platform": "youtube",
       "type": "live",
@@ -5599,7 +5599,7 @@
       "publishedAt": null,
       "scheduledStart": "2028-09-30T04:00:00.000Z",
       "actualStart": null,
-      "isMember": false,
+      "isMember": null,
       "actualEnd": null,
       "duration": null,
       "status": "upcoming",
@@ -5622,7 +5622,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-11-02T11:59:30.785Z",
+      "updatedAt": "2026-11-30T11:07:45.354Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5810,7 +5810,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-11-28T13:55:07.486Z",
+      "updatedAt": "2026-11-30T11:07:42.819Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6095,7 +6095,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-11-30T01:52:52.771Z",
+      "updatedAt": "2026-11-30T11:07:52.320Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

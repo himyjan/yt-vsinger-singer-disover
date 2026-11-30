@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T02:21:00.330Z",
+  "generatedAt": "2026-11-30T11:44:49.268Z",
   "items": [
     {
       "id": "fGrZsf81Eiw",
@@ -426,6 +426,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "Zsuf5BnX0XY",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC4YN_8NMVvPRox05oLFaCjA",
+      "channelName": "時天 色彩維度",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "本周預定 每日晚上10點直播",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/Zsuf5BnX0XY/hq720.jpg",
+      "publishedAt": "2027-07-27T14:00:00.000Z",
+      "scheduledStart": "2027-07-27T14:00:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-11-30T11:07:45.603Z",
+      "duration": -20659935,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC4YN_8NMVvPRox05oLFaCjA",
+          "name": "時天 色彩維度",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:22.912Z",
+      "updatedAt": "2026-11-30T11:07:45.603Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "iRRfgvPeU-o",
       "platform": "youtube",
       "type": "live",
@@ -751,6 +798,53 @@
       "source": "api",
       "addedAt": "2026-10-25T11:22:49.894Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315741234671",
+      "platform": "twitch",
+      "url": "https://twitch.tv/nolz_bb",
+      "type": "live",
+      "channelId": "UCL9E_Xd0XOCtlJsd-kL-tBQ",
+      "channelName": "巧酥脆片",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "✦ʚ♡ɞ✦1130｜11月和贈訂優惠最後一天.ᐟ.ᐟ｜自主訂閱拚拚｜掛台聲音記得開5%呀ꕤ˚⊹₊ @nolz_bb",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nolz_bb-640x360.jpg",
+      "publishedAt": "2026-11-30T10:42:08Z",
+      "scheduledStart": "2026-11-30T10:42:08Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCL9E_Xd0XOCtlJsd-kL-tBQ",
+          "name": "巧酥脆片",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 10,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-30T11:07:52.320Z",
+      "updatedAt": "2026-11-30T11:07:52.320Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5532,7 +5626,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-11-30T01:53:06.426Z",
+      "updatedAt": "2026-11-30T11:07:45.354Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5720,7 +5814,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:33.129Z",
-      "updatedAt": "2026-11-30T01:52:52.771Z",
+      "updatedAt": "2026-11-30T11:07:52.320Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5767,7 +5861,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-11-30T01:52:52.771Z",
+      "updatedAt": "2026-11-30T11:07:52.320Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5814,7 +5908,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-11-28T04:54:08.052Z",
+      "updatedAt": "2026-11-30T11:07:42.819Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6050,53 +6144,6 @@
       "source": "api",
       "addedAt": "2026-11-28T04:53:46.749Z",
       "updatedAt": "2026-11-28T04:53:46.749Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "Zsuf5BnX0XY",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC4YN_8NMVvPRox05oLFaCjA",
-      "channelName": "時天 色彩維度",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "unknown",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "本周預定 每日晚上10點直播",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/Zsuf5BnX0XY/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-07-27T14:00:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC4YN_8NMVvPRox05oLFaCjA",
-          "name": "時天 色彩維度",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-11-02T12:03:06.070Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

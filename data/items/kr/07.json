@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T02:21:00.330Z",
+  "generatedAt": "2026-11-30T11:44:49.268Z",
   "items": [
+    {
+      "id": "8M2BEO6dw-A",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC7Bb4I4tUzj1ftJI918QJsA",
+      "channelName": "Seldea Ch. 셀데아",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "female",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【黑3DIO/ASMR】so cold...【#Vtuber】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-30T11:07:45.603Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-30T11:07:45.603Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC7Bb4I4tUzj1ftJI918QJsA",
+          "name": "Seldea Ch. 셀데아",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:33:10.695Z",
+      "updatedAt": "2026-11-30T11:07:45.603Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "HgoKjpGvwA4",
       "platform": "youtube",
@@ -328,53 +375,6 @@
       "source": "api",
       "addedAt": "2026-11-27T14:43:54.264Z",
       "updatedAt": "2026-11-27T23:15:25.843Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "8M2BEO6dw-A",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC7Bb4I4tUzj1ftJI918QJsA",
-      "channelName": "Seldea Ch. 셀데아",
-      "channelKind": "virtual",
-      "region": "kr",
-      "gender": "female",
-      "languages": [
-        "ko"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【黑3DIO/ASMR】so cold...【#Vtuber】",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC7Bb4I4tUzj1ftJI918QJsA",
-          "name": "Seldea Ch. 셀데아",
-          "kind": "virtual",
-          "region": "kr"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-29T11:33:10.695Z",
-      "updatedAt": "2026-11-29T11:33:10.695Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

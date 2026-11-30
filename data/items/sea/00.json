@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T02:21:00.330Z",
+  "generatedAt": "2026-11-30T11:44:49.268Z",
   "items": [
     {
       "id": "J2mKuieTglU",
@@ -238,6 +238,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316390896617",
+      "platform": "twitch",
+      "url": "https://twitch.tv/yumetotale",
+      "type": "live",
+      "channelId": "UCBze3yj0Ucni2cm8ZZHm_pA",
+      "channelName": "Yumeto Tale",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "Let's Be Possitive-ly Die In The Tower! Let's Slay!! [Road to 400]",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yumetotale-640x360.jpg",
+      "publishedAt": "2026-11-30T07:03:25Z",
+      "scheduledStart": "2026-11-30T07:03:25Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCBze3yj0Ucni2cm8ZZHm_pA",
+          "name": "Yumeto Tale",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 55,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-30T11:07:52.320Z",
+      "updatedAt": "2026-11-30T11:07:52.320Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "jUxkNPJFPbA",
       "platform": "youtube",
       "type": "live",
@@ -305,9 +352,9 @@
       "publishedAt": "2026-11-29T23:45:46Z",
       "scheduledStart": "2026-11-29T23:45:46Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-30T11:07:42.819Z",
+      "duration": 40916,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -333,7 +380,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-30T01:53:08.466Z",
-      "updatedAt": "2026-11-30T01:53:08.466Z",
+      "updatedAt": "2026-11-30T11:07:42.819Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -427,7 +474,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-29T19:58:46.645Z",
-      "updatedAt": "2026-11-30T01:53:08.300Z",
+      "updatedAt": "2026-11-30T11:07:50.191Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1645,6 +1692,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
       "updatedAt": "2026-11-02T11:59:31.129Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "pmCPNaA0KuA",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCjrs5Sse402rafaOP-k37Xw",
+      "channelName": "Sisira Hydrangea",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "Teamfight Tactics Set 19: Prismatic Tour | วง HeartSteel หล่อมากค่---- แค่ก มาลองเล่นคับ",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCjrs5Sse402rafaOP-k37Xw",
+          "name": "Sisira Hydrangea",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-30T11:07:52.320Z",
+      "updatedAt": "2026-11-30T11:07:52.320Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

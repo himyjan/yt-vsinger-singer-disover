@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:15:59.180Z",
+  "generatedAt": "2026-11-30T11:44:49.268Z",
   "items": [
+    {
+      "id": "316854458867",
+      "platform": "twitch",
+      "url": "https://twitch.tv/minami_tette",
+      "type": "live",
+      "channelId": "bilibili:1928416347",
+      "channelName": "AAA雪华琉音",
+      "channelKind": "virtual",
+      "region": "cn",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hans"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【 LOL 】競輪選手と森を駆け回るw/北川大五郎3【ADC/S4】",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_minami_tette-640x360.jpg",
+      "publishedAt": "2026-11-30T03:01:47Z",
+      "scheduledStart": "2026-11-30T03:01:47Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "bilibili:1928416347",
+          "name": "AAA雪华琉音",
+          "kind": "virtual",
+          "region": "cn"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 77,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-30T11:07:53.423Z",
+      "updatedAt": "2026-11-30T11:07:53.423Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316769560305",
       "platform": "twitch",

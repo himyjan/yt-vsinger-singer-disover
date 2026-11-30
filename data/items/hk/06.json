@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T02:21:00.330Z",
+  "generatedAt": "2026-11-30T11:44:49.268Z",
   "items": [
     {
       "id": "VtMnYagXXBA",
@@ -93,6 +93,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "FX8dEBory7g",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC-N-eqfsY6M0qF3qVi-F7bg",
+      "channelName": "摩亞 Moa ch.",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "female",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【＃週表】⟣ 發車時刻表丨歡迎乘座摩法列車 ⟢丨摩亞 Moa",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/FX8dEBory7g/hq720.jpg",
+      "publishedAt": "2027-12-31T02:00:00.000Z",
+      "scheduledStart": "2027-12-31T02:00:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-30T11:07:45.603Z",
+      "duration": -34181535,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-N-eqfsY6M0qF3qVi-F7bg",
+          "name": "摩亞 Moa ch.",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:23.042Z",
+      "updatedAt": "2026-11-30T11:07:45.603Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -890,53 +937,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "FX8dEBory7g",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC-N-eqfsY6M0qF3qVi-F7bg",
-      "channelName": "摩亞 Moa ch.",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "female",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【＃週表】⟣ 發車時刻表丨歡迎乘座摩法列車 ⟢丨摩亞 Moa",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/FX8dEBory7g/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-12-31T02:00:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC-N-eqfsY6M0qF3qVi-F7bg",
-          "name": "摩亞 Moa ch.",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-11-28T13:55:10.674Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "gs5dE9w3_m4",
       "platform": "youtube",
       "type": "live",
@@ -1026,7 +1026,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-11-29T19:58:47.720Z",
+      "updatedAt": "2026-11-30T11:07:42.819Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

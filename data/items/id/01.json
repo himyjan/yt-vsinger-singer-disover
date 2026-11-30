@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T02:21:00.330Z",
+  "generatedAt": "2026-11-30T11:44:49.268Z",
   "items": [
+    {
+      "id": "o9ofLtRN4FU",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC26-c7pz96UmPhefpTLmQvQ",
+      "channelName": "Regina Dragolian",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【SCHEDULE】FEEL FREE TO CHAT",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/o9ofLtRN4FU/hq720.jpg",
+      "publishedAt": "2028-09-24T16:59:00.000Z",
+      "scheduledStart": "2028-09-24T16:59:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-11-30T11:07:45.603Z",
+      "duration": -57390675,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC26-c7pz96UmPhefpTLmQvQ",
+          "name": "Regina Dragolian",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:26.922Z",
+      "updatedAt": "2026-11-30T11:07:45.603Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "AdI84At-LSs",
       "platform": "youtube",
@@ -1076,53 +1123,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.228Z",
       "updatedAt": "2026-11-30T01:52:49.222Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "o9ofLtRN4FU",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC26-c7pz96UmPhefpTLmQvQ",
-      "channelName": "Regina Dragolian",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "female",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【SCHEDULE】FEEL FREE TO CHAT",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/o9ofLtRN4FU/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2028-09-24T16:59:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC26-c7pz96UmPhefpTLmQvQ",
-          "name": "Regina Dragolian",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-11-02T11:59:40.570Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

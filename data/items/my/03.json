@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T20:18:42.483Z",
+  "generatedAt": "2026-11-30T11:44:49.268Z",
   "items": [
     {
       "id": "f4voFGlbDKA",
@@ -187,6 +187,59 @@
       "source": "api",
       "addedAt": "2026-11-02T05:52:58.691Z",
       "updatedAt": "2026-11-27T23:15:34.053Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316390405865",
+      "platform": "twitch",
+      "url": "https://twitch.tv/tylrakobo",
+      "type": "live",
+      "channelId": "UC7zTjHMjLnwON4T-k3BXA6w",
+      "channelName": "GohDroxen",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[18+] Limzard gang with @zeus_pop and @brakkie :}",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tylrakobo-640x360.jpg",
+      "publishedAt": "2026-11-30T04:39:30Z",
+      "scheduledStart": "2026-11-30T04:39:30Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UC7zTjHMjLnwON4T-k3BXA6w",
+          "name": "GohDroxen",
+          "kind": "virtual",
+          "region": "my"
+        },
+        {
+          "channelId": null,
+          "name": "@zeus_pop and @brakkie",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 15,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-30T11:07:42.819Z",
+      "updatedAt": "2026-11-30T11:07:42.819Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

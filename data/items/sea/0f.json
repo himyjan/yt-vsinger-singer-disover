@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T02:21:00.330Z",
+  "generatedAt": "2026-11-30T11:44:49.268Z",
   "items": [
     {
       "id": "LUJdS4IMDd4",
@@ -187,6 +187,100 @@
       "source": "api",
       "addedAt": "2026-10-27T17:58:40.188Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316391699049",
+      "platform": "twitch",
+      "url": "https://twitch.tv/riyou_kisa",
+      "type": "live",
+      "channelId": "UCrKgQ_R48tpI7T64rMub1Fg",
+      "channelName": "Riyou Kisa",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【Co-work】!Help | im back frm event | Ep. 793",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riyou_kisa-640x360.jpg",
+      "publishedAt": "2026-11-30T11:01:22Z",
+      "scheduledStart": "2026-11-30T11:01:22Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCrKgQ_R48tpI7T64rMub1Fg",
+          "name": "Riyou Kisa",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-30T11:07:50.191Z",
+      "updatedAt": "2026-11-30T11:07:50.191Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316362780648",
+      "platform": "twitch",
+      "url": "https://twitch.tv/praisethemoonn",
+      "type": "live",
+      "channelId": "UCu-SQ6GvilYzdM7duGg8daw",
+      "channelName": "Moonie",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Comfy Co-working stream!! :> | !discord !vgen |",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_praisethemoonn-640x360.jpg",
+      "publishedAt": "2026-11-30T02:44:58Z",
+      "scheduledStart": "2026-11-30T02:44:58Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCu-SQ6GvilYzdM7duGg8daw",
+          "name": "Moonie",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 22,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-30T11:07:52.320Z",
+      "updatedAt": "2026-11-30T11:07:52.320Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1663,6 +1757,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "37I4EIyHZQI",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC7fUoa2tr1iDCWhwjHFYgJg",
+      "channelName": "ElecIsLive",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "DARK SOULS 1,2 and SEKIRO | DEATHLESS ANY% RUN | ONE DEATH = START FROM THE FIRST GAME AGAIN",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC7fUoa2tr1iDCWhwjHFYgJg",
+          "name": "ElecIsLive",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-30T11:07:52.320Z",
+      "updatedAt": "2026-11-30T11:07:52.320Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "B7UeTZb_jaU",
       "platform": "youtube",
       "type": "live",
@@ -1800,6 +1941,53 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-29T02:51:28.141Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "qFBeUMOGUZM",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC8xrzfcBL_42uWEf-8pO6og",
+      "channelName": "土曜日関根 Doyoubi Sekine [ECR]",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "[Donothon Stream] Day 198 - Final Fantasy XIV Online Roulette ฟองน้ำหูฟังหลุด |#SekiGamer",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": "[Donothon Stream] Day 198",
+      "originalArtist": "Final Fantasy XIV Online Roulette ฟองน้ำหูฟังหลุด |#SekiGamer",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC8xrzfcBL_42uWEf-8pO6og",
+          "name": "土曜日関根 Doyoubi Sekine [ECR]",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-30T11:07:45.354Z",
+      "updatedAt": "2026-11-30T11:07:45.354Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

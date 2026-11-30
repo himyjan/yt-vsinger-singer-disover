@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:11:34.683Z",
+  "generatedAt": "2026-11-30T11:44:49.268Z",
   "items": [
     {
       "id": "fg008T6Jbek",
@@ -93,6 +93,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316364143208",
+      "platform": "twitch",
+      "url": "https://twitch.tv/zevangeline",
+      "type": "live",
+      "channelId": "UC2QYs95HqzKHi-eFAeD5B-g",
+      "channelName": "zada evangeline",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[EN/ID] Chill time while we listen to the rain",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zevangeline-640x360.jpg",
+      "publishedAt": "2026-11-30T09:35:36Z",
+      "scheduledStart": "2026-11-30T09:35:36Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC2QYs95HqzKHi-eFAeD5B-g",
+          "name": "zada evangeline",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 6,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-30T11:07:53.423Z",
+      "updatedAt": "2026-11-30T11:07:53.423Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

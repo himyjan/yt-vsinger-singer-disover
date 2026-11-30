@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T02:21:00.330Z",
+  "generatedAt": "2026-11-30T11:44:49.268Z",
   "items": [
     {
       "id": "wzjk1KfJKSA",
@@ -473,6 +473,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "OdE66n6eMrc",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCDb47NT3QzoCiorDtK9C_qg",
+      "channelName": "蕾兒 Rayer - ACGlive",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【Vtuber】午安! 週末你在做什麼呀，要不要來聊聊天呀【雜談 | SC回顧9月】#ACGlive #蕾兒",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-11-30T11:07:45.603Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-11-30T11:07:45.603Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCDb47NT3QzoCiorDtK9C_qg",
+          "name": "蕾兒 Rayer - ACGlive",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T11:33:10.695Z",
+      "updatedAt": "2026-11-30T11:07:45.603Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316362414696",
       "platform": "twitch",
       "url": "https://twitch.tv/hameowmeow",
@@ -493,9 +540,9 @@
       "publishedAt": "2026-11-30T00:29:19Z",
       "scheduledStart": "2026-11-30T00:29:19Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-11-30T11:07:52.320Z",
+      "duration": 38313,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -515,7 +562,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-30T01:52:52.771Z",
-      "updatedAt": "2026-11-30T01:52:52.771Z",
+      "updatedAt": "2026-11-30T11:07:52.320Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4494,7 +4541,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
-      "updatedAt": "2026-11-30T01:52:52.771Z",
+      "updatedAt": "2026-11-30T11:07:52.320Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4922,53 +4969,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "OdE66n6eMrc",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCDb47NT3QzoCiorDtK9C_qg",
-      "channelName": "蕾兒 Rayer - ACGlive",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "unknown",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【Vtuber】午安! 週末你在做什麼呀，要不要來聊聊天呀【雜談 | SC回顧9月】#ACGlive #蕾兒",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCDb47NT3QzoCiorDtK9C_qg",
-          "name": "蕾兒 Rayer - ACGlive",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-29T11:33:10.695Z",
-      "updatedAt": "2026-11-29T11:33:10.695Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "oFDyqzs-wHk",
       "platform": "youtube",
       "type": "live",
@@ -5011,7 +5011,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
-      "updatedAt": "2026-11-30T01:52:52.771Z",
+      "updatedAt": "2026-11-30T11:07:52.320Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
