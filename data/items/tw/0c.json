@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T11:44:49.268Z",
+  "generatedAt": "2026-12-01T00:48:52.745Z",
   "items": [
     {
       "id": "NpZAoye_qzE",
@@ -1151,9 +1151,9 @@
       "publishedAt": "2026-11-30T09:33:22Z",
       "scheduledStart": "2026-11-30T09:33:22Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-01T00:16:27.382Z",
+      "duration": 52985,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1173,7 +1173,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-30T11:07:50.191Z",
-      "updatedAt": "2026-11-30T11:07:50.191Z",
+      "updatedAt": "2026-12-01T00:16:27.382Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1198,9 +1198,9 @@
       "publishedAt": "2026-11-30T06:09:58Z",
       "scheduledStart": "2026-11-30T06:09:58Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-01T00:16:24.206Z",
+      "duration": 65186,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1220,7 +1220,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-30T11:07:45.603Z",
-      "updatedAt": "2026-11-30T11:07:45.603Z",
+      "updatedAt": "2026-12-01T00:16:24.206Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5098,7 +5098,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:33.129Z",
-      "updatedAt": "2026-11-30T11:07:52.320Z",
+      "updatedAt": "2026-12-01T00:16:32.833Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5193,6 +5193,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
       "updatedAt": "2026-11-02T11:59:42.334Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "dArMY6Epwgg",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCRujitXpOi0v7o6ebaSOEWw",
+      "channelName": "Renno Ch. 蓮諾‧絲萊許",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "瘟疫傳說：無罪｜＃１｜拜託老鼠離我遠一點！【蓮諾‧絲萊許/個人勢Vtuber】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCRujitXpOi0v7o6ebaSOEWw",
+          "name": "Renno Ch. 蓮諾‧絲萊許",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T00:16:32.833Z",
+      "updatedAt": "2026-12-01T00:16:32.833Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5521,7 +5568,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-11-30T11:07:42.819Z",
+      "updatedAt": "2026-12-01T00:16:37.737Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5615,7 +5662,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-11-30T01:53:11.621Z",
+      "updatedAt": "2026-12-01T00:16:22.251Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5709,7 +5756,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-11-29T19:58:47.720Z",
+      "updatedAt": "2026-12-01T00:16:37.737Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

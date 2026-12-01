@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T16:22:04.094Z",
+  "generatedAt": "2026-12-01T00:48:52.745Z",
   "items": [
     {
       "id": "OhTBnvlVMok",
@@ -1037,6 +1037,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "315742575599",
+      "platform": "twitch",
+      "url": "https://twitch.tv/q20781",
+      "type": "live",
+      "channelId": "UCN6BUpbIMvS1bvk1MKx2XFQ",
+      "channelName": "阿宏遊戲實況 hong's Game Channel",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "解放雙手 桌面輕鬆放置 休閒放鬆遊戲 美少女放置PLAY 【 桌面遠征少女 】 Desktop Maidens 新手 菜鳥 vtuber 台v 台灣vtuber 【 2026/12/1 】",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_q20781-640x360.jpg",
+      "publishedAt": "2026-11-30T20:36:11Z",
+      "scheduledStart": "2026-11-30T20:36:11Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCN6BUpbIMvS1bvk1MKx2XFQ",
+          "name": "阿宏遊戲實況 hong's Game Channel",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 5,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T00:16:37.737Z",
+      "updatedAt": "2026-12-01T00:16:37.737Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316782186097",
       "platform": "twitch",
       "url": "https://twitch.tv/pimi8448",
@@ -1057,9 +1104,9 @@
       "publishedAt": "2026-11-30T11:01:41Z",
       "scheduledStart": "2026-11-30T11:01:41Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-01T00:16:32.833Z",
+      "duration": 47691,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1079,7 +1126,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-30T11:07:52.320Z",
-      "updatedAt": "2026-11-30T11:07:52.320Z",
+      "updatedAt": "2026-12-01T00:16:32.833Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1104,9 +1151,9 @@
       "publishedAt": "2026-11-30T10:38:53Z",
       "scheduledStart": "2026-11-30T10:38:53Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-01T00:16:26.319Z",
+      "duration": 49053,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1126,7 +1173,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-30T11:07:45.889Z",
-      "updatedAt": "2026-11-30T11:07:45.889Z",
+      "updatedAt": "2026-12-01T00:16:26.319Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1151,9 +1198,9 @@
       "publishedAt": "2026-11-30T06:03:01Z",
       "scheduledStart": "2026-11-30T06:03:01Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-01T00:16:24.206Z",
+      "duration": 65603,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1173,7 +1220,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-30T11:07:45.603Z",
-      "updatedAt": "2026-11-30T11:07:45.603Z",
+      "updatedAt": "2026-12-01T00:16:24.206Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5157,7 +5204,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-11-30T01:53:11.621Z",
+      "updatedAt": "2026-12-01T00:16:22.251Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5204,7 +5251,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-11-30T11:07:42.819Z",
+      "updatedAt": "2026-12-01T00:16:37.737Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5251,7 +5298,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-11-30T01:52:49.222Z",
+      "updatedAt": "2026-12-01T00:16:28.391Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5298,7 +5345,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-24T05:10:16.208Z",
-      "updatedAt": "2026-11-30T11:07:52.320Z",
+      "updatedAt": "2026-12-01T00:16:32.833Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5557,7 +5604,7 @@
       "publishedAt": null,
       "scheduledStart": "2028-08-30T16:00:00.000Z",
       "actualStart": null,
-      "isMember": false,
+      "isMember": null,
       "actualEnd": null,
       "duration": null,
       "status": "upcoming",
@@ -5580,7 +5627,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:17.489Z",
-      "updatedAt": "2026-11-02T11:59:30.862Z",
+      "updatedAt": "2026-12-01T00:16:26.319Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5721,7 +5768,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.117Z",
-      "updatedAt": "2026-11-30T11:07:52.151Z",
+      "updatedAt": "2026-12-01T00:16:22.251Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6097,7 +6144,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-11-30T11:07:42.819Z",
+      "updatedAt": "2026-12-01T00:16:37.737Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6285,7 +6332,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-11-30T01:53:11.621Z",
+      "updatedAt": "2026-12-01T00:16:22.251Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6332,7 +6379,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.117Z",
-      "updatedAt": "2026-11-30T11:07:42.819Z",
+      "updatedAt": "2026-12-01T00:16:37.737Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6567,7 +6614,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-11-30T11:07:52.320Z",
+      "updatedAt": "2026-12-01T00:16:32.833Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6614,7 +6661,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-11-30T11:07:42.819Z",
+      "updatedAt": "2026-12-01T00:16:37.737Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6755,7 +6802,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.117Z",
-      "updatedAt": "2026-11-30T01:53:07.041Z",
+      "updatedAt": "2026-12-01T00:16:26.319Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6849,7 +6896,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-30T01:52:52.771Z",
+      "updatedAt": "2026-12-01T00:16:32.833Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }
