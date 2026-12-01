@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T22:02:34.805Z",
+  "generatedAt": "2026-12-01T22:15:32.157Z",
   "regions": [
     {
       "code": "jp",
       "shard": 0,
-      "entries": 7283,
-      "bytes": 4122536
+      "entries": 7284,
+      "bytes": 4154246
     },
     {
       "code": "jp",
       "shard": 1,
-      "entries": 7283,
-      "bytes": 5414692
+      "entries": 7284,
+      "bytes": 5453036
     },
     {
       "code": "jp",
       "shard": 2,
-      "entries": 7282,
-      "bytes": 7496229
+      "entries": 7283,
+      "bytes": 7456736
     },
     {
       "code": "cn",
@@ -93,5 +93,5 @@
       "bytes": 5542587
     }
   ],
-  "total": 102239
+  "total": 102242
 }
