@@ -1,72 +1,72 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T00:48:54.764Z",
+  "generatedAt": "2026-12-01T02:12:04.117Z",
   "regions": [
     {
       "code": "jp",
       "shard": 0,
-      "entries": 7221,
-      "bytes": 4116674
+      "entries": 7216,
+      "bytes": 4116588
     },
     {
       "code": "jp",
       "shard": 1,
-      "entries": 7221,
-      "bytes": 5353282
+      "entries": 7216,
+      "bytes": 5350998
     },
     {
       "code": "jp",
       "shard": 2,
-      "entries": 7221,
-      "bytes": 7436498
+      "entries": 7216,
+      "bytes": 7424751
     },
     {
       "code": "cn",
       "shard": 0,
-      "entries": 8830,
-      "bytes": 4139841
+      "entries": 8844,
+      "bytes": 4145645
     },
     {
       "code": "tw",
       "shard": 0,
-      "entries": 6520,
-      "bytes": 4810283
+      "entries": 6518,
+      "bytes": 4806664
     },
     {
       "code": "hk",
       "shard": 0,
-      "entries": 1102,
-      "bytes": 879448
+      "entries": 1100,
+      "bytes": 873621
     },
     {
       "code": "kr",
       "shard": 0,
-      "entries": 493,
-      "bytes": 299217
+      "entries": 491,
+      "bytes": 298076
     },
     {
       "code": "en",
       "shard": 0,
-      "entries": 11932,
-      "bytes": 5187568
+      "entries": 11934,
+      "bytes": 5188163
     },
     {
       "code": "en",
       "shard": 1,
-      "entries": 11932,
-      "bytes": 5181307
+      "entries": 11934,
+      "bytes": 5181857
     },
     {
       "code": "en",
       "shard": 2,
-      "entries": 11932,
-      "bytes": 5194996
+      "entries": 11934,
+      "bytes": 5195055
     },
     {
       "code": "en",
       "shard": 3,
-      "entries": 11931,
-      "bytes": 7751442
+      "entries": 11932,
+      "bytes": 7754380
     },
     {
       "code": "id",
@@ -89,9 +89,9 @@
     {
       "code": "unknown",
       "shard": 0,
-      "entries": 9844,
-      "bytes": 5340393
+      "entries": 9855,
+      "bytes": 5329610
     }
   ],
-  "total": 101255
+  "total": 101266
 }
