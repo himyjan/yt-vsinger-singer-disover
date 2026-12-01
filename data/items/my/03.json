@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T00:48:52.745Z",
+  "generatedAt": "2026-12-01T17:17:08.285Z",
   "items": [
     {
       "id": "f4voFGlbDKA",
@@ -187,6 +187,53 @@
       "source": "api",
       "addedAt": "2026-11-02T05:52:58.691Z",
       "updatedAt": "2026-11-27T23:15:34.053Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316420177898",
+      "platform": "twitch",
+      "url": "https://twitch.tv/jakelight",
+      "type": "live",
+      "channelId": "UC8F0EpnEAZvm2CM47MlB_4A",
+      "channelName": "JakeLight",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "⚖️New Christmas Outfit~ + Yapping Time⚖️|| !help || !donate !merch !throne !players",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jakelight-640x360.jpg",
+      "publishedAt": "2026-12-01T12:59:02Z",
+      "scheduledStart": "2026-12-01T12:59:02Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC8F0EpnEAZvm2CM47MlB_4A",
+          "name": "JakeLight",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 3,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:39.821Z",
+      "updatedAt": "2026-12-01T16:29:39.821Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -754,6 +801,53 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-10-31T03:16:23.228Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "_nPwAdltzq4",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCV_io7VgvinGC6cyOM1f_XQ",
+      "channelName": "Kofuku Taiga Ch.",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【UMAMUSUME: PRETTY DERBY】GRANDMASTERS IS HERE!!!!!",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCV_io7VgvinGC6cyOM1f_XQ",
+          "name": "Kofuku Taiga Ch.",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:39.821Z",
+      "updatedAt": "2026-12-01T16:29:39.821Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

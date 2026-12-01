@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:11:34.683Z",
+  "generatedAt": "2026-12-01T17:17:08.285Z",
   "items": [
     {
       "id": "GEw-ODKXVdA",
@@ -93,6 +93,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316420589162",
+      "platform": "twitch",
+      "url": "https://twitch.tv/asahiten",
+      "type": "live",
+      "channelId": "UC_uonkL8p4djiInZ2zPN0LQ",
+      "channelName": "Asahiten",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Give me all the juicy big bois | League of Legends & Persona 3 Reload",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asahiten-640x360.jpg",
+      "publishedAt": "2026-12-01T14:42:52Z",
+      "scheduledStart": "2026-12-01T14:42:52Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_uonkL8p4djiInZ2zPN0LQ",
+          "name": "Asahiten",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 9,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:24.867Z",
+      "updatedAt": "2026-12-01T16:29:24.867Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316420143722",
+      "platform": "twitch",
+      "url": "https://twitch.tv/erislefaire",
+      "type": "live",
+      "channelId": "UC6h0DBhk6yomQwCJFh2CQOw",
+      "channelName": "Eris Lefaire",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "[+18] 🎄🎄30fps game play🎄🎄",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_erislefaire-640x360.jpg",
+      "publishedAt": "2026-12-01T12:49:54Z",
+      "scheduledStart": "2026-12-01T12:49:54Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC6h0DBhk6yomQwCJFh2CQOw",
+          "name": "Eris Lefaire",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 13,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:32.760Z",
+      "updatedAt": "2026-12-01T16:29:32.760Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

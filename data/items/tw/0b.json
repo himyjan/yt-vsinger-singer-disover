@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T00:48:52.745Z",
+  "generatedAt": "2026-12-01T17:17:08.285Z",
   "items": [
     {
       "id": "1oS6ePb23BY",
@@ -1127,6 +1127,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:17.489Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316396587497",
+      "platform": "twitch",
+      "url": "https://twitch.tv/characat_vtuber",
+      "type": "live",
+      "channelId": "UCQZG4cTJKFPbA_hgb0Fc20Q",
+      "channelName": "小貓查拉",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "明天要上班是時候睡覺了🩷［睡覺台］🩷｜歡迎初見",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_characat_vtuber-640x360.jpg",
+      "publishedAt": "2026-12-01T16:11:13Z",
+      "scheduledStart": "2026-12-01T16:11:13Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCQZG4cTJKFPbA_hgb0Fc20Q",
+          "name": "小貓查拉",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 6,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:36.092Z",
+      "updatedAt": "2026-12-01T16:29:36.092Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315744967279",
+      "platform": "twitch",
+      "url": "https://twitch.tv/september_one",
+      "type": "live",
+      "channelId": "UC1yzL37MQCNwI376sNckjaw",
+      "channelName": "九月一",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【12/01】又來打LOL // 常忘記看聊天室 // 初見安安 歡迎掛台 // 感謝降落 // 陪伴台",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_september_one-640x360.jpg",
+      "publishedAt": "2026-12-01T14:50:47Z",
+      "scheduledStart": "2026-12-01T14:50:47Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC1yzL37MQCNwI376sNckjaw",
+          "name": "九月一",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 7,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:38.558Z",
+      "updatedAt": "2026-12-01T16:29:38.558Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4601,7 +4695,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-12-01T00:16:28.391Z",
+      "updatedAt": "2026-12-01T16:29:33.233Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4648,7 +4742,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.228Z",
-      "updatedAt": "2026-12-01T00:16:28.391Z",
+      "updatedAt": "2026-12-01T16:29:33.233Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4836,7 +4930,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.693Z",
-      "updatedAt": "2026-12-01T00:16:28.391Z",
+      "updatedAt": "2026-12-01T16:29:33.233Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5165,7 +5259,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-12-01T00:16:37.737Z",
+      "updatedAt": "2026-12-01T16:29:38.558Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5447,7 +5541,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.228Z",
-      "updatedAt": "2026-12-01T00:16:28.391Z",
+      "updatedAt": "2026-12-01T16:29:33.233Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5682,7 +5776,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
-      "updatedAt": "2026-12-01T00:16:32.833Z",
+      "updatedAt": "2026-12-01T16:29:24.867Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6111,7 +6205,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-12-01T00:16:32.833Z",
+      "updatedAt": "2026-12-01T16:29:24.867Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6299,7 +6393,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.117Z",
-      "updatedAt": "2026-11-28T21:35:01.256Z",
+      "updatedAt": "2026-12-01T16:29:32.760Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

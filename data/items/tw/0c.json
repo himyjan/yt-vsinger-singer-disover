@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T00:48:52.745Z",
+  "generatedAt": "2026-12-01T17:17:08.285Z",
   "items": [
     {
       "id": "NpZAoye_qzE",
@@ -1127,6 +1127,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
       "updatedAt": "2026-11-27T23:15:34.053Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316788007793",
+      "platform": "twitch",
+      "url": "https://twitch.tv/mianmu1",
+      "type": "live",
+      "channelId": "UCfJXyfubJkvGlCZ9xkMQcDA",
+      "channelName": "矊1",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "2作夢忘記怎麼呼吸了",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mianmu1-640x360.jpg",
+      "publishedAt": "2026-12-01T16:04:52Z",
+      "scheduledStart": "2026-12-01T16:04:52Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCfJXyfubJkvGlCZ9xkMQcDA",
+          "name": "矊1",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 28,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:36.092Z",
+      "updatedAt": "2026-12-01T16:29:36.092Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316420307946",
+      "platform": "twitch",
+      "url": "https://twitch.tv/tianchengxian",
+      "type": "live",
+      "channelId": "UC-Iae2n3AX7u_yQ5sawqRDg",
+      "channelName": "天秤賢PNGtuber",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "麥塊中",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tianchengxian-640x360.jpg",
+      "publishedAt": "2026-12-01T13:31:57Z",
+      "scheduledStart": "2026-12-01T13:31:57Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-Iae2n3AX7u_yQ5sawqRDg",
+          "name": "天秤賢PNGtuber",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 6,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:36.092Z",
+      "updatedAt": "2026-12-01T16:29:36.092Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5338,6 +5432,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "fHZ_oINCKaw",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCF_Hh28RAiYTRm-NUyi-MqA",
+      "channelName": "星眷蕾米 Hoshiken Remi",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【FGO-名流夏日體驗】EP01 想成為名流從買泳裝開始？【星眷蕾米】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCF_Hh28RAiYTRm-NUyi-MqA",
+          "name": "星眷蕾米 Hoshiken Remi",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:39.821Z",
+      "updatedAt": "2026-12-01T16:29:39.821Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "fQkIyPLa-q0",
       "platform": "youtube",
       "type": "live",
@@ -5568,7 +5709,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-12-01T00:16:37.737Z",
+      "updatedAt": "2026-12-01T16:29:38.558Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5709,7 +5850,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-29T19:58:56.053Z",
-      "updatedAt": "2026-11-30T01:53:06.426Z",
+      "updatedAt": "2026-12-01T16:29:32.760Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

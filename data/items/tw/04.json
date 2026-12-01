@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T00:48:52.745Z",
+  "generatedAt": "2026-12-01T17:17:08.285Z",
   "items": [
     {
       "id": "qJHJes0xNAM",
@@ -939,6 +939,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:17.489Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315767990000",
+      "platform": "twitch",
+      "url": "https://twitch.tv/ragdust1995",
+      "type": "live",
+      "channelId": "UCAxva0NL5K_bPNwlDf3S-Bg",
+      "channelName": "抹布 Rag Dust",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "詩狗狗",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ragdust1995-640x360.jpg",
+      "publishedAt": "2026-12-01T16:06:52Z",
+      "scheduledStart": "2026-12-01T16:06:52Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCAxva0NL5K_bPNwlDf3S-Bg",
+          "name": "抹布 Rag Dust",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 5,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:39.821Z",
+      "updatedAt": "2026-12-01T16:29:39.821Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316797551090",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kohanasuzushiro",
+      "type": "live",
+      "channelId": "UC-OZZyE-l79jurc-6LsVScQ",
+      "channelName": "狐花鈴白",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "12/1 安安",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kohanasuzushiro-640x360.jpg",
+      "publishedAt": "2026-12-01T09:48:02Z",
+      "scheduledStart": "2026-12-01T09:48:02Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-OZZyE-l79jurc-6LsVScQ",
+          "name": "狐花鈴白",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 21,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:24.867Z",
+      "updatedAt": "2026-12-01T16:29:24.867Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4460,6 +4554,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "-nh2YYbStZc",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCOF0I8gY0Y7J4Smh_dVfAQQ",
+      "channelName": "林媛媛 Yuanyuan Lin Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "林媛媛回歸，但智商沒過💯即失去主播資格。（鬼轉摳一下）",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCOF0I8gY0Y7J4Smh_dVfAQQ",
+          "name": "林媛媛 Yuanyuan Lin Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:39.236Z",
+      "updatedAt": "2026-12-01T16:29:39.236Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "0XsqLbLDyN8",
       "platform": "youtube",
       "type": "live",
@@ -4690,7 +4831,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-12-01T00:16:28.391Z",
+      "updatedAt": "2026-12-01T16:29:33.233Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4784,7 +4925,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-01T00:16:32.833Z",
-      "updatedAt": "2026-12-01T00:16:32.833Z",
+      "updatedAt": "2026-12-01T16:29:24.867Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4831,7 +4972,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-12-01T00:16:28.391Z",
+      "updatedAt": "2026-12-01T16:29:33.233Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5071,6 +5212,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "kBkUlpGcHGo",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCqUH7Zh_i42W44KzWuY_emw",
+      "channelName": "MangFeng Ch. 芒楓",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【推理之夜】狼人殺《騎士隱狼》🍁 等我逮到你你就要倒大霉  ft.很多人【芒楓】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCqUH7Zh_i42W44KzWuY_emw",
+          "name": "MangFeng Ch. 芒楓",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:36.092Z",
+      "updatedAt": "2026-12-01T16:29:36.092Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "KWbxiMhCGhE",
       "platform": "youtube",
       "type": "live",
@@ -5254,7 +5442,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
-      "updatedAt": "2026-12-01T00:16:32.833Z",
+      "updatedAt": "2026-12-01T16:29:24.867Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5398,7 +5586,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:33.129Z",
-      "updatedAt": "2026-12-01T00:16:37.737Z",
+      "updatedAt": "2026-12-01T16:29:38.558Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5633,7 +5821,54 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-11-29T19:58:47.720Z",
+      "updatedAt": "2026-12-01T16:29:38.558Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "unPSf2wc17E",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCSZr67l8ZYUwbk6NN4mefWA",
+      "channelName": "亞亞亞雪 Ashe ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【星潮劇情集｜崩壞：星穹鐵道 ❆31｜Ch. 4.4 在黎明升起時墜落】有些話藏在謊言裡，感情卻從未改變，這一次，揭開謊言背後的過去💙【#亞雪｜Ashe】沉浸劇情、主線體驗、角色扮演、星潮與回憶的旅程",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCSZr67l8ZYUwbk6NN4mefWA",
+          "name": "亞亞亞雪 Ashe ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:39.821Z",
+      "updatedAt": "2026-12-01T16:29:39.821Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5728,6 +5963,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.228Z",
       "updatedAt": "2026-11-02T11:59:25.595Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "ZYallL5w13U",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCMLVMyywqmWGvRh5_n6VVQQ",
+      "channelName": "Ogamihane Ch.押守 羽",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[雜談]想聊聊性別平等，希望這世界多億點溫暖(好想玩GTA6)[獸人Vtuber/押守 羽]",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCMLVMyywqmWGvRh5_n6VVQQ",
+          "name": "Ogamihane Ch.押守 羽",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:38.558Z",
+      "updatedAt": "2026-12-01T16:29:38.558Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

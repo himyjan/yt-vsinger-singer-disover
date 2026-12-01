@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T00:48:52.745Z",
+  "generatedAt": "2026-12-01T17:17:08.285Z",
   "items": [
     {
       "id": "BEbAnvu_4kw",
@@ -46,6 +46,100 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316369438184",
+      "platform": "twitch",
+      "url": "https://twitch.tv/sorrowakoji",
+      "type": "live",
+      "channelId": "UCEPPba6ZFNs__r2otya4JLQ",
+      "channelName": "Sorrow Akoji",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "MASTERclass: Learning Math in SNBT | Eagles SOAR Charity Stream: !give for donate | !vgen !sr:OFF",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sorrowakoji-640x360.jpg",
+      "publishedAt": "2026-12-01T14:24:02Z",
+      "scheduledStart": "2026-12-01T14:24:02Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCEPPba6ZFNs__r2otya4JLQ",
+          "name": "Sorrow Akoji",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 3,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:32.760Z",
+      "updatedAt": "2026-12-01T16:29:32.760Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316420279914",
+      "platform": "twitch",
+      "url": "https://twitch.tv/verth0ven",
+      "type": "live",
+      "channelId": "UCSXHS1Ln8pX2SvjhfPj8_yA",
+      "channelName": "Ver / ベル",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "dogo getting blind while speedrunning 🦍 w/ @shin_suraimu @lili_playz13",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_verth0ven-640x360.jpg",
+      "publishedAt": "2026-12-01T13:24:43Z",
+      "scheduledStart": "2026-12-01T13:24:43Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCSXHS1Ln8pX2SvjhfPj8_yA",
+          "name": "Ver / ベル",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 7,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:32.760Z",
+      "updatedAt": "2026-12-01T16:29:32.760Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1123,7 +1217,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-01T00:16:25.854Z",
+      "updatedAt": "2026-12-01T16:29:32.760Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T23:35:09.322Z",
+  "generatedAt": "2026-12-01T17:17:08.285Z",
   "items": [
+    {
+      "id": "316788069617",
+      "platform": "twitch",
+      "url": "https://twitch.tv/hitohira_hana",
+      "type": "live",
+      "channelId": "bilibili:3493137448176445",
+      "channelName": "Ohana_official",
+      "channelKind": "virtual",
+      "region": "cn",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hans"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "JP/EN midnighto chill",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hitohira_hana-640x360.jpg",
+      "publishedAt": "2026-12-01T16:28:38Z",
+      "scheduledStart": "2026-12-01T16:28:38Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "bilibili:3493137448176445",
+          "name": "Ohana_official",
+          "kind": "virtual",
+          "region": "cn"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 152,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:39.236Z",
+      "updatedAt": "2026-12-01T16:29:39.236Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316841753075",
       "platform": "twitch",

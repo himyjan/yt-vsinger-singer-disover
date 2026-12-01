@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T00:48:52.745Z",
+  "generatedAt": "2026-12-01T17:17:08.285Z",
   "items": [
     {
       "id": "lWRcrK0CkT4",
@@ -140,6 +140,100 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316369389544",
+      "platform": "twitch",
+      "url": "https://twitch.tv/rivarizch",
+      "type": "live",
+      "channelId": "UCJNZB4_1unH6yoazK4SCpqQ",
+      "channelName": "RivaRizch~",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "[EN/ID] ✨Last Chapter in 2026~... 🧀 1st : @feelnanodesu ... | 2nd : @rennn3 ...✨",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rivarizch-640x360.jpg",
+      "publishedAt": "2026-12-01T14:08:46Z",
+      "scheduledStart": "2026-12-01T14:08:46Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCJNZB4_1unH6yoazK4SCpqQ",
+          "name": "RivaRizch~",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 3,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:32.760Z",
+      "updatedAt": "2026-12-01T16:29:32.760Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316395923305",
+      "platform": "twitch",
+      "url": "https://twitch.tv/hejosaurus",
+      "type": "live",
+      "channelId": "UCHTswNdz3JqYCAj44DJkhJg",
+      "channelName": "Hejosaurus ch.",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Apakah semua pokemon ada!? Yuk kita cek rame-rame!!",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hejosaurus-640x360.jpg",
+      "publishedAt": "2026-12-01T12:58:29Z",
+      "scheduledStart": "2026-12-01T12:58:29Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCHTswNdz3JqYCAj44DJkhJg",
+          "name": "Hejosaurus ch.",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:24.867Z",
+      "updatedAt": "2026-12-01T16:29:24.867Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
