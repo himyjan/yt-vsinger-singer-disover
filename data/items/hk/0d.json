@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T20:18:42.483Z",
+  "generatedAt": "2026-12-02T14:53:40.435Z",
   "items": [
+    {
+      "id": "JUkR0R4Ktg8",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCRse2GZURf_pRlopKC2tZNA",
+      "channelName": "三日月ラッコ【香港Vtuber】",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": true,
+      "variant": "ai_vtuber",
+      "title": "🐈‍⬛11月2日至11月8日🌙 #香港vtuber #新人vtuber",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/JUkR0R4Ktg8/hq720.jpg",
+      "publishedAt": "2028-06-14T16:00:00.000Z",
+      "scheduledStart": "2028-06-14T16:00:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-02T14:05:15.366Z",
+      "duration": -48390885,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCRse2GZURf_pRlopKC2tZNA",
+          "name": "三日月ラッコ【香港Vtuber】",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:23.228Z",
+      "updatedAt": "2026-12-02T14:05:15.366Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "Aw-hhjvscPY",
       "platform": "youtube",
@@ -1120,53 +1167,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
       "updatedAt": "2026-10-31T10:12:53.882Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "JUkR0R4Ktg8",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCRse2GZURf_pRlopKC2tZNA",
-      "channelName": "三日月ラッコ【香港Vtuber】",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": true,
-      "variant": "ai_vtuber",
-      "title": "🐈‍⬛11月2日至11月8日🌙 #香港vtuber #新人vtuber",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/JUkR0R4Ktg8/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2028-06-14T16:00:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCRse2GZURf_pRlopKC2tZNA",
-          "name": "三日月ラッコ【香港Vtuber】",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:23.228Z",
-      "updatedAt": "2026-11-28T04:54:08.843Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

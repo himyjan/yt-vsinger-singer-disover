@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T17:17:08.285Z",
+  "generatedAt": "2026-12-02T14:53:40.435Z",
   "items": [
     {
       "id": "913ZKnn-pbs",
@@ -46,6 +46,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
       "updatedAt": "2026-11-27T23:15:34.053Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "K2CN4rFyjzA",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC-VoyZ7_gebRQKSMP3rlnww",
+      "channelName": "Noelle Winter",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🤍【Free Talk】歡迎你！ _( *´꒳`* _ )",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/K2CN4rFyjzA/hq720.jpg",
+      "publishedAt": "2027-12-24T16:25:00.000Z",
+      "scheduledStart": "2027-12-24T16:25:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-02T14:05:15.366Z",
+      "duration": -33445185,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-VoyZ7_gebRQKSMP3rlnww",
+          "name": "Noelle Winter",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-24T09:06:25.613Z",
+      "updatedAt": "2026-12-02T14:05:15.366Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -97,6 +144,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316372803560",
+      "platform": "twitch",
+      "url": "https://twitch.tv/mofusakura",
+      "type": "live",
+      "channelId": "UCcpBPZKYO3XkFyH_JjQsGEA",
+      "channelName": "Mofu Ch. さくら もふ",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "[DROPS] ONE LAST TIME",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mofusakura-640x360.jpg",
+      "publishedAt": "2026-12-02T10:27:40Z",
+      "scheduledStart": "2026-12-02T10:27:40Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCcpBPZKYO3XkFyH_JjQsGEA",
+          "name": "Mofu Ch. さくら もふ",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 29,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:15.366Z",
+      "updatedAt": "2026-12-02T14:05:15.366Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316423114474",
+      "platform": "twitch",
+      "url": "https://twitch.tv/airamielle_hoshiumi",
+      "type": "live",
+      "channelId": "UCWKpAgIooHKSQjsCstdaFww",
+      "channelName": "愛良 Airamielle Hoshiumi",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vsinger",
+      "title": "[+18][Road to 1k] 😂 CO-OP FARMING? MORE LIKE CO-OP DISTRACTION! @novamave",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_airamielle_hoshiumi-640x360.jpg",
+      "publishedAt": "2026-12-02T09:09:04Z",
+      "scheduledStart": "2026-12-02T09:09:04Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCWKpAgIooHKSQjsCstdaFww",
+          "name": "愛良 Airamielle Hoshiumi",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 9,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:18.205Z",
+      "updatedAt": "2026-12-02T14:05:18.205Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316369120872",
       "platform": "twitch",
       "url": "https://twitch.tv/kirisakijake",
@@ -117,9 +258,9 @@
       "publishedAt": "2026-12-01T12:57:33Z",
       "scheduledStart": "2026-12-01T12:57:33Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-02T14:05:07.865Z",
+      "duration": 90454,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-01T16:29:36.092Z",
-      "updatedAt": "2026-12-01T16:29:36.092Z",
+      "updatedAt": "2026-12-02T14:05:07.865Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -569,53 +710,6 @@
       "source": "api",
       "addedAt": "2026-11-01T09:00:48.558Z",
       "updatedAt": "2026-11-01T13:12:34.736Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "K2CN4rFyjzA",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC-VoyZ7_gebRQKSMP3rlnww",
-      "channelName": "Noelle Winter",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "unknown",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "🤍【Free Talk】歡迎你！ _( *´꒳`* _ )",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/K2CN4rFyjzA/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-12-24T16:25:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC-VoyZ7_gebRQKSMP3rlnww",
-          "name": "Noelle Winter",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-24T09:06:25.613Z",
-      "updatedAt": "2026-12-01T16:29:33.233Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

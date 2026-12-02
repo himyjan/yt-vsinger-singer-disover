@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T17:17:08.285Z",
+  "generatedAt": "2026-12-02T14:53:40.435Z",
   "items": [
     {
       "id": "316396483433",
@@ -23,9 +23,9 @@
       "publishedAt": "2026-12-01T15:35:18Z",
       "scheduledStart": "2026-12-01T15:35:18Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-02T14:05:12.127Z",
+      "duration": 80994,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -45,7 +45,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-01T16:29:39.236Z",
-      "updatedAt": "2026-12-01T16:29:39.236Z",
+      "updatedAt": "2026-12-02T14:05:12.127Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -70,9 +70,9 @@
       "publishedAt": "2026-12-01T12:01:00Z",
       "scheduledStart": "2026-12-01T12:01:00Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-02T14:05:21.581Z",
+      "duration": 93861,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -92,7 +92,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-01T16:29:24.867Z",
-      "updatedAt": "2026-12-01T16:29:24.867Z",
+      "updatedAt": "2026-12-02T14:05:21.581Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -704,6 +704,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "74eZfRUxkLc",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC2Q2nbNaej2cBvGRY_HMQ5A",
+      "channelName": "Rie Miyasaka ch. 宮榊リエ",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【ASMR/3dio】吸血鬼出張~全導入睡眠神經~❤️~耳摩/呼呼/吐息/梵天【宮榊リエ】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC2Q2nbNaej2cBvGRY_HMQ5A",
+          "name": "Rie Miyasaka ch. 宮榊リエ",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:21.581Z",
+      "updatedAt": "2026-12-02T14:05:21.581Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "fkAey7fsBk0",
       "platform": "youtube",
       "type": "live",
@@ -747,6 +794,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
       "updatedAt": "2026-11-02T11:59:29.225Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "Xa9WxPKF1Ws",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCpGqQsqcJYWE6AVpIRW_S_g",
+      "channelName": "エリシア蓮ヶ谷 / Elicia Hasugaya",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【空の軌跡 the 2nd】#20",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCpGqQsqcJYWE6AVpIRW_S_g",
+          "name": "エリシア蓮ヶ谷 / Elicia Hasugaya",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:18.326Z",
+      "updatedAt": "2026-12-02T14:05:18.326Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

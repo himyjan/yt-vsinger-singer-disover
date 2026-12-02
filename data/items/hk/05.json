@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T17:17:08.285Z",
+  "generatedAt": "2026-12-02T14:53:40.435Z",
   "items": [
     {
       "id": "aixHSM-MMY4",
@@ -187,6 +187,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "L0nVCOAwMpQ",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCC67N9z0trkKNeND_fwOgYg",
+      "channelName": "Monono莫諾諾Ch",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "1-月13-10月19",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/L0nVCOAwMpQ/hq720.jpg",
+      "publishedAt": "2026-12-31T16:50:00.000Z",
+      "scheduledStart": "2026-12-31T16:50:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-02T14:05:15.366Z",
+      "duration": -2515485,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCC67N9z0trkKNeND_fwOgYg",
+          "name": "Monono莫諾諾Ch",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:20.180Z",
+      "updatedAt": "2026-12-02T14:05:15.366Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1310,53 +1357,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "L0nVCOAwMpQ",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCC67N9z0trkKNeND_fwOgYg",
-      "channelName": "Monono莫諾諾Ch",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "1-月13-10月19",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/L0nVCOAwMpQ/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2026-12-31T16:50:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCC67N9z0trkKNeND_fwOgYg",
-          "name": "Monono莫諾諾Ch",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-12-01T16:29:33.233Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "s40Iw-ZiM9M",
       "platform": "youtube",
       "type": "live",
@@ -1399,7 +1399,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-11-29T02:51:28.141Z",
+      "updatedAt": "2026-12-02T14:05:18.205Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

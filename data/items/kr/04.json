@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T23:08:36.347Z",
+  "generatedAt": "2026-12-02T14:53:40.435Z",
   "items": [
     {
       "id": "6WXRHvVSw1E",
@@ -46,6 +46,53 @@
       "source": "api",
       "addedAt": "2026-10-27T22:11:16.041Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "321478772060",
+      "platform": "twitch",
+      "url": "https://twitch.tv/steviesuns",
+      "type": "live",
+      "channelId": "UCgGCfghYMAd1cutYrJMBLQw",
+      "channelName": "스티비해",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "unknown",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "early morning genshin (imaginarium theatre and character building) | new affiliate, come hang!",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_steviesuns-640x360.jpg",
+      "publishedAt": "2026-12-02T14:41:52Z",
+      "scheduledStart": "2026-12-02T14:41:52Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCgGCfghYMAd1cutYrJMBLQw",
+          "name": "스티비해",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:16.056Z",
+      "updatedAt": "2026-12-02T14:05:16.056Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -166,7 +213,7 @@
       "actualStart": null,
       "actualEnd": "2026-11-27T14:44:02.595Z",
       "duration": 229202,
-      "status": "live",
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-26T23:49:32.178Z",
-      "updatedAt": "2026-12-01T16:29:38.558Z",
+      "updatedAt": "2026-12-02T14:05:18.205Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -375,6 +422,53 @@
       "source": "api",
       "addedAt": "2026-11-02T11:59:38.852Z",
       "updatedAt": "2026-11-26T23:49:37.860Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "1YWCVEIwJmI",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCdoBkCdCEgUNBNt2BhXAyHg",
+      "channelName": "Shigura Akegi Ch.",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "female",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【MINECRAFT】 Peaceful Mode Adventure + Announcement?",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCdoBkCdCEgUNBNt2BhXAyHg",
+          "name": "Shigura Akegi Ch.",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:16.056Z",
+      "updatedAt": "2026-12-02T14:05:16.056Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

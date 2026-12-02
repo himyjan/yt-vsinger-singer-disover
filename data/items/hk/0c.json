@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T17:17:08.285Z",
+  "generatedAt": "2026-12-02T14:53:40.435Z",
   "items": [
+    {
+      "id": "rWnaGgnpukk",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCnwgM2M3C4JOVdOZ0OLu_bA",
+      "channelName": "小林冰 Aisu",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "female",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "🧊只有冰箱和雪米糍的小空間❄️",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/rWnaGgnpukk/hq720.jpg",
+      "publishedAt": "2027-10-01T14:00:00.000Z",
+      "scheduledStart": "2027-10-01T14:00:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-02T14:05:15.366Z",
+      "duration": -26178885,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCnwgM2M3C4JOVdOZ0OLu_bA",
+          "name": "小林冰 Aisu",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:25.311Z",
+      "updatedAt": "2026-12-02T14:05:15.366Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "znoYX41iL8o",
       "platform": "youtube",
@@ -701,7 +748,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
-      "updatedAt": "2026-12-01T16:29:24.867Z",
+      "updatedAt": "2026-12-02T14:05:21.581Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -748,7 +795,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-12-01T16:29:24.867Z",
+      "updatedAt": "2026-12-02T14:05:21.581Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -796,53 +843,6 @@
       "source": "api",
       "addedAt": "2026-11-29T11:33:04.777Z",
       "updatedAt": "2026-11-30T01:53:11.621Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "rWnaGgnpukk",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCnwgM2M3C4JOVdOZ0OLu_bA",
-      "channelName": "小林冰 Aisu",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "female",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "🧊只有冰箱和雪米糍的小空間❄️",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/rWnaGgnpukk/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-10-01T14:00:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCnwgM2M3C4JOVdOZ0OLu_bA",
-          "name": "小林冰 Aisu",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:25.311Z",
-      "updatedAt": "2026-11-30T01:52:49.222Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

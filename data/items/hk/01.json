@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T17:17:08.285Z",
+  "generatedAt": "2026-12-02T14:53:40.435Z",
   "items": [
     {
       "id": "25wkOy0dA04",
@@ -140,6 +140,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:19.448Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "_tBjRDG6M2M",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC-HF3Z4V5N0K1tbt9PAleWg",
+      "channelName": "天海はるま",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "2025.09.29 — 10.05 周表",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/_tBjRDG6M2M/hq720.jpg",
+      "publishedAt": "2027-01-22T17:23:00.000Z",
+      "scheduledStart": "2027-01-22T17:23:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-02T14:05:15.366Z",
+      "duration": -4418265,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": "2025.09.29",
+      "originalArtist": "10.05 周表",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-HF3Z4V5N0K1tbt9PAleWg",
+          "name": "天海はるま",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:20.180Z",
+      "updatedAt": "2026-12-02T14:05:15.366Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -984,53 +1031,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
       "updatedAt": "2026-10-31T10:13:02.769Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "_tBjRDG6M2M",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC-HF3Z4V5N0K1tbt9PAleWg",
-      "channelName": "天海はるま",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "2025.09.29 — 10.05 周表",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/_tBjRDG6M2M/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-01-22T17:23:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": "2025.09.29",
-      "originalArtist": "10.05 周表",
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC-HF3Z4V5N0K1tbt9PAleWg",
-          "name": "天海はるま",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-12-01T16:29:33.233Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

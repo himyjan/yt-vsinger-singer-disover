@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T17:17:08.285Z",
+  "generatedAt": "2026-12-02T14:53:40.435Z",
   "items": [
     {
       "id": "5hh8qq0qeG8",
@@ -46,6 +46,106 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:19.448Z",
       "updatedAt": "2026-11-30T11:07:45.603Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316373223912",
+      "platform": "twitch",
+      "url": "https://twitch.tv/vincentvnnzvogel",
+      "type": "live",
+      "channelId": "UC9hgxdEuo60IVQrWsObP5FA",
+      "channelName": "Vincent VNNZ Vogel",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "[VTuber] [EN/ID] Superhero x Villain Fluff Romance!? | Wednesday Co-Working / Audio Roleplay Editing Stream~! !discord !social",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vincentvnnzvogel-640x360.jpg",
+      "publishedAt": "2026-12-02T12:32:29Z",
+      "scheduledStart": "2026-12-02T12:32:29Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC9hgxdEuo60IVQrWsObP5FA",
+          "name": "Vincent VNNZ Vogel",
+          "kind": "virtual",
+          "region": "id"
+        },
+        {
+          "channelId": null,
+          "name": "Villain Fluff Romance!?",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 2,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:20.592Z",
+      "updatedAt": "2026-12-02T14:05:20.592Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316423771242",
+      "platform": "twitch",
+      "url": "https://twitch.tv/roctistray",
+      "type": "live",
+      "channelId": "UC3gr8OGOl1fcbaNUuw_fcJg",
+      "channelName": "Roctis Tray",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "DROPS ♦ Sunbringers and Robin check! | UMAD day 55 [EN/ID] !lurk @roctistray",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_roctistray-640x360.jpg",
+      "publishedAt": "2026-12-02T11:56:36Z",
+      "scheduledStart": "2026-12-02T11:56:36Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC3gr8OGOl1fcbaNUuw_fcJg",
+          "name": "Roctis Tray",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 8,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:18.205Z",
+      "updatedAt": "2026-12-02T14:05:18.205Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -844,6 +944,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "DpFaPvdm6Wg",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCA7tDob1IQiKWXnGktjPKQA",
+      "channelName": "Noemi Hestia",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "3rd Anniversary 🩵🕊️",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCA7tDob1IQiKWXnGktjPKQA",
+          "name": "Noemi Hestia",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:20.592Z",
+      "updatedAt": "2026-12-02T14:05:20.592Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "MHQnMp4Bgkk",
       "platform": "youtube",
       "type": "live",
@@ -1027,7 +1174,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
-      "updatedAt": "2026-12-01T16:29:24.867Z",
+      "updatedAt": "2026-12-02T14:05:21.581Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

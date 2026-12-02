@@ -1,7 +1,60 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:11:34.683Z",
+  "generatedAt": "2026-12-02T14:53:40.435Z",
   "items": [
+    {
+      "id": "316424354922",
+      "platform": "twitch",
+      "url": "https://twitch.tv/shiguraakegi",
+      "type": "live",
+      "channelId": "UCdoBkCdCEgUNBNt2BhXAyHg",
+      "channelName": "Shigura Akegi Ch.",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "female",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【EN/MY】 explore and build with me! .✦ ݁˖ MINECRAFT CREATE+ ✦ ݁˖ 1ST: mimi_hoshimimi 🌠 !lurk !discord",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shiguraakegi-640x360.jpg",
+      "publishedAt": "2026-12-02T13:30:12Z",
+      "scheduledStart": "2026-12-02T13:30:12Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCdoBkCdCEgUNBNt2BhXAyHg",
+          "name": "Shigura Akegi Ch.",
+          "kind": "virtual",
+          "region": "kr"
+        },
+        {
+          "channelId": null,
+          "name": "me! .✦ ݁˖ MINECRAFT CREATE+ ✦ ݁˖ 1ST",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 5,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:16.056Z",
+      "updatedAt": "2026-12-02T14:05:16.056Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "2gZHhYlM90k",
       "platform": "youtube",

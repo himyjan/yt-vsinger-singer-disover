@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T17:17:08.285Z",
+  "generatedAt": "2026-12-02T14:53:40.435Z",
   "items": [
     {
       "id": "nLbBVoWwqzM",
@@ -234,6 +234,53 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "tZvBAQ-xSvU",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCOdEyBGbaedk7vmTLfXxyLA",
+      "channelName": "六無かりす KALLiS Ch.",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "female",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "今年剩2個月啦【時間表】11月2日~8日【六無かりす｜HKVTuber】",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/tZvBAQ-xSvU/hq720.jpg",
+      "publishedAt": "2026-12-06T13:00:00.000Z",
+      "scheduledStart": "2026-12-06T13:00:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-02T14:05:15.366Z",
+      "duration": -341685,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCOdEyBGbaedk7vmTLfXxyLA",
+          "name": "六無かりす KALLiS Ch.",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:27.693Z",
+      "updatedAt": "2026-12-02T14:05:15.366Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -888,54 +935,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
-      "updatedAt": "2026-12-01T00:16:22.251Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "tZvBAQ-xSvU",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCOdEyBGbaedk7vmTLfXxyLA",
-      "channelName": "六無かりす KALLiS Ch.",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "female",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "今年剩2個月啦【時間表】11月2日~8日【六無かりす｜HKVTuber】",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/tZvBAQ-xSvU/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2026-12-06T13:00:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCOdEyBGbaedk7vmTLfXxyLA",
-          "name": "六無かりす KALLiS Ch.",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:27.693Z",
-      "updatedAt": "2026-12-01T16:29:33.233Z",
+      "updatedAt": "2026-12-02T14:05:20.592Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
