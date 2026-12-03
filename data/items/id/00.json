@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:53:40.435Z",
+  "generatedAt": "2026-12-03T17:28:35.885Z",
   "items": [
     {
       "id": "BDqFT9_X3bY",
@@ -50,6 +50,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316405015529",
+      "platform": "twitch",
+      "url": "https://twitch.tv/mandrakurama",
+      "type": "live",
+      "channelId": "UCoolZVYezYZ5Fnd53FY2e-Q",
+      "channelName": "Mandrakurama",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "How long could I survive =w=)... Anyways, RE4 Remake Pro mode (@danayurei taking over)",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mandrakurama-640x360.jpg",
+      "publishedAt": "2026-12-03T13:06:44Z",
+      "scheduledStart": "2026-12-03T13:06:44Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCoolZVYezYZ5Fnd53FY2e-Q",
+          "name": "Mandrakurama",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-03T17:05:03.867Z",
+      "updatedAt": "2026-12-03T17:05:03.867Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316424437610",
       "platform": "twitch",
       "url": "https://twitch.tv/desertednox",
@@ -70,9 +117,9 @@
       "publishedAt": "2026-12-02T13:47:41Z",
       "scheduledStart": "2026-12-02T13:47:41Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-03T17:04:59.865Z",
+      "duration": 98238,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -92,7 +139,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:21.581Z",
-      "updatedAt": "2026-12-02T14:05:21.581Z",
+      "updatedAt": "2026-12-03T17:04:59.865Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1176,7 +1223,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:20.592Z",
-      "updatedAt": "2026-12-02T14:05:20.592Z",
+      "updatedAt": "2026-12-03T17:05:03.867Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

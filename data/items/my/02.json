@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:53:40.435Z",
+  "generatedAt": "2026-12-03T17:28:35.885Z",
   "items": [
     {
       "id": "GEw-ODKXVdA",
@@ -97,6 +97,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316405010793",
+      "platform": "twitch",
+      "url": "https://twitch.tv/yozakurakawa",
+      "type": "live",
+      "channelId": "UC10YprBczjNIT8w2yFioZFQ",
+      "channelName": "Yozakura Kawa Ch. 夜桜川",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【Honkai: Star Rail V4.7】 Event Time! The Fluffy Movie: Overheated & Interastral Peace Gala 2!",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yozakurakawa-640x360.jpg",
+      "publishedAt": "2026-12-03T13:05:39Z",
+      "scheduledStart": "2026-12-03T13:05:39Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC10YprBczjNIT8w2yFioZFQ",
+          "name": "Yozakura Kawa Ch. 夜桜川",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 2,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-03T17:04:59.865Z",
+      "updatedAt": "2026-12-03T17:04:59.865Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316400007785",
       "platform": "twitch",
       "url": "https://twitch.tv/gamingashera",
@@ -117,9 +164,9 @@
       "publishedAt": "2026-12-02T11:12:41Z",
       "scheduledStart": "2026-12-02T11:12:41Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-03T17:04:59.865Z",
+      "duration": 107538,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -145,7 +192,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:21.581Z",
-      "updatedAt": "2026-12-02T14:05:21.581Z",
+      "updatedAt": "2026-12-03T17:04:59.865Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

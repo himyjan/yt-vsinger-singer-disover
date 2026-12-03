@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:53:40.435Z",
+  "generatedAt": "2026-12-03T17:28:35.885Z",
   "items": [
     {
       "id": "fGrZsf81Eiw",
@@ -1084,6 +1084,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "315739968494",
+      "platform": "twitch",
+      "url": "https://twitch.tv/musha0324",
+      "type": "live",
+      "channelId": "UCf1ekJSpYViVDw8NjDUi0ZA",
+      "channelName": "穆夏夏 MuSha Official",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "我的秋天結束了><",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_musha0324-640x360.jpg",
+      "publishedAt": "2026-12-03T14:00:18Z",
+      "scheduledStart": "2026-12-03T14:00:18Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCf1ekJSpYViVDw8NjDUi0ZA",
+          "name": "穆夏夏 MuSha Official",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 171,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-03T17:04:59.865Z",
+      "updatedAt": "2026-12-03T17:04:59.865Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316865535347",
       "platform": "twitch",
       "url": "https://twitch.tv/justababu",
@@ -1104,9 +1151,9 @@
       "publishedAt": "2026-12-02T13:42:41Z",
       "scheduledStart": "2026-12-02T13:42:41Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-03T17:05:03.867Z",
+      "duration": 98542,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1126,7 +1173,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:20.592Z",
-      "updatedAt": "2026-12-02T14:05:20.592Z",
+      "updatedAt": "2026-12-03T17:05:03.867Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1151,9 +1198,9 @@
       "publishedAt": "2026-12-02T12:59:50Z",
       "scheduledStart": "2026-12-02T12:59:50Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-03T17:05:30.116Z",
+      "duration": 101140,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1173,7 +1220,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:07.865Z",
-      "updatedAt": "2026-12-02T14:05:07.865Z",
+      "updatedAt": "2026-12-03T17:05:30.116Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1198,9 +1245,9 @@
       "publishedAt": "2026-12-02T12:03:20Z",
       "scheduledStart": "2026-12-02T12:03:20Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-03T17:05:23.418Z",
+      "duration": 104523,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1220,7 +1267,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:18.205Z",
-      "updatedAt": "2026-12-02T14:05:18.205Z",
+      "updatedAt": "2026-12-03T17:05:23.418Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5675,6 +5722,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "kz8W-MfXxt0",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC39mro1O_sEXYa8Zfg1lr7g",
+      "channelName": "一二三未羽希",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "初配信待機室",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC39mro1O_sEXYa8Zfg1lr7g",
+          "name": "一二三未羽希",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-03T17:05:30.116Z",
+      "updatedAt": "2026-12-03T17:05:30.116Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "MduQYmqJE94",
       "platform": "youtube",
       "type": "live",
@@ -5814,7 +5908,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-02T14:05:16.056Z",
+      "updatedAt": "2026-12-03T17:05:15.272Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5908,7 +6002,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-12-02T14:05:20.592Z",
+      "updatedAt": "2026-12-03T17:05:03.867Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6049,7 +6143,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-01T00:16:25.854Z",
+      "updatedAt": "2026-12-03T17:05:15.272Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6284,7 +6378,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-12-01T16:29:24.867Z",
+      "updatedAt": "2026-12-03T17:04:59.865Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

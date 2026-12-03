@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:53:40.435Z",
+  "generatedAt": "2026-12-03T17:28:35.885Z",
   "items": [
     {
       "id": "rAXC8-Qf83U",
@@ -328,6 +328,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
       "updatedAt": "2026-12-02T14:05:15.366Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316427634794",
+      "platform": "twitch",
+      "url": "https://twitch.tv/raddtrap",
+      "type": "live",
+      "channelId": "UCnwavubhNGv15HlChfaZ2jA",
+      "channelName": "raddtrap",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Quick revisit, lets see if I still can play | Silksong - Fresh Start || !yt !socials !MomCrowdfund",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raddtrap-640x360.jpg",
+      "publishedAt": "2026-12-03T12:54:17Z",
+      "scheduledStart": "2026-12-03T12:54:17Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCnwavubhNGv15HlChfaZ2jA",
+          "name": "raddtrap",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 26,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-03T17:06:22.983Z",
+      "updatedAt": "2026-12-03T17:06:22.983Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1030,7 +1077,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
-      "updatedAt": "2026-12-02T14:05:21.581Z",
+      "updatedAt": "2026-12-03T17:04:59.865Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1219,6 +1266,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
       "updatedAt": "2026-11-02T11:59:38.335Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "ZOjg7eI602M",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCwT2-w5LP8L3cwQ-GX5v0aw",
+      "channelName": "Mangata Bulan [ マンガタ ブラン ]",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Study Japanese With Me | Hiragana Part 6 #Meet7 #batch4  #live",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCwT2-w5LP8L3cwQ-GX5v0aw",
+          "name": "Mangata Bulan [ マンガタ ブラン ]",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-03T17:05:11.815Z",
+      "updatedAt": "2026-12-03T17:05:11.815Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:53:40.435Z",
+  "generatedAt": "2026-12-03T17:28:35.885Z",
   "items": [
     {
       "id": "3TxNKzCYIDU",
@@ -117,9 +117,9 @@
       "publishedAt": "2026-12-02T14:05:37Z",
       "scheduledStart": "2026-12-02T14:05:37Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-03T17:05:15.272Z",
+      "duration": 97178,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +139,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:16.056Z",
-      "updatedAt": "2026-12-02T14:05:16.056Z",
+      "updatedAt": "2026-12-03T17:05:15.272Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -888,6 +888,53 @@
       "source": "api",
       "addedAt": "2026-11-27T23:15:47.118Z",
       "updatedAt": "2026-11-29T11:32:58.643Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "kscwwGGg398",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC2QYs95HqzKHi-eFAeD5B-g",
+      "channelName": "zada evangeline",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[EN/ID] Honkai Nexus Anima CBT gameplay - Day 3? 4?",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": "[EN/ID] Honkai Nexus Anima CBT gameplay",
+      "originalArtist": "Day 3? 4?",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC2QYs95HqzKHi-eFAeD5B-g",
+          "name": "zada evangeline",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-03T17:06:22.983Z",
+      "updatedAt": "2026-12-03T17:06:22.983Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

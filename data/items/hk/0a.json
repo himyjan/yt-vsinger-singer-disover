@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:53:40.435Z",
+  "generatedAt": "2026-12-03T17:28:35.885Z",
   "items": [
     {
       "id": "kRBi4XhldrM",
@@ -140,6 +140,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "OXa9FwSr2Os",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC43EwdA-1T4CcghOaMMCG7Q",
+      "channelName": "Mireille 奈瓜子",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "female",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【Japanese Ramen Simulator】魔女來拉麵店工作！顧客請保重😇【香港vtuber/奈瓜子】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-03T17:05:11.815Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-03T17:05:11.815Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC43EwdA-1T4CcghOaMMCG7Q",
+          "name": "Mireille 奈瓜子",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:12.127Z",
+      "updatedAt": "2026-12-03T17:05:11.815Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -652,7 +699,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-12-02T14:05:20.592Z",
+      "updatedAt": "2026-12-03T17:05:03.867Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -676,7 +723,7 @@
       "publishedAt": null,
       "scheduledStart": "2027-12-30T16:00:00.000Z",
       "actualStart": null,
-      "isMember": false,
+      "isMember": null,
       "actualEnd": null,
       "duration": null,
       "status": "upcoming",
@@ -699,7 +746,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
-      "updatedAt": "2026-11-02T11:59:29.225Z",
+      "updatedAt": "2026-12-03T17:05:11.815Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -793,7 +840,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
-      "updatedAt": "2026-12-02T14:05:21.581Z",
+      "updatedAt": "2026-12-03T17:04:59.865Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -888,53 +935,6 @@
       "source": "api",
       "addedAt": "2026-12-01T16:29:39.821Z",
       "updatedAt": "2026-12-01T16:29:39.821Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "OXa9FwSr2Os",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC43EwdA-1T4CcghOaMMCG7Q",
-      "channelName": "Mireille 奈瓜子",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "female",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【Japanese Ramen Simulator】魔女來拉麵店工作！顧客請保重😇【香港vtuber/奈瓜子】",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC43EwdA-1T4CcghOaMMCG7Q",
-          "name": "Mireille 奈瓜子",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-02T14:05:12.127Z",
-      "updatedAt": "2026-12-02T14:05:12.127Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

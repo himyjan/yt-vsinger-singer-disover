@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:53:40.435Z",
+  "generatedAt": "2026-12-03T17:28:35.885Z",
   "items": [
     {
       "id": "913ZKnn-pbs",
@@ -164,9 +164,9 @@
       "publishedAt": "2026-12-02T10:27:40Z",
       "scheduledStart": "2026-12-02T10:27:40Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-03T17:06:22.983Z",
+      "duration": 110322,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:15.366Z",
-      "updatedAt": "2026-12-02T14:05:15.366Z",
+      "updatedAt": "2026-12-03T17:06:22.983Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -211,9 +211,9 @@
       "publishedAt": "2026-12-02T09:09:04Z",
       "scheduledStart": "2026-12-02T09:09:04Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-03T17:05:23.418Z",
+      "duration": 114979,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -233,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:18.205Z",
-      "updatedAt": "2026-12-02T14:05:18.205Z",
+      "updatedAt": "2026-12-03T17:05:23.418Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -710,6 +710,53 @@
       "source": "api",
       "addedAt": "2026-11-01T09:00:48.558Z",
       "updatedAt": "2026-11-01T13:12:34.736Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "97cXdBJk624",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC-HQnddpFHelcUlX4GORZ3A",
+      "channelName": "Fiphie E",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【 Reverse 1999 】Narcissus Character Story",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-HQnddpFHelcUlX4GORZ3A",
+          "name": "Fiphie E",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-03T17:04:59.865Z",
+      "updatedAt": "2026-12-03T17:04:59.865Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

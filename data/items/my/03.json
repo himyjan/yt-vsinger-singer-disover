@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:53:40.435Z",
+  "generatedAt": "2026-12-03T17:28:35.885Z",
   "items": [
     {
       "id": "f4voFGlbDKA",
@@ -191,6 +191,59 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316405652585",
+      "platform": "twitch",
+      "url": "https://twitch.tv/foxyakiyamavt",
+      "type": "live",
+      "channelId": "UC69lUFTA-jATk-g4S6k6yAA",
+      "channelName": "Foxy Akiyama",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[18+] Apex Legends Testing Ping | !discord !social !lurk !addquote !clip",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxyakiyamavt-640x360.jpg",
+      "publishedAt": "2026-12-03T15:53:43Z",
+      "scheduledStart": "2026-12-03T15:53:43Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC69lUFTA-jATk-g4S6k6yAA",
+          "name": "Foxy Akiyama",
+          "kind": "virtual",
+          "region": "my"
+        },
+        {
+          "channelId": null,
+          "name": "Legends Testing Ping",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-03T17:04:59.865Z",
+      "updatedAt": "2026-12-03T17:04:59.865Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316373685224",
       "platform": "twitch",
       "url": "https://twitch.tv/foxyakiyamavt",
@@ -211,9 +264,9 @@
       "publishedAt": "2026-12-02T14:41:28Z",
       "scheduledStart": "2026-12-02T14:41:28Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-03T17:04:59.865Z",
+      "duration": 95011,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -239,7 +292,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:21.581Z",
-      "updatedAt": "2026-12-02T14:05:21.581Z",
+      "updatedAt": "2026-12-03T17:04:59.865Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -264,9 +317,9 @@
       "publishedAt": "2026-12-02T14:00:28Z",
       "scheduledStart": "2026-12-02T14:00:28Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-03T17:05:23.418Z",
+      "duration": 97495,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -286,7 +339,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:18.205Z",
-      "updatedAt": "2026-12-02T14:05:18.205Z",
+      "updatedAt": "2026-12-03T17:05:23.418Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -311,9 +364,9 @@
       "publishedAt": "2026-12-02T12:59:07Z",
       "scheduledStart": "2026-12-02T12:59:07Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-03T17:04:59.865Z",
+      "duration": 101152,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -333,7 +386,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:21.581Z",
-      "updatedAt": "2026-12-02T14:05:21.581Z",
+      "updatedAt": "2026-12-03T17:04:59.865Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:53:40.435Z",
+  "generatedAt": "2026-12-03T17:28:35.885Z",
   "items": [
     {
       "id": "dwli_-WpTr4",
@@ -93,6 +93,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "bJgWEMLHIAA",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCQLfrGPnx1Es7WCiRd7Iyeg",
+      "channelName": "yuzzmi Ch. 有・柚実",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "🌙 週表🌙 11/2-11/8 | 有・柚実yuzzmi",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/bJgWEMLHIAA/hq720.jpg",
+      "publishedAt": "2028-10-23T04:00:00.000Z",
+      "scheduledStart": "2028-10-23T04:00:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-12-03T17:05:03.867Z",
+      "duration": -59568897,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCQLfrGPnx1Es7WCiRd7Iyeg",
+          "name": "yuzzmi Ch. 有・柚実",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:27.340Z",
+      "updatedAt": "2026-12-03T17:05:03.867Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1601,6 +1648,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316795536369",
+      "platform": "twitch",
+      "url": "https://twitch.tv/dolingloong",
+      "type": "live",
+      "channelId": "UCLXqd_iG6O6RJJtsW7dIOJg",
+      "channelName": "DoLingLoong 多零龍",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "WG聖誕節開始啦⎝ ◕д ◕ ⎠⚠️開船~開車~雜談~看新聞~",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dolingloong-640x360.jpg",
+      "publishedAt": "2026-12-03T11:28:14Z",
+      "scheduledStart": "2026-12-03T11:28:14Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCLXqd_iG6O6RJJtsW7dIOJg",
+          "name": "DoLingLoong 多零龍",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-03T17:05:07.781Z",
+      "updatedAt": "2026-12-03T17:05:07.781Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316802840690",
       "platform": "twitch",
       "url": "https://twitch.tv/yolian225",
@@ -1621,9 +1715,9 @@
       "publishedAt": "2026-12-02T13:01:20Z",
       "scheduledStart": "2026-12-02T13:01:20Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-03T17:05:30.116Z",
+      "duration": 101050,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1643,7 +1737,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:07.865Z",
-      "updatedAt": "2026-12-02T14:05:07.865Z",
+      "updatedAt": "2026-12-03T17:05:30.116Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1668,9 +1762,9 @@
       "publishedAt": "2026-12-02T12:29:13Z",
       "scheduledStart": "2026-12-02T12:29:13Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-03T17:04:59.865Z",
+      "duration": 102946,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1690,7 +1784,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:21.581Z",
-      "updatedAt": "2026-12-02T14:05:21.581Z",
+      "updatedAt": "2026-12-03T17:04:59.865Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5623,53 +5717,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "bJgWEMLHIAA",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCQLfrGPnx1Es7WCiRd7Iyeg",
-      "channelName": "yuzzmi Ch. 有・柚実",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "female",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "🌙 週表🌙 11/2-11/8 | 有・柚実yuzzmi",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/bJgWEMLHIAA/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2028-10-23T04:00:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCQLfrGPnx1Es7WCiRd7Iyeg",
-          "name": "yuzzmi Ch. 有・柚実",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-11-02T11:59:32.996Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "CROYjRn86_o",
       "platform": "youtube",
       "type": "live",
@@ -5806,7 +5853,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
-      "updatedAt": "2026-12-01T00:16:32.833Z",
+      "updatedAt": "2026-12-03T17:04:59.865Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5900,7 +5947,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-12-02T14:05:21.581Z",
+      "updatedAt": "2026-12-03T17:04:59.865Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6279,7 +6326,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-01T00:16:25.854Z",
+      "updatedAt": "2026-12-03T17:05:15.272Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6326,7 +6373,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
-      "updatedAt": "2026-12-02T14:05:21.581Z",
+      "updatedAt": "2026-12-03T17:04:59.865Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }
