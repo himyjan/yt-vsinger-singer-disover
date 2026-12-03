@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:53:40.435Z",
+  "generatedAt": "2026-12-03T04:17:30.244Z",
   "items": [
     {
       "id": "_cSjCStlJUI",
@@ -1967,6 +1967,53 @@
       "source": "api",
       "addedAt": "2026-12-02T14:05:07.865Z",
       "updatedAt": "2026-12-02T14:05:07.865Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315738263406",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC0Y6F96OILeUKJM2IPCEJ5g",
+      "channelName": "Enola Ch. 愛諾拉",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "12/3 我不知道為什麼我現在醒著 所以就開了 !桌布圖 !鼠標 !魔儲┃掛台感謝♡ @enola0305 ｜愛諾拉ღ",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0Y6F96OILeUKJM2IPCEJ5g",
+          "name": "Enola Ch. 愛諾拉",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 32,
+      "source": "api",
+      "addedAt": "2026-12-03T04:17:30.244Z",
+      "updatedAt": "2026-12-03T04:17:30.244Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

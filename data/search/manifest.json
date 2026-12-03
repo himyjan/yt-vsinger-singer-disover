@@ -1,72 +1,72 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T02:16:47.438Z",
+  "generatedAt": "2026-12-03T04:25:14.858Z",
   "regions": [
     {
       "code": "jp",
       "shard": 0,
-      "entries": 7427,
-      "bytes": 4231348
+      "entries": 7424,
+      "bytes": 4198907
     },
     {
       "code": "jp",
       "shard": 1,
-      "entries": 7427,
-      "bytes": 5661073
+      "entries": 7424,
+      "bytes": 5623606
     },
     {
       "code": "jp",
       "shard": 2,
-      "entries": 7426,
-      "bytes": 7626819
+      "entries": 7422,
+      "bytes": 7618951
     },
     {
       "code": "cn",
       "shard": 0,
-      "entries": 8847,
-      "bytes": 4148348
+      "entries": 8843,
+      "bytes": 4147473
     },
     {
       "code": "tw",
       "shard": 0,
-      "entries": 6642,
-      "bytes": 4908439
+      "entries": 6644,
+      "bytes": 4930689
     },
     {
       "code": "hk",
       "shard": 0,
-      "entries": 1108,
-      "bytes": 886917
+      "entries": 1107,
+      "bytes": 885453
     },
     {
       "code": "kr",
       "shard": 0,
       "entries": 501,
-      "bytes": 306838
+      "bytes": 306837
     },
     {
       "code": "en",
       "shard": 0,
-      "entries": 12086,
-      "bytes": 5253533
+      "entries": 12083,
+      "bytes": 5253587
     },
     {
       "code": "en",
       "shard": 1,
-      "entries": 12086,
-      "bytes": 5246806
+      "entries": 12083,
+      "bytes": 5246814
     },
     {
       "code": "en",
       "shard": 2,
-      "entries": 12086,
-      "bytes": 5260342
+      "entries": 12083,
+      "bytes": 5259919
     },
     {
       "code": "en",
       "shard": 3,
-      "entries": 12083,
-      "bytes": 7997933
+      "entries": 12082,
+      "bytes": 7997339
     },
     {
       "code": "id",
@@ -78,13 +78,13 @@
       "code": "my",
       "shard": 0,
       "entries": 860,
-      "bytes": 545224
+      "bytes": 545172
     },
     {
       "code": "sea",
       "shard": 0,
       "entries": 2886,
-      "bytes": 1575027
+      "bytes": 1575033
     },
     {
       "code": "unknown",
@@ -93,5 +93,5 @@
       "bytes": 5629571
     }
   ],
-  "total": 103296
+  "total": 103273
 }
