@@ -1,72 +1,72 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T05:17:24.219Z",
+  "generatedAt": "2026-12-03T07:25:32.095Z",
   "regions": [
     {
       "code": "jp",
       "shard": 0,
-      "entries": 7424,
-      "bytes": 4199919
+      "entries": 7427,
+      "bytes": 4231732
     },
     {
       "code": "jp",
       "shard": 1,
-      "entries": 7424,
-      "bytes": 5623986
+      "entries": 7427,
+      "bytes": 5661416
     },
     {
       "code": "jp",
       "shard": 2,
-      "entries": 7422,
-      "bytes": 7618951
+      "entries": 7426,
+      "bytes": 7626819
     },
     {
       "code": "cn",
       "shard": 0,
-      "entries": 8840,
-      "bytes": 4146489
+      "entries": 8847,
+      "bytes": 4149137
     },
     {
       "code": "tw",
       "shard": 0,
-      "entries": 6646,
-      "bytes": 4930552
+      "entries": 6644,
+      "bytes": 4933589
     },
     {
       "code": "hk",
       "shard": 0,
-      "entries": 1108,
-      "bytes": 886117
+      "entries": 1107,
+      "bytes": 885687
     },
     {
       "code": "kr",
       "shard": 0,
-      "entries": 503,
-      "bytes": 308177
+      "entries": 501,
+      "bytes": 306837
     },
     {
       "code": "en",
       "shard": 0,
-      "entries": 12084,
-      "bytes": 5253982
+      "entries": 12085,
+      "bytes": 5253885
     },
     {
       "code": "en",
       "shard": 1,
-      "entries": 12084,
-      "bytes": 5247584
+      "entries": 12085,
+      "bytes": 5247120
     },
     {
       "code": "en",
       "shard": 2,
-      "entries": 12084,
-      "bytes": 5260909
+      "entries": 12085,
+      "bytes": 5260516
     },
     {
       "code": "en",
       "shard": 3,
-      "entries": 12083,
-      "bytes": 7997933
+      "entries": 12084,
+      "bytes": 7997982
     },
     {
       "code": "id",
@@ -89,9 +89,9 @@
     {
       "code": "unknown",
       "shard": 0,
-      "entries": 10281,
-      "bytes": 5634836
+      "entries": 10287,
+      "bytes": 5629636
     }
   ],
-  "total": 103273
+  "total": 103295
 }
