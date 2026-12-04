@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:28:35.885Z",
+  "generatedAt": "2026-12-04T09:31:43.973Z",
   "items": [
     {
       "id": "913ZKnn-pbs",
@@ -140,6 +140,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:17.489Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316407785577",
+      "platform": "twitch",
+      "url": "https://twitch.tv/yueri",
+      "type": "live",
+      "channelId": "UC0Qm65MIBJscUW-lSNfcXog",
+      "channelName": "yueri Reacts",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "POE2 Waiting Room EN/中文 | !adv",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yueri-640x360.jpg",
+      "publishedAt": "2026-12-04T06:23:16Z",
+      "scheduledStart": "2026-12-04T06:23:16Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0Qm65MIBJscUW-lSNfcXog",
+          "name": "yueri Reacts",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 88,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:23.574Z",
+      "updatedAt": "2026-12-04T09:08:23.574Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

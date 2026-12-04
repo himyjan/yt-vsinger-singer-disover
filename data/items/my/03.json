@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:28:35.885Z",
+  "generatedAt": "2026-12-04T09:31:43.973Z",
   "items": [
     {
       "id": "f4voFGlbDKA",
@@ -46,6 +46,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:19.448Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "towjpGJ239I",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCgKzINvaMRZMkoPUKLaTgFQ",
+      "channelName": "春曜 Haruyou ch.",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Weekly Schedule + Free Chat 每周行程表 + 聊天区【CN/EN/BM/JP】🔵💊",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/towjpGJ239I/hq720.jpg",
+      "publishedAt": "2028-06-30T15:45:00.000Z",
+      "scheduledStart": "2028-06-30T15:45:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-04T09:08:31.393Z",
+      "duration": -49617389,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCgKzINvaMRZMkoPUKLaTgFQ",
+          "name": "春曜 Haruyou ch.",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:22.173Z",
+      "updatedAt": "2026-12-04T09:08:31.393Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -191,6 +238,59 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316406683881",
+      "platform": "twitch",
+      "url": "https://twitch.tv/gamebonkerzofficial",
+      "type": "live",
+      "channelId": "UCT3x9xJEIoqSMdcLV94qbyg",
+      "channelName": "GameBonkerz",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[ENG/MY] Petit Planet - Time to explore - Mute occasionally cause WFH | !discord | !collab | !voicemail | !cringe | !yt",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gamebonkerzofficial-640x360.jpg",
+      "publishedAt": "2026-12-04T00:38:42Z",
+      "scheduledStart": "2026-12-04T00:38:42Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCT3x9xJEIoqSMdcLV94qbyg",
+          "name": "GameBonkerz",
+          "kind": "virtual",
+          "region": "my"
+        },
+        {
+          "channelId": null,
+          "name": "plore",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 9,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:21.593Z",
+      "updatedAt": "2026-12-04T09:08:21.593Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316405652585",
       "platform": "twitch",
       "url": "https://twitch.tv/foxyakiyamavt",
@@ -211,9 +311,9 @@
       "publishedAt": "2026-12-03T15:53:43Z",
       "scheduledStart": "2026-12-03T15:53:43Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-04T09:08:31.393Z",
+      "duration": 62088,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -239,7 +339,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:04:59.865Z",
-      "updatedAt": "2026-12-03T17:04:59.865Z",
+      "updatedAt": "2026-12-04T09:08:31.393Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1095,53 +1195,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
       "updatedAt": "2026-11-28T21:35:01.256Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "towjpGJ239I",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCgKzINvaMRZMkoPUKLaTgFQ",
-      "channelName": "春曜 Haruyou ch.",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "male",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "Weekly Schedule + Free Chat 每周行程表 + 聊天区【CN/EN/BM/JP】🔵💊",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/towjpGJ239I/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2028-06-30T15:45:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCgKzINvaMRZMkoPUKLaTgFQ",
-          "name": "春曜 Haruyou ch.",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-11-29T11:32:58.643Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

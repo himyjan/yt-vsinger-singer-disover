@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:28:35.885Z",
+  "generatedAt": "2026-12-04T09:31:43.973Z",
   "items": [
     {
       "id": "bjD8PyX8Yf4",
@@ -46,6 +46,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
       "updatedAt": "2026-11-27T04:48:49.083Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "RTRywguZl1I",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCiRT23TiAvcQ5RlyOcu6Z8A",
+      "channelName": "Renneedhealing",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vsinger",
+      "title": "WHAT A DAY『Just Chatting』",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-04T09:08:31.393Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-04T09:08:31.393Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCiRT23TiAvcQ5RlyOcu6Z8A",
+          "name": "Renneedhealing",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:21.581Z",
+      "updatedAt": "2026-12-04T09:08:31.393Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -337,20 +384,20 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "RTRywguZl1I",
+      "id": "ALdcsnlbBjw",
       "platform": "youtube",
       "type": "live",
-      "channelId": "UCiRT23TiAvcQ5RlyOcu6Z8A",
-      "channelName": "Renneedhealing",
+      "channelId": "UCA0MB2KOot8HbWGsVMGKZTA",
+      "channelName": "Axel Axotis",
       "channelKind": "virtual",
       "region": "my",
-      "gender": "male",
+      "gender": "unknown",
       "languages": [
         "ms"
       ],
       "isAi": false,
-      "variant": "male_vsinger",
-      "title": "WHAT A DAY『Just Chatting』",
+      "variant": "unknown",
+      "title": "【Arknights: Endfield】So I recently returned to this game...",
       "description": null,
       "thumbnail": null,
       "publishedAt": null,
@@ -359,15 +406,15 @@
       "isMember": null,
       "actualEnd": null,
       "duration": null,
-      "status": "live",
-      "category": "live",
+      "status": "upcoming",
+      "category": "premiere",
       "songTitle": null,
       "originalArtist": null,
       "isCollab": false,
       "collaborators": [
         {
-          "channelId": "UCiRT23TiAvcQ5RlyOcu6Z8A",
-          "name": "Renneedhealing",
+          "channelId": "UCA0MB2KOot8HbWGsVMGKZTA",
+          "name": "Axel Axotis",
           "kind": "virtual",
           "region": "my"
         }
@@ -378,8 +425,8 @@
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
-      "addedAt": "2026-12-02T14:05:21.581Z",
-      "updatedAt": "2026-12-02T14:05:21.581Z",
+      "addedAt": "2026-12-04T09:08:21.384Z",
+      "updatedAt": "2026-12-04T09:08:21.384Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:28:35.885Z",
+  "generatedAt": "2026-12-04T09:31:43.973Z",
   "items": [
     {
       "id": "D_RjPjD6OUs",
@@ -50,6 +50,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "GHD8VwNNXkw",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC5-ZPRnZIcA1NVvKK_V1Unw",
+      "channelName": "eValorr ch. 海豚",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【#鳴潮】愛彌斯要回來了？ 之 海豚努力做潮汐任務 | 3.3 版本 |【eValorr 海豚】#malaysiavtuber #歡迎初見 #歡迎降落",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-04T09:08:21.384Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-04T09:08:21.384Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC5-ZPRnZIcA1NVvKK_V1Unw",
+          "name": "eValorr ch. 海豚",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:16.056Z",
+      "updatedAt": "2026-12-04T09:08:21.384Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316430140138",
+      "platform": "twitch",
+      "url": "https://twitch.tv/tylrakobo",
+      "type": "live",
+      "channelId": "UC7zTjHMjLnwON4T-k3BXA6w",
+      "channelName": "GohDroxen",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[18+] Opening packs of... random packs?? | Crack the Pack",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tylrakobo-640x360.jpg",
+      "publishedAt": "2026-12-04T05:17:59Z",
+      "scheduledStart": "2026-12-04T05:17:59Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC7zTjHMjLnwON4T-k3BXA6w",
+          "name": "GohDroxen",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 29,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:20.394Z",
+      "updatedAt": "2026-12-04T09:08:20.394Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316405284841",
       "platform": "twitch",
       "url": "https://twitch.tv/hanamaru1009",
@@ -70,9 +164,9 @@
       "publishedAt": "2026-12-03T14:12:15Z",
       "scheduledStart": "2026-12-03T14:12:15Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-04T09:08:21.384Z",
+      "duration": 68166,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -92,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:05:15.272Z",
-      "updatedAt": "2026-12-03T17:05:15.272Z",
+      "updatedAt": "2026-12-04T09:08:21.384Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -117,9 +211,9 @@
       "publishedAt": "2026-12-03T06:18:19Z",
       "scheduledStart": "2026-12-03T06:18:19Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-04T09:08:23.574Z",
+      "duration": 96604,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:05:07.781Z",
-      "updatedAt": "2026-12-03T17:05:07.781Z",
+      "updatedAt": "2026-12-04T09:08:23.574Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -613,53 +707,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "GHD8VwNNXkw",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC5-ZPRnZIcA1NVvKK_V1Unw",
-      "channelName": "eValorr ch. 海豚",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "male",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "【#鳴潮】愛彌斯要回來了？ 之 海豚努力做潮汐任務 | 3.3 版本 |【eValorr 海豚】#malaysiavtuber #歡迎初見 #歡迎降落",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC5-ZPRnZIcA1NVvKK_V1Unw",
-          "name": "eValorr ch. 海豚",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-02T14:05:16.056Z",
-      "updatedAt": "2026-12-02T14:05:16.056Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "kcfkg-0H6hQ",
       "platform": "youtube",
       "type": "live",
@@ -702,7 +749,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-11-27T04:48:36.197Z",
+      "updatedAt": "2026-12-04T09:08:20.394Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

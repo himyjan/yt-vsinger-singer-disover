@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:28:35.885Z",
+  "generatedAt": "2026-12-04T09:31:43.973Z",
   "items": [
+    {
+      "id": "lvX_EFrafyA",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCSch3q7TLdUBfeeI9srbp-g",
+      "channelName": "ホタル",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【予定表】𝕎𝕖𝕖𝕜𝕝𝕪 𝕊𝕔𝕙𝕖𝕕𝕦𝕝𝕖…🫧【#あのねホタルちゃん 】#歌枠 #vsinger #弾き語り",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/lvX_EFrafyA/hq720.jpg",
+      "publishedAt": "2028-07-31T15:00:00.000Z",
+      "scheduledStart": "2028-07-31T15:00:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-04T09:08:31.393Z",
+      "duration": -52293089,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCSch3q7TLdUBfeeI9srbp-g",
+          "name": "ホタル",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": true,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:22.173Z",
+      "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "nLbBVoWwqzM",
       "platform": "youtube",
@@ -140,6 +187,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:33.129Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "4S2mpmZpbqY",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCgAHhwtgj_fRYfrRYWUhm6Q",
+      "channelName": "貓羽喵喵【HKVtuber ~ 活動中】",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "female",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "終於可以跟渣兄說再見 #致命至愛(Folie Fatale)",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/4S2mpmZpbqY/hq720.jpg",
+      "publishedAt": "2027-08-31T14:00:00.000Z",
+      "scheduledStart": "2027-08-31T14:00:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-12-04T09:08:31.393Z",
+      "duration": -23345489,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCgAHhwtgj_fRYfrRYWUhm6Q",
+          "name": "貓羽喵喵【HKVtuber ~ 活動中】",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:22.173Z",
+      "updatedAt": "2026-12-04T09:08:31.393Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -658,53 +752,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "4S2mpmZpbqY",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCgAHhwtgj_fRYfrRYWUhm6Q",
-      "channelName": "貓羽喵喵【HKVtuber ~ 活動中】",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "female",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "終於可以跟渣兄說再見 #致命至愛(Folie Fatale)",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/4S2mpmZpbqY/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-08-31T14:00:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCgAHhwtgj_fRYfrRYWUhm6Q",
-          "name": "貓羽喵喵【HKVtuber ~ 活動中】",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-11-02T11:59:42.767Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "GiP2dcr3Lo8",
       "platform": "youtube",
       "type": "live",
@@ -748,53 +795,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
       "updatedAt": "2026-11-02T11:59:40.570Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "lvX_EFrafyA",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCSch3q7TLdUBfeeI9srbp-g",
-      "channelName": "ホタル",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【予定表】𝕎𝕖𝕖𝕜𝕝𝕪 𝕊𝕔𝕙𝕖𝕕𝕦𝕝𝕖…🫧【#あのねホタルちゃん 】#歌枠 #vsinger #弾き語り",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/lvX_EFrafyA/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2028-07-31T15:00:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCSch3q7TLdUBfeeI9srbp-g",
-          "name": "ホタル",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": true,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-12-01T16:29:24.867Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -888,7 +888,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-11-28T04:54:08.052Z",
+      "updatedAt": "2026-12-04T09:08:20.394Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -935,7 +935,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
-      "updatedAt": "2026-12-03T17:05:03.867Z",
+      "updatedAt": "2026-12-04T09:08:17.280Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

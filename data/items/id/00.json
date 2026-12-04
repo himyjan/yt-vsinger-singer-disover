@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:28:35.885Z",
+  "generatedAt": "2026-12-04T09:31:43.973Z",
   "items": [
     {
       "id": "BDqFT9_X3bY",
@@ -50,6 +50,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316408202089",
+      "platform": "twitch",
+      "url": "https://twitch.tv/venesha",
+      "type": "live",
+      "channelId": "UCsjEp6rVjmHZ6dZKgbHXxZg",
+      "channelName": "Venesha",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[ID/EN] Day 01 Cardshow, Mall TA Jakarta I !aldebaran !booth",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_venesha-640x360.jpg",
+      "publishedAt": "2026-12-04T08:18:07Z",
+      "scheduledStart": "2026-12-04T08:18:07Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCsjEp6rVjmHZ6dZKgbHXxZg",
+          "name": "Venesha",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 9,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:21.593Z",
+      "updatedAt": "2026-12-04T09:08:21.593Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316405015529",
       "platform": "twitch",
       "url": "https://twitch.tv/mandrakurama",
@@ -64,7 +111,7 @@
       ],
       "isAi": false,
       "variant": "unknown",
-      "title": "How long could I survive =w=)... Anyways, RE4 Remake Pro mode (@danayurei taking over)",
+      "title": "Fusion time! =w=)/ | 24hrs Strem",
       "description": null,
       "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mandrakurama-640x360.jpg",
       "publishedAt": "2026-12-03T13:06:44Z",
@@ -87,12 +134,12 @@
       ],
       "isAcoustic": false,
       "tags": [],
-      "viewCount": 4,
+      "viewCount": 5,
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:05:03.867Z",
-      "updatedAt": "2026-12-03T17:05:03.867Z",
+      "updatedAt": "2026-12-04T09:08:17.280Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1223,7 +1270,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:20.592Z",
-      "updatedAt": "2026-12-03T17:05:03.867Z",
+      "updatedAt": "2026-12-04T09:08:17.280Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

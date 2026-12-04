@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:28:35.885Z",
+  "generatedAt": "2026-12-04T09:31:43.973Z",
   "items": [
     {
       "id": "Fzqf6seT8n8",
@@ -211,9 +211,9 @@
       "publishedAt": "2026-12-03T13:02:34Z",
       "scheduledStart": "2026-12-03T13:02:34Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-04T09:08:31.393Z",
+      "duration": 72357,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -233,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:04:59.865Z",
-      "updatedAt": "2026-12-03T17:04:59.865Z",
+      "updatedAt": "2026-12-04T09:08:31.393Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2132,6 +2132,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "4zlihGlm5c0",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCzyUybcviqNk9YXKuMhCXqQ",
+      "channelName": "Green TH นายเขียว",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[🔴LIVE] NT nt nT Nt | VALORANT",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCzyUybcviqNk9YXKuMhCXqQ",
+          "name": "Green TH นายเขียว",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:23.574Z",
+      "updatedAt": "2026-12-04T09:08:23.574Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "deanNstKcSs",
       "platform": "youtube",
       "type": "live",
@@ -2222,6 +2269,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.117Z",
       "updatedAt": "2026-11-28T04:54:07.453Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "MBZBWvRIlsA",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCaxLLUaxZslxAAuQk-EOM6A",
+      "channelName": "hanzuxwell",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Love Is Enough (괜찮아 사랑이니까) | PLAVE - hanzu ver.【COVER】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": "Love Is Enough (괜찮아 사랑이니까) | PLAVE",
+      "originalArtist": "hanzu ver.【COVER】",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCaxLLUaxZslxAAuQk-EOM6A",
+          "name": "hanzuxwell",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:10.660Z",
+      "updatedAt": "2026-12-04T09:08:10.660Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

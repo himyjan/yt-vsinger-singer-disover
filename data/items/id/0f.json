@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:28:35.885Z",
+  "generatedAt": "2026-12-04T09:31:43.973Z",
   "items": [
     {
       "id": "rAXC8-Qf83U",
@@ -332,6 +332,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "gWbqnuLSST4",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC9VZtHQN1GGs5V7vZgvTQ4A",
+      "channelName": "Tsukiyo Miho Ch.【Yorukaze】",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Weekly Schedule (masih gaib)【Vtuber ID | Tsukiyo Miho】",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/gWbqnuLSST4/hq720.jpg",
+      "publishedAt": "2026-12-05T17:00:00.000Z",
+      "scheduledStart": "2026-12-05T17:00:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-04T09:08:31.393Z",
+      "duration": -114689,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC9VZtHQN1GGs5V7vZgvTQ4A",
+          "name": "Tsukiyo Miho Ch.【Yorukaze】",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:16.423Z",
+      "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316430762602",
+      "platform": "twitch",
+      "url": "https://twitch.tv/septhsch",
+      "type": "live",
+      "channelId": "UC_ez06eP_FLyF-OEJd2pyrw",
+      "channelName": "SepthS",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Day 2. Um, Its Quiet Fun though.. | Chill Stream | ID/EN",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_septhsch-640x360.jpg",
+      "publishedAt": "2026-12-04T08:21:00Z",
+      "scheduledStart": "2026-12-04T08:21:00Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_ez06eP_FLyF-OEJd2pyrw",
+          "name": "SepthS",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:23.574Z",
+      "updatedAt": "2026-12-04T09:08:23.574Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316427634794",
       "platform": "twitch",
       "url": "https://twitch.tv/raddtrap",
@@ -352,9 +446,9 @@
       "publishedAt": "2026-12-03T12:54:17Z",
       "scheduledStart": "2026-12-03T12:54:17Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-04T09:08:10.660Z",
+      "duration": 72833,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -374,7 +468,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:06:22.983Z",
-      "updatedAt": "2026-12-03T17:06:22.983Z",
+      "updatedAt": "2026-12-04T09:08:10.660Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1035,11 +1129,11 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "gWbqnuLSST4",
+      "id": "5osJ0DeFyXs",
       "platform": "youtube",
       "type": "live",
-      "channelId": "UC9VZtHQN1GGs5V7vZgvTQ4A",
-      "channelName": "Tsukiyo Miho Ch.【Yorukaze】",
+      "channelId": "UCj2RY_n9_5C6-OtM0hViytA",
+      "channelName": "Arjuna Arkana【PANDAVVA】",
       "channelKind": "virtual",
       "region": "id",
       "gender": "male",
@@ -1047,12 +1141,12 @@
         "id"
       ],
       "isAi": false,
-      "variant": "unknown",
-      "title": "Weekly Schedule (masih gaib)【Vtuber ID | Tsukiyo Miho】",
+      "variant": "male_vtuber",
+      "title": "Apa liat-liat?",
       "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/gWbqnuLSST4/hq720.jpg",
+      "thumbnail": null,
       "publishedAt": null,
-      "scheduledStart": "2026-12-05T17:00:00.000Z",
+      "scheduledStart": null,
       "actualStart": null,
       "isMember": null,
       "actualEnd": null,
@@ -1064,8 +1158,8 @@
       "isCollab": false,
       "collaborators": [
         {
-          "channelId": "UC9VZtHQN1GGs5V7vZgvTQ4A",
-          "name": "Tsukiyo Miho Ch.【Yorukaze】",
+          "channelId": "UCj2RY_n9_5C6-OtM0hViytA",
+          "name": "Arjuna Arkana【PANDAVVA】",
           "kind": "virtual",
           "region": "id"
         }
@@ -1076,8 +1170,8 @@
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
-      "addedAt": "2026-10-31T03:16:16.423Z",
-      "updatedAt": "2026-12-03T17:04:59.865Z",
+      "addedAt": "2026-12-04T09:08:23.574Z",
+      "updatedAt": "2026-12-04T09:08:23.574Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1312,7 +1406,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:05:11.815Z",
-      "updatedAt": "2026-12-03T17:05:11.815Z",
+      "updatedAt": "2026-12-04T09:08:18.900Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

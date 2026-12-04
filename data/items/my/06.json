@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:28:35.885Z",
+  "generatedAt": "2026-12-04T09:31:43.973Z",
   "items": [
     {
       "id": "nSaIt2gPCYg",
@@ -144,6 +144,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316379512552",
+      "platform": "twitch",
+      "url": "https://twitch.tv/jakelight",
+      "type": "live",
+      "channelId": "UC8F0EpnEAZvm2CM47MlB_4A",
+      "channelName": "JakeLight",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "⚖️Can I Talk My Way Out of Prison? - Back to the Dawn⚖️|| !help || !donate !merch !throne !players",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jakelight-640x360.jpg",
+      "publishedAt": "2026-12-04T04:27:48Z",
+      "scheduledStart": "2026-12-04T04:27:48Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC8F0EpnEAZvm2CM47MlB_4A",
+          "name": "JakeLight",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 6,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:23.574Z",
+      "updatedAt": "2026-12-04T09:08:23.574Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316405193449",
       "platform": "twitch",
       "url": "https://twitch.tv/kyobako",
@@ -164,9 +211,9 @@
       "publishedAt": "2026-12-03T13:48:59Z",
       "scheduledStart": "2026-12-03T13:48:59Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-04T09:08:18.900Z",
+      "duration": 69559,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:05:11.815Z",
-      "updatedAt": "2026-12-03T17:05:11.815Z",
+      "updatedAt": "2026-12-04T09:08:18.900Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -211,9 +258,9 @@
       "publishedAt": "2026-12-03T10:29:26Z",
       "scheduledStart": "2026-12-03T10:29:26Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-04T09:08:18.900Z",
+      "duration": 81532,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -233,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:05:11.815Z",
-      "updatedAt": "2026-12-03T17:05:11.815Z",
+      "updatedAt": "2026-12-04T09:08:18.900Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -848,7 +895,54 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
-      "updatedAt": "2026-12-01T00:16:22.251Z",
+      "updatedAt": "2026-12-04T09:08:17.280Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "j3a6_8B3CMk",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCcQE1d03dp8rTjWFrhHp61Q",
+      "channelName": "莴莉蒲🥕Wollip",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【R.E.P.O】R.E.P.O大混乱！！！今天好像是福建？牙白",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCcQE1d03dp8rTjWFrhHp61Q",
+          "name": "莴莉蒲🥕Wollip",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:20.394Z",
+      "updatedAt": "2026-12-04T09:08:20.394Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

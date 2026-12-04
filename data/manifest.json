@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T06:08:46.932Z",
+  "generatedAt": "2026-12-04T09:31:43.973Z",
   "counts": {
     "channels": 75804,
     "channelsVirtual": 75766,
     "channelsReal": 38,
     "channelsSinging": 13012,
-    "items": 28376,
-    "itemsLive": 1189,
-    "itemsUpcoming": 2416,
+    "items": 28946,
+    "itemsLive": 743,
+    "itemsUpcoming": 1989,
     "itemsVideo": 0,
     "itemsPlaylist": 922,
-    "itemsCover": 1,
-    "itemsMv": 13,
+    "itemsCover": 2,
+    "itemsMv": 14,
     "itemsOriginal": 1
   },
   "regions": [
@@ -21,70 +21,70 @@
       "label": "Japan",
       "badge": "🇯🇵",
       "channels": 11989,
-      "items": 10477
+      "items": 21115
     },
     {
       "code": "cn",
       "label": "China",
       "badge": "🇨🇳",
       "channels": 8755,
-      "items": 86
+      "items": 173
     },
     {
       "code": "tw",
       "label": "Taiwan",
       "badge": "🇹🇼",
       "channels": 4325,
-      "items": 2352
+      "items": 4733
     },
     {
       "code": "hk",
       "label": "Hong Kong",
       "badge": "🇭🇰",
       "channels": 709,
-      "items": 401
+      "items": 803
     },
     {
       "code": "kr",
       "label": "Korea",
       "badge": "🇰🇷",
       "channels": 416,
-      "items": 88
+      "items": 176
     },
     {
       "code": "en",
       "label": "English",
       "badge": "🌐",
       "channels": 39154,
-      "items": 9517
+      "items": 19258
     },
     {
       "code": "id",
       "label": "Indonesia",
       "badge": "🇮🇩",
       "channels": 1130,
-      "items": 427
+      "items": 864
     },
     {
       "code": "my",
       "label": "Malaysia",
       "badge": "🇲🇾",
       "channels": 618,
-      "items": 255
+      "items": 523
     },
     {
       "code": "sea",
       "label": "SEA",
       "badge": "🌏",
       "channels": 2046,
-      "items": 894
+      "items": 1832
     },
     {
       "code": "unknown",
       "label": "Unknown",
       "badge": "❔",
       "channels": 6662,
-      "items": 3879
+      "items": 7845
     }
   ],
   "quota": {

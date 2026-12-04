@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:53:40.435Z",
+  "generatedAt": "2026-12-04T09:31:43.973Z",
   "items": [
     {
       "id": "lWRcrK0CkT4",
@@ -50,6 +50,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "lGr_kZmjskI",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
+      "channelName": "Kureiji Ollie Ch. hololive",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【FREE CHAT】 WILL YOU BE KUREIJI FOR ME~?💕 【Kureiji Ollie】",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/lGr_kZmjskI/hq720.jpg",
+      "publishedAt": "2028-01-27T05:00:00.000Z",
+      "scheduledStart": "2028-01-27T05:00:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-04T09:08:31.393Z",
+      "duration": -36186689,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
+          "name": "Kureiji Ollie Ch. hololive",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-25T11:22:49.894Z",
+      "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "SsZZ3MyQPy4",
       "platform": "youtube",
       "type": "live",
@@ -93,6 +140,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "F-BMdyMYfD8",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCgH0ORd7xj2-uKMyU8nhB3A",
+      "channelName": "Ellyra Yoora ch.",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【 Lobby 】FreeChat disini 😺🙏 | nyerah update skejul disini yang selalu lupa update【Ellyra Yoora】",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/F-BMdyMYfD8/hq720.jpg",
+      "publishedAt": "2027-06-19T15:46:00.000Z",
+      "scheduledStart": "2027-06-19T15:46:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-04T09:08:31.393Z",
+      "duration": -17044649,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCgH0ORd7xj2-uKMyU8nhB3A",
+          "name": "Ellyra Yoora ch.",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:27.693Z",
+      "updatedAt": "2026-12-04T09:08:31.393Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1126,53 +1220,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "F-BMdyMYfD8",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCgH0ORd7xj2-uKMyU8nhB3A",
-      "channelName": "Ellyra Yoora ch.",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "male",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "unknown",
-      "title": "【 Lobby 】FreeChat disini 😺🙏 | nyerah update skejul disini yang selalu lupa update【Ellyra Yoora】",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/F-BMdyMYfD8/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-06-19T15:46:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCgH0ORd7xj2-uKMyU8nhB3A",
-          "name": "Ellyra Yoora ch.",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:27.693Z",
-      "updatedAt": "2026-11-28T21:34:55.519Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "j7t8Gh7TBcw",
       "platform": "youtube",
       "type": "live",
@@ -1216,53 +1263,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
       "updatedAt": "2026-11-30T01:53:11.621Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "lGr_kZmjskI",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
-      "channelName": "Kureiji Ollie Ch. hololive",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "unknown",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【FREE CHAT】 WILL YOU BE KUREIJI FOR ME~?💕 【Kureiji Ollie】",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/lGr_kZmjskI/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2028-01-27T05:00:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
-          "name": "Kureiji Ollie Ch. hololive",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-25T11:22:49.894Z",
-      "updatedAt": "2026-11-30T01:52:52.771Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

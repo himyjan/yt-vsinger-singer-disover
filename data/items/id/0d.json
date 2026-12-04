@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:28:35.885Z",
+  "generatedAt": "2026-12-04T09:31:43.973Z",
   "items": [
     {
       "id": "Yj5-0M7ifn4",
@@ -187,6 +187,106 @@
       "source": "api",
       "addedAt": "2026-10-28T05:38:36.215Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "ATlt58kdux8",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCcnTV2gC2i1jODbxFaWqffw",
+      "channelName": "Ocha Mocca Ch.",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【🔴LIVE GTA5 ROLEPLAY】EP. 56 SWEET MEMORIES #FOMOICIP #satumimpirp #anakhajiroel  -Vtuber ID",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-04T09:08:18.900Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-04T09:08:18.900Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCcnTV2gC2i1jODbxFaWqffw",
+          "name": "Ocha Mocca Ch.",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-03T17:05:11.815Z",
+      "updatedAt": "2026-12-04T09:08:18.900Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316408105961",
+      "platform": "twitch",
+      "url": "https://twitch.tv/raddtrap",
+      "type": "live",
+      "channelId": "UCnwavubhNGv15HlChfaZ2jA",
+      "channelName": "raddtrap",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "New updates & bowling with my cousin YIPPEE | R6 Siege, GTA 4 (Part 4) || !yt !socials !MomCrowdfund",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raddtrap-640x360.jpg",
+      "publishedAt": "2026-12-04T07:57:33Z",
+      "scheduledStart": "2026-12-04T07:57:33Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCnwavubhNGv15HlChfaZ2jA",
+          "name": "raddtrap",
+          "kind": "virtual",
+          "region": "id"
+        },
+        {
+          "channelId": null,
+          "name": "bowling with my cousin YIPPEE",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 18,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:10.660Z",
+      "updatedAt": "2026-12-04T09:08:10.660Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1034,53 +1134,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "ATlt58kdux8",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCcnTV2gC2i1jODbxFaWqffw",
-      "channelName": "Ocha Mocca Ch.",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "female",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【🔴LIVE GTA5 ROLEPLAY】EP. 56 SWEET MEMORIES #FOMOICIP #satumimpirp #anakhajiroel  -Vtuber ID",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCcnTV2gC2i1jODbxFaWqffw",
-          "name": "Ocha Mocca Ch.",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-03T17:05:11.815Z",
-      "updatedAt": "2026-12-03T17:05:11.815Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "huBOWd40rjU",
       "platform": "youtube",
       "type": "live",
@@ -1124,6 +1177,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
       "updatedAt": "2026-12-03T17:05:11.815Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "VnXJHbR1z34",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCyVT2GRTAWyUjdjTsHhIy6w",
+      "channelName": "Crystallyn Caparina",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "⋆.°🦋HI! Mau nyapa aja, takutnya besok ga ad-",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCyVT2GRTAWyUjdjTsHhIy6w",
+          "name": "Crystallyn Caparina",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:18.900Z",
+      "updatedAt": "2026-12-04T09:08:18.900Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

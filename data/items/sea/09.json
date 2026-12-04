@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:28:35.885Z",
+  "generatedAt": "2026-12-04T09:31:43.973Z",
   "items": [
     {
       "id": "RTqKXFHJEPE",
@@ -187,6 +187,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
       "updatedAt": "2026-12-02T14:05:15.366Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316408020585",
+      "platform": "twitch",
+      "url": "https://twitch.tv/puccach",
+      "type": "live",
+      "channelId": "UCY39cp5sxNRQXezeCVedwEQ",
+      "channelName": "Pucca",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "RUINATHON Day 12 - Pucca plays Library of Ruina - !discord, !socials",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puccach-640x360.jpg",
+      "publishedAt": "2026-12-04T07:32:47Z",
+      "scheduledStart": "2026-12-04T07:32:47Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCY39cp5sxNRQXezeCVedwEQ",
+          "name": "Pucca",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:23.574Z",
+      "updatedAt": "2026-12-04T09:08:23.574Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2407,6 +2454,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "15i0KdaWyVA",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCzyUybcviqNk9YXKuMhCXqQ",
+      "channelName": "Green TH นายเขียว",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[🔴LIVE] เห้ย เห้ย! ตัวอะไรวะ!!! ว้ายยยย I Sector 13: Haunted Woods",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCzyUybcviqNk9YXKuMhCXqQ",
+          "name": "Green TH นายเขียว",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:23.574Z",
+      "updatedAt": "2026-12-04T09:08:23.574Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "CzpShUzjjFM",
       "platform": "youtube",
       "type": "live",
@@ -2543,7 +2637,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-30T11:07:45.354Z",
-      "updatedAt": "2026-12-01T00:16:25.854Z",
+      "updatedAt": "2026-12-04T09:08:21.384Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
