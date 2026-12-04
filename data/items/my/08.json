@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T09:31:43.973Z",
+  "generatedAt": "2026-12-04T18:41:47.689Z",
   "items": [
     {
       "id": "FQEtgsxd39w",
@@ -92,6 +92,53 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316382182760",
+      "platform": "twitch",
+      "url": "https://twitch.tv/aikadegogo",
+      "type": "live",
+      "channelId": "UC7v-SoPJCANZuU1P4uL7PPA",
+      "channelName": "AikaDeGogo Ch.",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "𓏵‧₊˚ ┊Hashire sori yo~ 💖🍓🦇 !kofi",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aikadegogo-640x360.jpg",
+      "publishedAt": "2026-12-04T15:31:30Z",
+      "scheduledStart": "2026-12-04T15:31:30Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC7v-SoPJCANZuU1P4uL7PPA",
+          "name": "AikaDeGogo Ch.",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 16,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T18:17:23.383Z",
+      "updatedAt": "2026-12-04T18:17:23.383Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

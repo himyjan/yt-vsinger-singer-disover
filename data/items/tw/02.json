@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T09:31:43.973Z",
+  "generatedAt": "2026-12-04T18:41:47.689Z",
   "items": [
     {
       "id": "laSJQjHKKl0",
@@ -1460,6 +1460,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "315754989679",
+      "platform": "twitch",
+      "url": "https://twitch.tv/ragdust1995",
+      "type": "live",
+      "channelId": "UCAxva0NL5K_bPNwlDf3S-Bg",
+      "channelName": "抹布 Rag Dust",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "龍詩上訴狗",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ragdust1995-640x360.jpg",
+      "publishedAt": "2026-12-04T18:38:59Z",
+      "scheduledStart": "2026-12-04T18:38:59Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCAxva0NL5K_bPNwlDf3S-Bg",
+          "name": "抹布 Rag Dust",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 0,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T18:17:25.570Z",
+      "updatedAt": "2026-12-04T18:17:25.570Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315742882926",
+      "platform": "twitch",
+      "url": "https://twitch.tv/umiissus",
+      "type": "live",
+      "channelId": "UCXCnIu_BcOn0cmLBIGlxuXg",
+      "channelName": "烏米",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【烏米】擼啊擼新手| @umiissus | !commands |",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_umiissus-640x360.jpg",
+      "publishedAt": "2026-12-04T12:30:31Z",
+      "scheduledStart": "2026-12-04T12:30:31Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCXCnIu_BcOn0cmLBIGlxuXg",
+          "name": "烏米",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 6,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T18:17:25.570Z",
+      "updatedAt": "2026-12-04T18:17:25.570Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315741963758",
       "platform": "twitch",
       "url": "https://twitch.tv/nekotsuki_kuri",
@@ -1480,9 +1574,9 @@
       "publishedAt": "2026-12-04T05:58:07Z",
       "scheduledStart": "2026-12-04T05:58:07Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-04T18:17:34.395Z",
+      "duration": 44367,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1502,7 +1596,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:21.593Z",
-      "updatedAt": "2026-12-04T09:08:21.593Z",
+      "updatedAt": "2026-12-04T18:17:34.395Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6049,7 +6143,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-04T09:08:17.280Z",
+      "updatedAt": "2026-12-04T18:17:30.010Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6378,7 +6472,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-04T09:08:17.280Z",
+      "updatedAt": "2026-12-04T18:17:30.010Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6472,7 +6566,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.117Z",
-      "updatedAt": "2026-12-04T09:08:20.394Z",
+      "updatedAt": "2026-12-04T18:17:38.151Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6613,7 +6707,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.693Z",
-      "updatedAt": "2026-12-04T09:08:17.280Z",
+      "updatedAt": "2026-12-04T18:17:30.010Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6707,7 +6801,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
-      "updatedAt": "2026-12-04T09:08:21.384Z",
+      "updatedAt": "2026-12-04T18:17:23.382Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6801,7 +6895,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-27T14:43:52.802Z",
-      "updatedAt": "2026-12-04T09:08:17.280Z",
+      "updatedAt": "2026-12-04T18:17:30.010Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7039,7 +7133,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-12-03T17:05:03.867Z",
+      "updatedAt": "2026-12-04T18:17:30.010Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7274,7 +7368,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:33.129Z",
-      "updatedAt": "2026-12-04T09:08:21.384Z",
+      "updatedAt": "2026-12-04T18:17:23.382Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T09:31:43.973Z",
+  "generatedAt": "2026-12-04T18:41:47.689Z",
   "items": [
     {
       "id": "dDiG_ixrbgY",
@@ -144,6 +144,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316432447594",
+      "platform": "twitch",
+      "url": "https://twitch.tv/rufinne_",
+      "type": "live",
+      "channelId": "UCDlOuS3mTkYal64hUC8kpbA",
+      "channelName": "rufinne_",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "the hunting horn main is BACK for more shenanigans || Monster Hunter Wilds for Nintendo Switch 2",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rufinne_-640x360.jpg",
+      "publishedAt": "2026-12-04T17:11:42Z",
+      "scheduledStart": "2026-12-04T17:11:42Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCDlOuS3mTkYal64hUC8kpbA",
+          "name": "rufinne_",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T18:17:30.010Z",
+      "updatedAt": "2026-12-04T18:17:30.010Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316430486634",
       "platform": "twitch",
       "url": "https://twitch.tv/ros_mo",
@@ -164,9 +211,9 @@
       "publishedAt": "2026-12-04T06:53:26Z",
       "scheduledStart": "2026-12-04T06:53:26Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-04T18:17:30.010Z",
+      "duration": 41044,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:17.280Z",
-      "updatedAt": "2026-12-04T09:08:17.280Z",
+      "updatedAt": "2026-12-04T18:17:30.010Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -211,9 +258,9 @@
       "publishedAt": "2026-12-04T06:42:39Z",
       "scheduledStart": "2026-12-04T06:42:39Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-04T18:17:34.395Z",
+      "duration": 41695,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -233,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:21.593Z",
-      "updatedAt": "2026-12-04T09:08:21.593Z",
+      "updatedAt": "2026-12-04T18:17:34.395Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3268,7 +3315,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:21.384Z",
-      "updatedAt": "2026-12-04T09:08:21.384Z",
+      "updatedAt": "2026-12-04T18:17:23.382Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3315,7 +3362,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:05:03.867Z",
-      "updatedAt": "2026-12-04T09:08:17.280Z",
+      "updatedAt": "2026-12-04T18:17:30.010Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T09:31:43.973Z",
+  "generatedAt": "2026-12-04T18:41:47.689Z",
   "items": [
     {
       "id": "C75X6E9zs6g",
@@ -140,6 +140,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:33.129Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316431465194",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kyleianyxshade",
+      "type": "live",
+      "channelId": "UCGpsAZSzlGAq6JcFApNouPg",
+      "channelName": "Kyleia",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "MY/EN/ID/KR ♯ ROAD TO 1.2K ⟶ VALORANT ♯ Ever believe in First Love ? 𑣲⋆ First : @HazraZim ᝰ.ᐟ !discord !donate !socials",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kyleianyxshade-640x360.jpg",
+      "publishedAt": "2026-12-04T12:14:06Z",
+      "scheduledStart": "2026-12-04T12:14:06Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCGpsAZSzlGAq6JcFApNouPg",
+          "name": "Kyleia",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 21,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T18:17:23.965Z",
+      "updatedAt": "2026-12-04T18:17:23.965Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -702,7 +749,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-12-04T09:08:20.394Z",
+      "updatedAt": "2026-12-04T18:17:38.151Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

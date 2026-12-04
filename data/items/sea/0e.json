@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T09:31:43.973Z",
+  "generatedAt": "2026-12-04T18:41:47.689Z",
   "items": [
     {
       "id": "vQlrWzFcfwE",
@@ -140,6 +140,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316382438504",
+      "platform": "twitch",
+      "url": "https://twitch.tv/orenji_jayy",
+      "type": "live",
+      "channelId": "UCbp3N1MKxiTNAMShAyPEm1w",
+      "channelName": "JAY",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "female",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【 ENG/TAG 】the liar is streaming... | !socials !vgen !novel",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_orenji_jayy-640x360.jpg",
+      "publishedAt": "2026-12-04T17:08:33Z",
+      "scheduledStart": "2026-12-04T17:08:33Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCbp3N1MKxiTNAMShAyPEm1w",
+          "name": "JAY",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 7,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T18:17:29.767Z",
+      "updatedAt": "2026-12-04T18:17:29.767Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316410267113",
+      "platform": "twitch",
+      "url": "https://twitch.tv/akarin_vtuber",
+      "type": "live",
+      "channelId": "UCishEqGN0OE7Lv3nB_2QTow",
+      "channelName": "AkaRin",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[AK:EF] มาเก็บเนื้อเรื่องต่อไป",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_akarin_vtuber-640x360.jpg",
+      "publishedAt": "2026-12-04T15:28:04Z",
+      "scheduledStart": "2026-12-04T15:28:04Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCishEqGN0OE7Lv3nB_2QTow",
+          "name": "AkaRin",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 3,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T18:17:23.965Z",
+      "updatedAt": "2026-12-04T18:17:23.965Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2869,7 +2963,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:18.900Z",
-      "updatedAt": "2026-12-04T09:08:18.900Z",
+      "updatedAt": "2026-12-04T18:17:29.767Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2916,7 +3010,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-12-04T09:08:17.280Z",
+      "updatedAt": "2026-12-04T18:17:30.010Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

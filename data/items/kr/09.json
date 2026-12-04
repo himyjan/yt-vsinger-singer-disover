@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T17:17:08.285Z",
+  "generatedAt": "2026-12-04T18:41:47.689Z",
   "items": [
     {
       "id": "315763953392",
@@ -140,6 +140,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
       "updatedAt": "2026-12-01T16:29:38.558Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "hLVijOLH0oA",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCzCXb9UDkMc2kwnw_9xkImA",
+      "channelName": "Lye Alkaline",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "unknown",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "I am alive... (sick Lye edition)",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCzCXb9UDkMc2kwnw_9xkImA",
+          "name": "Lye Alkaline",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T18:17:38.151Z",
+      "updatedAt": "2026-12-04T18:17:38.151Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

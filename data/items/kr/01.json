@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T20:18:42.483Z",
+  "generatedAt": "2026-12-04T18:41:47.689Z",
   "items": [
     {
       "id": "FytaJU1Hj1I",
@@ -46,6 +46,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:17.489Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "318501485410",
+      "platform": "twitch",
+      "url": "https://twitch.tv/saiiren",
+      "type": "live",
+      "channelId": "UChuTmjfkCd-SP51WR__q5fA",
+      "channelName": "Saiiren",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "female",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "[DROPS] CHAPTER 1 STILL LOL - BABIES FIRST GTA | !cover !gs !badge !petit",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_saiiren-640x360.jpg",
+      "publishedAt": "2026-12-04T10:11:41Z",
+      "scheduledStart": "2026-12-04T10:11:41Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UChuTmjfkCd-SP51WR__q5fA",
+          "name": "Saiiren",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1050,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T18:17:38.151Z",
+      "updatedAt": "2026-12-04T18:17:38.151Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

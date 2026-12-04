@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T09:31:43.973Z",
+  "generatedAt": "2026-12-04T18:41:47.689Z",
   "items": [
     {
       "id": "nSaIt2gPCYg",
@@ -144,6 +144,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "j3a6_8B3CMk",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCcQE1d03dp8rTjWFrhHp61Q",
+      "channelName": "莴莉蒲🥕Wollip",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【R.E.P.O】R.E.P.O大混乱！！！今天好像是福建？牙白",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-04T18:17:38.151Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-04T18:17:38.151Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCcQE1d03dp8rTjWFrhHp61Q",
+          "name": "莴莉蒲🥕Wollip",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:20.394Z",
+      "updatedAt": "2026-12-04T18:17:38.151Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316379512552",
       "platform": "twitch",
       "url": "https://twitch.tv/jakelight",
@@ -164,9 +211,9 @@
       "publishedAt": "2026-12-04T04:27:48Z",
       "scheduledStart": "2026-12-04T04:27:48Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-04T18:17:25.570Z",
+      "duration": 49777,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:23.574Z",
-      "updatedAt": "2026-12-04T09:08:23.574Z",
+      "updatedAt": "2026-12-04T18:17:25.570Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -896,53 +943,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
       "updatedAt": "2026-12-04T09:08:17.280Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "j3a6_8B3CMk",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCcQE1d03dp8rTjWFrhHp61Q",
-      "channelName": "莴莉蒲🥕Wollip",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "unknown",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【R.E.P.O】R.E.P.O大混乱！！！今天好像是福建？牙白",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCcQE1d03dp8rTjWFrhHp61Q",
-          "name": "莴莉蒲🥕Wollip",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-04T09:08:20.394Z",
-      "updatedAt": "2026-12-04T09:08:20.394Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

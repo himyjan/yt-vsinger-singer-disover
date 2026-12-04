@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T09:31:43.973Z",
+  "generatedAt": "2026-12-04T18:41:47.689Z",
   "items": [
     {
       "id": "G-0nfX2yXdo",
@@ -1789,6 +1789,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "Ay1pz4ImpPA",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCLsPc_nwveC7Z9lzsFfLCSg",
+      "channelName": "Jing Licht Ch. 敬 里希特",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【#敬來玩】26.12.04 【Big Walk#04】繼續散步！把剩下的謎題解完！會有第二個結局嗎？ w/邦邦、薇婭、悠人、雪落 【敬･里希特 | Vtuber】 #bigwalk  #台v",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-04T18:17:29.767Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-04T18:17:29.767Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCLsPc_nwveC7Z9lzsFfLCSg",
+          "name": "Jing Licht Ch. 敬 里希特",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:18.900Z",
+      "updatedAt": "2026-12-04T18:17:29.767Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316380471144",
       "platform": "twitch",
       "url": "https://twitch.tv/momoihaku",
@@ -1809,9 +1856,9 @@
       "publishedAt": "2026-12-04T08:39:20Z",
       "scheduledStart": "2026-12-04T08:39:20Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-04T18:17:25.570Z",
+      "duration": 34685,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1831,7 +1878,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:23.574Z",
-      "updatedAt": "2026-12-04T09:08:23.574Z",
+      "updatedAt": "2026-12-04T18:17:25.570Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6097,53 +6144,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "Ay1pz4ImpPA",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCLsPc_nwveC7Z9lzsFfLCSg",
-      "channelName": "Jing Licht Ch. 敬 里希特",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "male",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "【#敬來玩】26.12.04 【Big Walk#04】繼續散步！把剩下的謎題解完！會有第二個結局嗎？ w/邦邦、薇婭、悠人、雪落 【敬･里希特 | Vtuber】 #bigwalk  #台v",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": true,
-      "collaborators": [
-        {
-          "channelId": "UCLsPc_nwveC7Z9lzsFfLCSg",
-          "name": "Jing Licht Ch. 敬 里希特",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-04T09:08:18.900Z",
-      "updatedAt": "2026-12-04T09:08:18.900Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "CPVgXAeOrjQ",
       "platform": "youtube",
       "type": "live",
@@ -6280,7 +6280,54 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-12-04T09:08:17.280Z",
+      "updatedAt": "2026-12-04T18:17:30.010Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "g-3KDvvf9rY",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCDWua07cGku90lfwMtOIJqQ",
+      "channelName": "歐爾特芬里斯 ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【絕區零 (EP.23.5)】進入巢主空洞！營救那一根筋想犧牲的艾爾達！ | 台灣vtuber | 歐爾特芬里斯",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCDWua07cGku90lfwMtOIJqQ",
+          "name": "歐爾特芬里斯 ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T18:17:25.570Z",
+      "updatedAt": "2026-12-04T18:17:25.570Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6565,7 +6612,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-12-04T09:08:21.593Z",
+      "updatedAt": "2026-12-04T18:17:34.395Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

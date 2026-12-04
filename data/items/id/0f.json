@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T09:31:43.973Z",
+  "generatedAt": "2026-12-04T18:41:47.689Z",
   "items": [
     {
       "id": "rAXC8-Qf83U",
@@ -379,6 +379,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "5osJ0DeFyXs",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCj2RY_n9_5C6-OtM0hViytA",
+      "channelName": "Arjuna Arkana【PANDAVVA】",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Apa liat-liat?",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-04T18:17:25.570Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-04T18:17:25.570Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCj2RY_n9_5C6-OtM0hViytA",
+          "name": "Arjuna Arkana【PANDAVVA】",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:23.574Z",
+      "updatedAt": "2026-12-04T18:17:25.570Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316430762602",
       "platform": "twitch",
       "url": "https://twitch.tv/septhsch",
@@ -399,9 +446,9 @@
       "publishedAt": "2026-12-04T08:21:00Z",
       "scheduledStart": "2026-12-04T08:21:00Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-04T18:17:25.570Z",
+      "duration": 35785,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -421,7 +468,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:23.574Z",
-      "updatedAt": "2026-12-04T09:08:23.574Z",
+      "updatedAt": "2026-12-04T18:17:25.570Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1129,53 +1176,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "5osJ0DeFyXs",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCj2RY_n9_5C6-OtM0hViytA",
-      "channelName": "Arjuna Arkana【PANDAVVA】",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "male",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "Apa liat-liat?",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCj2RY_n9_5C6-OtM0hViytA",
-          "name": "Arjuna Arkana【PANDAVVA】",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-04T09:08:23.574Z",
-      "updatedAt": "2026-12-04T09:08:23.574Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "RZgBeEYdRes",
       "platform": "youtube",
       "type": "live",
@@ -1406,7 +1406,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:05:11.815Z",
-      "updatedAt": "2026-12-04T09:08:18.900Z",
+      "updatedAt": "2026-12-04T18:17:29.767Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }
