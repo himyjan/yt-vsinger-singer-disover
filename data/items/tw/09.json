@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T09:59:04.608Z",
+  "generatedAt": "2026-12-05T13:45:06.388Z",
   "items": [
     {
       "id": "GlvzdmZ9LvM",
@@ -6843,6 +6843,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316435679466",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC_wYNJH1klwYc401dXdjO7w",
+      "channelName": "Invidia 伊薇狄亞 Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【12.5】坐牢｜伊薇狄亞｜!DC !愛你 !想吃 !洗拔辣 !道歉 !抽 !UID !我有多大",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_wYNJH1klwYc401dXdjO7w",
+          "name": "Invidia 伊薇狄亞 Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 16,
+      "source": "api",
+      "addedAt": "2026-12-05T13:45:06.388Z",
+      "updatedAt": "2026-12-05T13:45:06.388Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316773391857",
       "platform": "twitch",
       "type": "live",
@@ -6980,6 +7027,53 @@
       "source": "api",
       "addedAt": "2026-11-27T14:18:38.980Z",
       "updatedAt": "2026-11-27T14:18:38.980Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316804488433",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC_ZWbMLXrVWQngdyRZuadHQ",
+      "channelName": "貝兒雞雞",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "1205【戶外小雞】圖奇交換禮物活動！  指令： !抖內影片 !抖內條 !上班收聽",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_ZWbMLXrVWQngdyRZuadHQ",
+          "name": "貝兒雞雞",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 63,
+      "source": "api",
+      "addedAt": "2026-12-05T13:45:06.388Z",
+      "updatedAt": "2026-12-05T13:45:06.388Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

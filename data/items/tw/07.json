@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T09:59:04.608Z",
+  "generatedAt": "2026-12-05T13:45:06.388Z",
   "items": [
     {
       "id": "GQXY3pEIiBM",
@@ -5859,6 +5859,53 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-10-31T03:16:23.117Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315757336943",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC0v8T3bjbmQ1dUjIUiictUg",
+      "channelName": "沙沙狐",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【藍色星原】繼續玩抓奇波｜沙沙狐(飯友下方販售中!",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0v8T3bjbmQ1dUjIUiictUg",
+          "name": "沙沙狐",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 4,
+      "source": "api",
+      "addedAt": "2026-12-05T13:45:06.388Z",
+      "updatedAt": "2026-12-05T13:45:06.388Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

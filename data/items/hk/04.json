@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T09:59:04.608Z",
+  "generatedAt": "2026-12-05T13:45:06.388Z",
   "items": [
     {
       "id": "lvX_EFrafyA",
@@ -842,6 +842,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.117Z",
       "updatedAt": "2026-10-31T18:28:48.741Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315745971694",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC-vYhb78Njbhcqm5u1XPXYA",
+      "channelName": "璃瑛りえ Ch. Rie",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【璃瑛】小測耶 ヽ( •▴• )ゞ ✦ 訂閱者加入Discord即可下載專屬桌布❣︎ ✦",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-vYhb78Njbhcqm5u1XPXYA",
+          "name": "璃瑛りえ Ch. Rie",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 23,
+      "source": "api",
+      "addedAt": "2026-12-05T13:45:06.388Z",
+      "updatedAt": "2026-12-05T13:45:06.388Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
