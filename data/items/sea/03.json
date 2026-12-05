@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T09:59:04.608Z",
+  "generatedAt": "2026-12-05T19:03:54.089Z",
   "items": [
     {
       "id": "47qHYVi6sI4",
@@ -97,6 +97,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316386364136",
+      "platform": "twitch",
+      "url": "https://twitch.tv/rainbykello",
+      "type": "live",
+      "channelId": "UC52lMWeG6T-jT2Cn3H68WVQ",
+      "channelName": "Rainbow Kelly",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "คนที่ขยันขนาดนี้ คือคนที่ติดเก มส์",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rainbykello-640x360.jpg",
+      "publishedAt": "2026-12-05T16:13:42Z",
+      "scheduledStart": "2026-12-05T16:13:42Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC52lMWeG6T-jT2Cn3H68WVQ",
+          "name": "Rainbow Kelly",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 131,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T18:39:35.056Z",
+      "updatedAt": "2026-12-05T18:39:35.056Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316384275816",
       "platform": "twitch",
       "url": "https://twitch.tv/kobayashilabelle",
@@ -117,9 +164,9 @@
       "publishedAt": "2026-12-05T06:01:37Z",
       "scheduledStart": "2026-12-05T06:01:37Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-05T18:39:35.056Z",
+      "duration": 45478,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T09:34:40.825Z",
-      "updatedAt": "2026-12-05T09:34:40.825Z",
+      "updatedAt": "2026-12-05T18:39:35.056Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2772,6 +2819,53 @@
       "source": "api",
       "addedAt": "2026-12-01T00:16:26.319Z",
       "updatedAt": "2026-12-01T00:16:26.319Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "mhG1hPP9Los",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCt1k5C6yOl0qBVja-7HM49A",
+      "channelName": "azyblueeLIVE",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "🐟🫧【 FFXIV 】 KEYBOARD WARRIORS??? 🐟🫧 !ff14 !dc",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCt1k5C6yOl0qBVja-7HM49A",
+          "name": "azyblueeLIVE",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T18:39:31.755Z",
+      "updatedAt": "2026-12-05T18:39:31.755Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

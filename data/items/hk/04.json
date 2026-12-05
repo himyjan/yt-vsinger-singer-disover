@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T13:45:06.388Z",
+  "generatedAt": "2026-12-05T19:03:54.089Z",
   "items": [
     {
       "id": "lvX_EFrafyA",
@@ -846,6 +846,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "0LDIgIdSIaY",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCk6E2jIdJJXz4ch6HvUyzEg",
+      "channelName": "夜瀬ゆうと - Yoruse Yuuto",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【WSO Demo】試吓先【夜瀬ゆうと/HKVtuber】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCk6E2jIdJJXz4ch6HvUyzEg",
+          "name": "夜瀬ゆうと - Yoruse Yuuto",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T18:39:31.755Z",
+      "updatedAt": "2026-12-05T18:39:31.755Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315745971694",
       "platform": "twitch",
       "type": "live",
@@ -1029,7 +1076,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
-      "updatedAt": "2026-12-04T18:17:30.010Z",
+      "updatedAt": "2026-12-05T18:39:35.056Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

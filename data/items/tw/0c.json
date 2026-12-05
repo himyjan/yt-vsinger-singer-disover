@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T09:59:04.608Z",
+  "generatedAt": "2026-12-05T19:03:54.089Z",
   "items": [
     {
       "id": "0nuhXoHXm64",
@@ -1785,6 +1785,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
       "updatedAt": "2026-11-27T23:15:34.053Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "2Lt8Ten6BYI",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCcfOwGTAfsTPyeyWAqHvfNg",
+      "channelName": "白音ch. | Shirane Forix",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【明天考日檢】但是今天是休假雜談✨｜白音的雜談 #初見歡迎 #降落歡迎 #初見さん大歓迎",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-05T18:39:29.261Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-05T18:39:29.261Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCcfOwGTAfsTPyeyWAqHvfNg",
+          "name": "白音ch. | Shirane Forix",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:30.281Z",
+      "updatedAt": "2026-12-05T18:39:29.261Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "318792211672",
+      "platform": "twitch",
+      "url": "https://twitch.tv/taiga_hikari",
+      "type": "live",
+      "channelId": "UCjwXUspRmu25f_JXyE5-8qQ",
+      "channelName": "虎芽光",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🐯 5 Dec - 會員台 // Follow Youtube @taiga_hikari",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_taiga_hikari-640x360.jpg",
+      "publishedAt": "2026-12-05T15:27:43Z",
+      "scheduledStart": "2026-12-05T15:27:43Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCjwXUspRmu25f_JXyE5-8qQ",
+          "name": "虎芽光",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 17,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T18:39:18.587Z",
+      "updatedAt": "2026-12-05T18:39:18.587Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6096,53 +6190,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "2Lt8Ten6BYI",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCcfOwGTAfsTPyeyWAqHvfNg",
-      "channelName": "白音ch. | Shirane Forix",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "female",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【明天考日檢】但是今天是休假雜談✨｜白音的雜談 #初見歡迎 #降落歡迎 #初見さん大歓迎",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCcfOwGTAfsTPyeyWAqHvfNg",
-          "name": "白音ch. | Shirane Forix",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-05T09:34:30.281Z",
-      "updatedAt": "2026-12-05T09:34:30.281Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "316412798314",
       "platform": "twitch",
       "type": "live",
@@ -6326,7 +6373,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:12.127Z",
-      "updatedAt": "2026-12-05T09:34:37.924Z",
+      "updatedAt": "2026-12-05T18:39:27.005Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6608,7 +6655,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-11-29T02:51:28.141Z",
+      "updatedAt": "2026-12-05T18:39:32.736Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6655,7 +6702,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-12-05T09:34:40.825Z",
+      "updatedAt": "2026-12-05T18:39:35.056Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

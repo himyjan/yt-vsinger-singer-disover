@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T09:59:04.608Z",
+  "generatedAt": "2026-12-05T19:03:54.089Z",
   "items": [
     {
       "id": "l0FrZeZCe0k",
@@ -238,6 +238,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "PSrAY31UoBo",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC1WK3zOorRb2m2GkUgz30SQ",
+      "channelName": "Mikaasuma",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "bukan klarifikasi, bukan permintaan maaf, tapi &quot;penerimaan&quot;",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-05T18:39:18.587Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-05T18:39:18.587Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC1WK3zOorRb2m2GkUgz30SQ",
+          "name": "Mikaasuma",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T18:17:25.570Z",
+      "updatedAt": "2026-12-05T18:39:18.587Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316434565098",
       "platform": "twitch",
       "url": "https://twitch.tv/kuuciel99",
@@ -258,9 +305,9 @@
       "publishedAt": "2026-12-05T07:57:34Z",
       "scheduledStart": "2026-12-05T07:57:34Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-05T18:39:41.206Z",
+      "duration": 38527,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -280,7 +327,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T09:34:35.115Z",
-      "updatedAt": "2026-12-05T09:34:35.115Z",
+      "updatedAt": "2026-12-05T18:39:41.206Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1136,53 +1183,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
       "updatedAt": "2026-11-02T11:59:38.335Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "PSrAY31UoBo",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC1WK3zOorRb2m2GkUgz30SQ",
-      "channelName": "Mikaasuma",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "unknown",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "bukan klarifikasi, bukan permintaan maaf, tapi &quot;penerimaan&quot;",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC1WK3zOorRb2m2GkUgz30SQ",
-          "name": "Mikaasuma",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-04T18:17:25.570Z",
-      "updatedAt": "2026-12-05T09:34:30.350Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

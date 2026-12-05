@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T09:59:04.608Z",
+  "generatedAt": "2026-12-05T19:03:54.089Z",
   "items": [
+    {
+      "id": "hKMDdTp4RtA",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCTJ1Zw4hW6L7iZ1i9aaIF7A",
+      "channelName": "Esme Nightingale",
+      "channelKind": "virtual",
+      "region": "cn",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hans"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【Cover】Pajama Parties no Uta · パジャマパーティーズ by Esme, Housagi, Lucid",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-05T18:39:31.755Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-05T18:39:31.755Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": "Pajama Parties no Uta · パジャマパーティーズ by Esme, Housagi, Lucid",
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCTJ1Zw4hW6L7iZ1i9aaIF7A",
+          "name": "Esme Nightingale",
+          "kind": "virtual",
+          "region": "cn"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:29.421Z",
+      "updatedAt": "2026-12-05T18:39:31.755Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "320148490455",
       "platform": "twitch",
@@ -93,53 +140,6 @@
       "source": "api",
       "addedAt": "2026-11-28T13:55:13.893Z",
       "updatedAt": "2026-11-28T21:34:58.999Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "hKMDdTp4RtA",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCTJ1Zw4hW6L7iZ1i9aaIF7A",
-      "channelName": "Esme Nightingale",
-      "channelKind": "virtual",
-      "region": "cn",
-      "gender": "unknown",
-      "languages": [
-        "zh-Hans"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【Cover】Pajama Parties no Uta · パジャマパーティーズ by Esme, Housagi, Lucid",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": "Pajama Parties no Uta · パジャマパーティーズ by Esme, Housagi, Lucid",
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCTJ1Zw4hW6L7iZ1i9aaIF7A",
-          "name": "Esme Nightingale",
-          "kind": "virtual",
-          "region": "cn"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-05T09:34:29.421Z",
-      "updatedAt": "2026-12-05T09:34:29.421Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T09:59:04.608Z",
+  "generatedAt": "2026-12-05T19:03:54.089Z",
   "items": [
     {
       "id": "vQlrWzFcfwE",
@@ -140,6 +140,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316414129385",
+      "platform": "twitch",
+      "url": "https://twitch.tv/dragonfangvt",
+      "type": "live",
+      "channelId": "UCXN6Yf7IvPjeT9cL7JV9Tbg",
+      "channelName": "DragonFangVT",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[SGVT] Can't even do Science right SMH",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dragonfangvt-640x360.jpg",
+      "publishedAt": "2026-12-05T12:30:52Z",
+      "scheduledStart": "2026-12-05T12:30:52Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCXN6Yf7IvPjeT9cL7JV9Tbg",
+          "name": "DragonFangVT",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T18:39:32.736Z",
+      "updatedAt": "2026-12-05T18:39:32.736Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316385346536",
+      "platform": "twitch",
+      "url": "https://twitch.tv/catbakeneko",
+      "type": "live",
+      "channelId": "UCFmMaVGYGEu5mEKYrp5wXZg",
+      "channelName": "Cat Bakeneko",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "Comp Drives is the best medicine ⋆🐾⋆ !discord !kofi !pp | 18+ vtuber @catbakeneko #keymailer",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_catbakeneko-640x360.jpg",
+      "publishedAt": "2026-12-05T11:21:29Z",
+      "scheduledStart": "2026-12-05T11:21:29Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCFmMaVGYGEu5mEKYrp5wXZg",
+          "name": "Cat Bakeneko",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 30,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T18:39:35.056Z",
+      "updatedAt": "2026-12-05T18:39:35.056Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3063,7 +3157,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:18.900Z",
-      "updatedAt": "2026-12-05T09:34:37.924Z",
+      "updatedAt": "2026-12-05T18:39:27.005Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

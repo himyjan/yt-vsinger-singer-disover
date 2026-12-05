@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T09:59:04.608Z",
+  "generatedAt": "2026-12-05T19:03:54.089Z",
   "items": [
     {
       "id": "3TxNKzCYIDU",
@@ -97,6 +97,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "kscwwGGg398",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC2QYs95HqzKHi-eFAeD5B-g",
+      "channelName": "zada evangeline",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[EN/ID] Honkai Nexus Anima CBT gameplay - Day 3? 4?",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-05T18:39:29.261Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-05T18:39:29.261Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": "[EN/ID] Honkai Nexus Anima CBT gameplay",
+      "originalArtist": "Day 3? 4?",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC2QYs95HqzKHi-eFAeD5B-g",
+          "name": "zada evangeline",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-03T17:06:22.983Z",
+      "updatedAt": "2026-12-05T18:39:29.261Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316434722794",
       "platform": "twitch",
       "url": "https://twitch.tv/septhsch",
@@ -117,9 +164,9 @@
       "publishedAt": "2026-12-05T08:37:13Z",
       "scheduledStart": "2026-12-05T08:37:13Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-05T18:39:18.587Z",
+      "duration": 36125,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T09:34:30.350Z",
-      "updatedAt": "2026-12-05T09:34:30.350Z",
+      "updatedAt": "2026-12-05T18:39:18.587Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -164,9 +211,9 @@
       "publishedAt": "2026-12-05T06:25:47Z",
       "scheduledStart": "2026-12-05T06:25:47Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-05T18:39:18.587Z",
+      "duration": 44011,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -192,7 +239,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T09:34:30.350Z",
-      "updatedAt": "2026-12-05T09:34:30.350Z",
+      "updatedAt": "2026-12-05T18:39:18.587Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1082,53 +1129,6 @@
       "source": "api",
       "addedAt": "2026-10-25T11:22:49.894Z",
       "updatedAt": "2026-10-26T10:32:00.415Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "kscwwGGg398",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC2QYs95HqzKHi-eFAeD5B-g",
-      "channelName": "zada evangeline",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "unknown",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "unknown",
-      "title": "[EN/ID] Honkai Nexus Anima CBT gameplay - Day 3? 4?",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": "[EN/ID] Honkai Nexus Anima CBT gameplay",
-      "originalArtist": "Day 3? 4?",
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC2QYs95HqzKHi-eFAeD5B-g",
-          "name": "zada evangeline",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-03T17:06:22.983Z",
-      "updatedAt": "2026-12-05T09:34:30.281Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

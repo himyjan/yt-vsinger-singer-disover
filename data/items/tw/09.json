@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T13:45:06.388Z",
+  "generatedAt": "2026-12-05T19:03:54.089Z",
   "items": [
     {
       "id": "GlvzdmZ9LvM",
@@ -2258,6 +2258,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "2HIZnCKxndQ",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCrOQFn9hXdDd0lcQj6i4-Bw",
+      "channelName": "Tiramisu Ch. 提米🎀",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "異環｜上次爆肝還是因為家豪哥😭｜提拉米蘇Tiramisu",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-05T18:39:35.056Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-05T18:39:35.056Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCrOQFn9hXdDd0lcQj6i4-Bw",
+          "name": "Tiramisu Ch. 提米🎀",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-29T19:58:51.323Z",
+      "updatedAt": "2026-12-05T18:39:35.056Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315779703408",
       "platform": "twitch",
       "url": "https://twitch.tv/ishida77",
@@ -2278,9 +2325,9 @@
       "publishedAt": "2026-12-05T09:08:19Z",
       "scheduledStart": "2026-12-05T09:08:19Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-05T18:39:35.056Z",
+      "duration": 34276,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -2300,7 +2347,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T09:34:40.825Z",
-      "updatedAt": "2026-12-05T09:34:40.825Z",
+      "updatedAt": "2026-12-05T18:39:35.056Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6655,53 +6702,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "2HIZnCKxndQ",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCrOQFn9hXdDd0lcQj6i4-Bw",
-      "channelName": "Tiramisu Ch. 提米🎀",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "unknown",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "異環｜上次爆肝還是因為家豪哥😭｜提拉米蘇Tiramisu",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCrOQFn9hXdDd0lcQj6i4-Bw",
-          "name": "Tiramisu Ch. 提米🎀",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-29T19:58:51.323Z",
-      "updatedAt": "2026-12-05T09:34:40.825Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "315735299439",
       "platform": "twitch",
       "type": "live",
@@ -7402,7 +7402,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-12-05T09:34:29.421Z",
+      "updatedAt": "2026-12-05T18:39:31.755Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7449,7 +7449,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T01:14:10.972Z",
-      "updatedAt": "2026-12-05T09:34:35.819Z",
+      "updatedAt": "2026-12-05T18:39:41.604Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7496,7 +7496,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-02T14:05:20.592Z",
+      "updatedAt": "2026-12-05T18:39:35.056Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7590,7 +7590,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-05T09:34:40.825Z",
+      "updatedAt": "2026-12-05T18:39:35.056Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7919,7 +7919,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
-      "updatedAt": "2026-12-05T09:34:37.924Z",
+      "updatedAt": "2026-12-05T18:39:27.005Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7966,7 +7966,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-12-05T09:34:37.924Z",
+      "updatedAt": "2026-12-05T18:39:27.005Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T09:59:04.608Z",
+  "generatedAt": "2026-12-05T19:03:54.089Z",
   "items": [
     {
       "id": "mLVUT1sQ_Yw",
@@ -2024,6 +2024,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316879076979",
+      "platform": "twitch",
+      "url": "https://twitch.tv/frost_0314",
+      "type": "live",
+      "channelId": "UCISi8gsc3t_YszQR3E3rqoQ",
+      "channelName": "霜霜花",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【霜霜花】期待",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frost_0314-640x360.jpg",
+      "publishedAt": "2026-12-05T13:10:54Z",
+      "scheduledStart": "2026-12-05T13:10:54Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCISi8gsc3t_YszQR3E3rqoQ",
+          "name": "霜霜花",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 15,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T18:39:27.005Z",
+      "updatedAt": "2026-12-05T18:39:27.005Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315756644975",
       "platform": "twitch",
       "url": "https://twitch.tv/flowrain777",
@@ -2044,9 +2091,9 @@
       "publishedAt": "2026-12-05T07:43:44Z",
       "scheduledStart": "2026-12-05T07:43:44Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-05T18:39:32.736Z",
+      "duration": 39348,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -2066,7 +2113,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T09:34:33.139Z",
-      "updatedAt": "2026-12-05T09:34:33.139Z",
+      "updatedAt": "2026-12-05T18:39:32.736Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2279,9 +2326,9 @@
       "publishedAt": "2026-12-03T17:41:25Z",
       "scheduledStart": "2026-12-03T17:41:25Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-05T18:39:41.604Z",
+      "duration": 176296,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -2301,7 +2348,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:21.593Z",
-      "updatedAt": "2026-12-05T09:34:35.819Z",
+      "updatedAt": "2026-12-05T18:39:41.604Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6298,6 +6345,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "9XNQvqAGFFQ",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCMTI_yIyVZXUJaTSbKOWG_g",
+      "channelName": "NaNa ch. 娜娜",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🔴【藍色星原:旅謠】今天直播會收到警告嗎？🤣◇娜娜◇ #初見歡迎 #降落歡迎 #藍色星原旅謠",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCMTI_yIyVZXUJaTSbKOWG_g",
+          "name": "NaNa ch. 娜娜",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T18:39:41.206Z",
+      "updatedAt": "2026-12-05T18:39:41.206Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "ao3-MGOFZ0w",
       "platform": "youtube",
       "type": "live",
@@ -6434,7 +6528,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-02T11:59:39.129Z",
-      "updatedAt": "2026-12-05T09:34:40.825Z",
+      "updatedAt": "2026-12-05T18:39:35.056Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6481,7 +6575,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-05T09:34:29.421Z",
+      "updatedAt": "2026-12-05T18:39:31.755Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6575,7 +6669,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-12-05T09:34:40.825Z",
+      "updatedAt": "2026-12-05T18:39:35.056Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6646,7 +6740,7 @@
       "publishedAt": null,
       "scheduledStart": "2028-08-31T15:45:00.000Z",
       "actualStart": null,
-      "isMember": false,
+      "isMember": null,
       "actualEnd": null,
       "duration": null,
       "status": "upcoming",
@@ -6669,7 +6763,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-11-02T11:59:27.253Z",
+      "updatedAt": "2026-12-05T18:39:35.056Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7145,7 +7239,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T18:17:30.010Z",
-      "updatedAt": "2026-12-05T09:34:40.825Z",
+      "updatedAt": "2026-12-05T18:39:35.056Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7239,7 +7333,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-12-05T09:34:40.825Z",
+      "updatedAt": "2026-12-05T18:39:35.056Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

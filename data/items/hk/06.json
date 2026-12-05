@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T09:59:04.608Z",
+  "generatedAt": "2026-12-05T19:03:54.089Z",
   "items": [
     {
       "id": "VtMnYagXXBA",
@@ -375,6 +375,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
       "updatedAt": "2026-12-05T09:34:33.139Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315746317806",
+      "platform": "twitch",
+      "url": "https://twitch.tv/cledo2ha",
+      "type": "live",
+      "channelId": "UC4xvBt2TxtLi24Co0-Ps-PA",
+      "channelName": "Cledo嘟姐 Ch. - Iiki_Project -",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【中/粵/EN】12/05【突發】RG34準備中工作雜談 大家記得同 @sonioni0404 講生日快樂 | \\歡迎初見及降落/ 幫忙訂閱及掛YT",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cledo2ha-640x360.jpg",
+      "publishedAt": "2026-12-05T13:31:00Z",
+      "scheduledStart": "2026-12-05T13:31:00Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC4xvBt2TxtLi24Co0-Ps-PA",
+          "name": "Cledo嘟姐 Ch. - Iiki_Project -",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 33,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T18:39:41.206Z",
+      "updatedAt": "2026-12-05T18:39:41.206Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1214,7 +1261,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-12-02T14:05:18.205Z",
+      "updatedAt": "2026-12-05T18:39:32.736Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1403,6 +1450,53 @@
       "source": "api",
       "addedAt": "2026-10-28T05:38:36.215Z",
       "updatedAt": "2026-11-02T11:59:30.862Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "tmxuX1rqbbU",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCpWpaKzmuJhSkYe-B-179PA",
+      "channelName": "十七夜 佳奈 kanaukana",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【虛擬式世紀 metaworld】OriginaL 3D MV",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCpWpaKzmuJhSkYe-B-179PA",
+          "name": "十七夜 佳奈 kanaukana",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T18:39:18.587Z",
+      "updatedAt": "2026-12-05T18:39:18.587Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

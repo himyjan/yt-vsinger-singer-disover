@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T09:59:04.608Z",
+  "generatedAt": "2026-12-05T19:03:54.089Z",
   "items": [
     {
       "id": "rAXC8-Qf83U",
@@ -328,6 +328,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
       "updatedAt": "2026-12-02T14:05:15.366Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "DZcUzWY_g-Q",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCzkOu4T-XetIuzYa771rwXA",
+      "channelName": "Zenith Panhu",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Live Drawing! Artist Vtuber draws Deltarune, VTubers, Wildcard Club and More!",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-05T18:39:41.206Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-05T18:39:41.206Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCzkOu4T-XetIuzYa771rwXA",
+          "name": "Zenith Panhu",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:35.115Z",
+      "updatedAt": "2026-12-05T18:39:41.206Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1219,53 +1266,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
       "updatedAt": "2026-11-26T23:49:54.532Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "DZcUzWY_g-Q",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCzkOu4T-XetIuzYa771rwXA",
-      "channelName": "Zenith Panhu",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "unknown",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "unknown",
-      "title": "Live Drawing! Artist Vtuber draws Deltarune, VTubers, Wildcard Club and More!",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCzkOu4T-XetIuzYa771rwXA",
-          "name": "Zenith Panhu",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-05T09:34:35.115Z",
-      "updatedAt": "2026-12-05T09:34:35.115Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
