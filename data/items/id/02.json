@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:41:47.689Z",
+  "generatedAt": "2026-12-05T01:40:04.267Z",
   "items": [
+    {
+      "id": "318505952610",
+      "platform": "twitch",
+      "url": "https://twitch.tv/laplacekise",
+      "type": "live",
+      "channelId": "UC63FnVK5V9WLyYuaeyDl3rg",
+      "channelName": "Laplace Kisé",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "[FR/EN] 2 Jour avant pause! 2 days before break!!!!   ♡ !clip !discord",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_laplacekise-640x360.jpg",
+      "publishedAt": "2026-12-04T19:17:28Z",
+      "scheduledStart": "2026-12-04T19:17:28Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC63FnVK5V9WLyYuaeyDl3rg",
+          "name": "Laplace Kisé",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 58,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T01:15:12.631Z",
+      "updatedAt": "2026-12-05T01:15:12.631Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316410610537",
       "platform": "twitch",
@@ -23,9 +70,9 @@
       "publishedAt": "2026-12-04T17:10:11Z",
       "scheduledStart": "2026-12-04T17:10:11Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-05T01:14:23.177Z",
+      "duration": 29052,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -45,7 +92,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T18:17:23.383Z",
-      "updatedAt": "2026-12-04T18:17:23.383Z",
+      "updatedAt": "2026-12-05T01:14:23.177Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1077,7 +1124,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:05:03.867Z",
-      "updatedAt": "2026-12-04T18:17:30.010Z",
+      "updatedAt": "2026-12-05T01:14:34.386Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:41:47.689Z",
+  "generatedAt": "2026-12-05T01:40:04.267Z",
   "items": [
     {
       "id": "dwli_-WpTr4",
@@ -1883,6 +1883,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "315744527470",
+      "platform": "twitch",
+      "url": "https://twitch.tv/nabiusagi",
+      "type": "live",
+      "channelId": "UCZZxgb4kAZtI2VZhRl4m7-w",
+      "channelName": "Nabi ch. 娜比兔",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【娜比】12/5 早安兔子 | #佛系拚勾 #初見歡迎 #掛台感謝 @nabiusagi 🧡揪團感謝",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabiusagi-640x360.jpg",
+      "publishedAt": "2026-12-05T01:07:28Z",
+      "scheduledStart": "2026-12-05T01:07:28Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCZZxgb4kAZtI2VZhRl4m7-w",
+          "name": "Nabi ch. 娜比兔",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 19,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T01:14:36.583Z",
+      "updatedAt": "2026-12-05T01:14:36.583Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "5w_f8_kX90M",
       "platform": "youtube",
       "type": "live",
@@ -1997,9 +2044,9 @@
       "publishedAt": "2026-12-04T15:20:44Z",
       "scheduledStart": "2026-12-04T15:20:44Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-05T01:14:20.326Z",
+      "duration": 35616,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -2019,7 +2066,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T18:17:25.570Z",
-      "updatedAt": "2026-12-04T18:17:25.570Z",
+      "updatedAt": "2026-12-05T01:14:20.326Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6655,7 +6702,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-04T18:17:23.382Z",
+      "updatedAt": "2026-12-05T01:15:12.631Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

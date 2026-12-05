@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:41:47.689Z",
+  "generatedAt": "2026-12-05T01:40:04.267Z",
   "items": [
     {
       "id": "15tH25OZ8gc",
@@ -1997,9 +1997,9 @@
       "publishedAt": "2026-12-04T13:54:50Z",
       "scheduledStart": "2026-12-04T13:54:50Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-05T01:14:36.583Z",
+      "duration": 40786,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -2019,7 +2019,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T18:17:38.151Z",
-      "updatedAt": "2026-12-04T18:17:38.151Z",
+      "updatedAt": "2026-12-05T01:14:36.583Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2044,9 +2044,9 @@
       "publishedAt": "2026-12-04T13:07:25Z",
       "scheduledStart": "2026-12-04T13:07:25Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-05T01:14:11.737Z",
+      "duration": 43606,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -2066,7 +2066,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T18:17:23.965Z",
-      "updatedAt": "2026-12-04T18:17:23.965Z",
+      "updatedAt": "2026-12-05T01:14:11.737Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6426,7 +6426,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-12-04T18:17:38.151Z",
+      "updatedAt": "2026-12-05T01:14:36.583Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6568,6 +6568,53 @@
       "source": "api",
       "addedAt": "2026-11-02T11:59:27.253Z",
       "updatedAt": "2026-12-02T14:05:18.205Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "KCeZKWIFvco",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCacBE2pYx7AyyPVWD5paioQ",
+      "channelName": "嘎旋 ガーシェン ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【Twitch記錄檔】11/29 狐仙遊戲：冷氣卡爭奪戰 @shen_0828",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCacBE2pYx7AyyPVWD5paioQ",
+          "name": "嘎旋 ガーシェン ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T01:15:12.631Z",
+      "updatedAt": "2026-12-05T01:15:12.631Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6943,7 +6990,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-12-04T18:17:29.767Z",
+      "updatedAt": "2026-12-05T01:14:28.996Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6995,6 +7042,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "s7haqhyqjp4",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCmjY9GWkKeCC48dOn9msptA",
+      "channelName": "角神莫 Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【角神莫】國際絕伊甸",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCmjY9GWkKeCC48dOn9msptA",
+          "name": "角神莫 Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T01:14:36.583Z",
+      "updatedAt": "2026-12-05T01:14:36.583Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "VMPZRaAECfA",
       "platform": "youtube",
       "type": "live",
@@ -7037,7 +7131,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-12-04T18:17:38.151Z",
+      "updatedAt": "2026-12-05T01:14:36.583Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

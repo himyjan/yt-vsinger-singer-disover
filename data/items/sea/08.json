@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:41:47.689Z",
+  "generatedAt": "2026-12-05T01:40:04.267Z",
   "items": [
     {
       "id": "nsacy97jgsg",
@@ -238,6 +238,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316433327210",
+      "platform": "twitch",
+      "url": "https://twitch.tv/shogun1953",
+      "type": "live",
+      "channelId": "UCeiiQo7O9_oYG_a-tMhJQWQ",
+      "channelName": "Shogun1953",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "มานั่งฟันดาบยามเช้า มาไม่นาน",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shogun1953-640x360.jpg",
+      "publishedAt": "2026-12-05T00:44:14Z",
+      "scheduledStart": "2026-12-05T00:44:14Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCeiiQo7O9_oYG_a-tMhJQWQ",
+          "name": "Shogun1953",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 7,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T01:14:28.996Z",
+      "updatedAt": "2026-12-05T01:14:28.996Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316409906409",
       "platform": "twitch",
       "url": "https://twitch.tv/iamnocturnus",
@@ -258,9 +305,9 @@
       "publishedAt": "2026-12-04T14:09:41Z",
       "scheduledStart": "2026-12-04T14:09:41Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-05T01:14:23.177Z",
+      "duration": 39882,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -280,7 +327,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T18:17:23.383Z",
-      "updatedAt": "2026-12-04T18:17:23.383Z",
+      "updatedAt": "2026-12-05T01:14:23.177Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3200,7 +3247,54 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-11-28T21:35:03.788Z",
+      "updatedAt": "2026-12-05T01:14:36.583Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "7UWXnKotMDc",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCiZyQDO7v9UY_-Q24VsSLlQ",
+      "channelName": "Antolnette the Magnificent Ch. Lumina-Muse",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【ร้องเพลง】 อกหัก เขาเมิน",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCiZyQDO7v9UY_-Q24VsSLlQ",
+          "name": "Antolnette the Magnificent Ch. Lumina-Muse",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T01:14:34.386Z",
+      "updatedAt": "2026-12-05T01:14:34.386Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

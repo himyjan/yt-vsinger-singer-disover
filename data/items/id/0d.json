@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:41:47.689Z",
+  "generatedAt": "2026-12-05T01:40:04.267Z",
   "items": [
     {
       "id": "Yj5-0M7ifn4",
@@ -187,6 +187,53 @@
       "source": "api",
       "addedAt": "2026-10-28T05:38:36.215Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "VnXJHbR1z34",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCyVT2GRTAWyUjdjTsHhIy6w",
+      "channelName": "Crystallyn Caparina",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "⋆.°🦋HI! Mau nyapa aja, tapi mental its still no ok",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-05T01:14:28.996Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-05T01:14:28.996Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCyVT2GRTAWyUjdjTsHhIy6w",
+          "name": "Crystallyn Caparina",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:18.900Z",
+      "updatedAt": "2026-12-05T01:14:28.996Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1176,54 +1223,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
-      "updatedAt": "2026-12-04T18:17:29.767Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "VnXJHbR1z34",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCyVT2GRTAWyUjdjTsHhIy6w",
-      "channelName": "Crystallyn Caparina",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "female",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "unknown",
-      "title": "⋆.°🦋HI! Mau nyapa aja, tapi mental its still no ok",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCyVT2GRTAWyUjdjTsHhIy6w",
-          "name": "Crystallyn Caparina",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-04T09:08:18.900Z",
-      "updatedAt": "2026-12-04T18:17:29.767Z",
+      "updatedAt": "2026-12-05T01:14:28.996Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }
