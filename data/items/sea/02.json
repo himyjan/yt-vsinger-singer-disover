@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:40:04.267Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "tWdfSobAXFQ",
@@ -144,6 +144,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316413063017",
+      "platform": "twitch",
+      "url": "https://twitch.tv/czamid",
+      "type": "live",
+      "channelId": "UCMC57iqFWhRM9-tbBxNzg9w",
+      "channelName": "Czamid",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "JUMANJIIIIIII [ Invokyr ]",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_czamid-640x360.jpg",
+      "publishedAt": "2026-12-05T07:33:28Z",
+      "scheduledStart": "2026-12-05T07:33:28Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCMC57iqFWhRM9-tbBxNzg9w",
+          "name": "Czamid",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:37.924Z",
+      "updatedAt": "2026-12-05T09:34:37.924Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "bJPP8Dk70hU",
       "platform": "youtube",
       "type": "live",
@@ -211,9 +258,9 @@
       "publishedAt": "2026-12-04T22:11:03Z",
       "scheduledStart": "2026-12-04T22:11:03Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-05T09:34:30.350Z",
+      "duration": 41007,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -233,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T01:14:20.326Z",
-      "updatedAt": "2026-12-05T01:14:20.326Z",
+      "updatedAt": "2026-12-05T09:34:30.350Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3118,7 +3165,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-01T00:16:25.854Z",
-      "updatedAt": "2026-12-05T01:15:12.631Z",
+      "updatedAt": "2026-12-05T09:34:29.421Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3166,6 +3213,53 @@
       "source": "api",
       "addedAt": "2026-12-02T14:05:12.127Z",
       "updatedAt": "2026-12-02T14:05:12.127Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "ociQKsksEaE",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCLNBff3KDEUxdfH_lkvyOKQ",
+      "channelName": "Kamiyu Reirin Ch. Lumina-First-Myth",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【Sticky Business】ธุรกิจใหม่ของรินริน",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCLNBff3KDEUxdfH_lkvyOKQ",
+          "name": "Kamiyu Reirin Ch. Lumina-First-Myth",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:30.281Z",
+      "updatedAt": "2026-12-05T09:34:30.281Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

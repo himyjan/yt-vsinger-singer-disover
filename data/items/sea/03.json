@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:40:04.267Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "47qHYVi6sI4",
@@ -50,6 +50,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "EzT4b7Xqnfk",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UChgVLsZjY0Pzzm5CZ-8a6MQ",
+      "channelName": "PingPingko【REC】",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "female",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【🔴HERO SCHEDULE 】ตารางการออกปฏิบัติภารกิจของฮีโร่!【 REC |  PingPingko 】",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/EzT4b7Xqnfk/hq720.jpg",
+      "publishedAt": "2027-04-19T12:30:00.000Z",
+      "scheduledStart": "2027-04-19T12:30:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-12-05T09:34:33.139Z",
+      "duration": -11674527,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UChgVLsZjY0Pzzm5CZ-8a6MQ",
+          "name": "PingPingko【REC】",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-30T04:35:35.383Z",
+      "updatedAt": "2026-12-05T09:34:33.139Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316384275816",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kobayashilabelle",
+      "type": "live",
+      "channelId": "UCr1U5veoLwUeMkRzgmUrdiA",
+      "channelName": "LaBelle",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "แม่ชีสีแดง",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kobayashilabelle-640x360.jpg",
+      "publishedAt": "2026-12-05T06:01:37Z",
+      "scheduledStart": "2026-12-05T06:01:37Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCr1U5veoLwUeMkRzgmUrdiA",
+          "name": "LaBelle",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 14,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:40.825Z",
+      "updatedAt": "2026-12-05T09:34:40.825Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316411437545",
       "platform": "twitch",
       "url": "https://twitch.tv/kuuhakuokoro",
@@ -70,9 +164,9 @@
       "publishedAt": "2026-12-04T23:16:28Z",
       "scheduledStart": "2026-12-04T23:16:28Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-05T09:34:30.350Z",
+      "duration": 37082,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -92,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T01:14:20.326Z",
-      "updatedAt": "2026-12-05T01:14:20.326Z",
+      "updatedAt": "2026-12-05T09:34:30.350Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2682,53 +2776,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "EzT4b7Xqnfk",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UChgVLsZjY0Pzzm5CZ-8a6MQ",
-      "channelName": "PingPingko【REC】",
-      "channelKind": "virtual",
-      "region": "sea",
-      "gender": "female",
-      "languages": [
-        "en"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【🔴HERO SCHEDULE 】ตารางการออกปฏิบัติภารกิจของฮีโร่!【 REC |  PingPingko 】",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/EzT4b7Xqnfk/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-04-19T12:30:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UChgVLsZjY0Pzzm5CZ-8a6MQ",
-          "name": "PingPingko【REC】",
-          "kind": "virtual",
-          "region": "sea"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-11-02T11:59:27.393Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "moTbz1zYqnM",
       "platform": "youtube",
       "type": "live",
@@ -2771,7 +2818,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:05:07.781Z",
-      "updatedAt": "2026-12-05T01:14:20.326Z",
+      "updatedAt": "2026-12-05T09:34:30.350Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

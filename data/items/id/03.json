@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:40:04.267Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "l0FrZeZCe0k",
@@ -97,6 +97,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "nvLDh4mPyIc",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCQpD-UhHdhFL1DTJxhJpuyA",
+      "channelName": "Silveryshore Ch.",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Free Chat",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/nvLDh4mPyIc/hq720.jpg",
+      "publishedAt": "2027-03-03T13:00:00.000Z",
+      "scheduledStart": "2027-03-03T13:00:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-05T09:34:33.139Z",
+      "duration": -7615527,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCQpD-UhHdhFL1DTJxhJpuyA",
+          "name": "Silveryshore Ch.",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:21.011Z",
+      "updatedAt": "2026-12-05T09:34:33.139Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "UAt9o-nfldY",
       "platform": "youtube",
       "type": "live",
@@ -187,6 +234,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
       "updatedAt": "2026-11-27T23:15:34.053Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316434565098",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kuuciel99",
+      "type": "live",
+      "channelId": "UC_6jqe3krs802vSC2Ht576Q",
+      "channelName": "Kuu Ciel [Vtuber]",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "SUiSUinya terlalu menggoda untuk dilewatkan Wuthering Waves VTuber",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuuciel99-640x360.jpg",
+      "publishedAt": "2026-12-05T07:57:34Z",
+      "scheduledStart": "2026-12-05T07:57:34Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_6jqe3krs802vSC2Ht576Q",
+          "name": "Kuu Ciel [Vtuber]",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:35.115Z",
+      "updatedAt": "2026-12-05T09:34:35.115Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -999,53 +1093,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "nvLDh4mPyIc",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCQpD-UhHdhFL1DTJxhJpuyA",
-      "channelName": "Silveryshore Ch.",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "male",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "Free Chat",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/nvLDh4mPyIc/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-03-03T13:00:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCQpD-UhHdhFL1DTJxhJpuyA",
-          "name": "Silveryshore Ch.",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-11-28T04:54:08.052Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "PFMBXu7XDfw",
       "platform": "youtube",
       "type": "live",
@@ -1135,7 +1182,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T18:17:25.570Z",
-      "updatedAt": "2026-12-05T01:14:20.326Z",
+      "updatedAt": "2026-12-05T09:34:30.350Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

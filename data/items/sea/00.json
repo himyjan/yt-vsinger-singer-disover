@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:40:04.267Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "J2mKuieTglU",
@@ -328,6 +328,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316384994664",
+      "platform": "twitch",
+      "url": "https://twitch.tv/rainbykello",
+      "type": "live",
+      "channelId": "UC52lMWeG6T-jT2Cn3H68WVQ",
+      "channelName": "Rainbow Kelly",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "สตรีมระเบิดสตรีค",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rainbykello-640x360.jpg",
+      "publishedAt": "2026-12-05T09:38:44Z",
+      "scheduledStart": "2026-12-05T09:38:44Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC52lMWeG6T-jT2Cn3H68WVQ",
+          "name": "Rainbow Kelly",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 76,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:40.825Z",
+      "updatedAt": "2026-12-05T09:34:40.825Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "322736643931",
+      "platform": "twitch",
+      "url": "https://twitch.tv/hirikara",
+      "type": "live",
+      "channelId": "UCjZpJqnw93vY1jcOxqeohng",
+      "channelName": "Hirikara",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "Day 2 Chicken Tenders",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hirikara-640x360.jpg",
+      "publishedAt": "2026-12-05T09:24:06Z",
+      "scheduledStart": "2026-12-05T09:24:06Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCjZpJqnw93vY1jcOxqeohng",
+          "name": "Hirikara",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 5,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:33.139Z",
+      "updatedAt": "2026-12-05T09:34:33.139Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

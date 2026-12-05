@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:40:04.267Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "GEw-ODKXVdA",
@@ -93,6 +93,59 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316384628840",
+      "platform": "twitch",
+      "url": "https://twitch.tv/xynthea_",
+      "type": "live",
+      "channelId": "UCURYpAso3xmU3kQ0TKTY2_g",
+      "channelName": "Xynthea",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "✧ 18+ ✦ Tcg card show! am not buying :) ft @Zytus_VT 1st: @ ✧",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xynthea_-640x360.jpg",
+      "publishedAt": "2026-12-05T07:57:29Z",
+      "scheduledStart": "2026-12-05T07:57:29Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCURYpAso3xmU3kQ0TKTY2_g",
+          "name": "Xynthea",
+          "kind": "virtual",
+          "region": "my"
+        },
+        {
+          "channelId": null,
+          "name": "@Zytus_VT 1st",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 35,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:35.115Z",
+      "updatedAt": "2026-12-05T09:34:35.115Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

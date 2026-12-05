@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:40:04.267Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "bjD8PyX8Yf4",
@@ -384,6 +384,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "9Pn-0MXepSM",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCz5iEiDcbA-NmMFxlAjvVEA",
+      "channelName": "千田悠依奈 ch.",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【涼茶王】今日唔做熊老大，改做涼茶王！🐻✨ #涼茶王 #HerbTeaMan #indiegame",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCz5iEiDcbA-NmMFxlAjvVEA",
+          "name": "千田悠依奈 ch.",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:30.350Z",
+      "updatedAt": "2026-12-05T09:34:30.350Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "ALdcsnlbBjw",
       "platform": "youtube",
       "type": "live",
@@ -426,7 +473,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:21.384Z",
-      "updatedAt": "2026-12-05T01:15:12.631Z",
+      "updatedAt": "2026-12-05T09:34:29.421Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

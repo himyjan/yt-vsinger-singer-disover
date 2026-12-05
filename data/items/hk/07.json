@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:40:04.267Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "nDUrgLUVYUo",
@@ -375,6 +375,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "MqefemhavSc",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCY1PhS9EJJleWK7dyO9vj-Q",
+      "channelName": "許可可【回台灣啦.ᐟ.ᐟ.ᐟ】PNGtuber",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "male",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【幕府將軍2完整版】赤 道 大 變 了！",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/MqefemhavSc/hq720.jpg",
+      "publishedAt": "2026-12-31T16:00:00.000Z",
+      "scheduledStart": "2026-12-31T16:00:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-05T09:34:33.139Z",
+      "duration": -2269527,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCY1PhS9EJJleWK7dyO9vj-Q",
+          "name": "許可可【回台灣啦.ᐟ.ᐟ.ᐟ】PNGtuber",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:26.922Z",
+      "updatedAt": "2026-12-05T09:34:33.139Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1268,53 +1315,6 @@
       "source": "api",
       "addedAt": "2026-10-31T18:28:43.086Z",
       "updatedAt": "2026-11-01T09:00:51.855Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "MqefemhavSc",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCY1PhS9EJJleWK7dyO9vj-Q",
-      "channelName": "許可可【回台灣啦.ᐟ.ᐟ.ᐟ】PNGtuber",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "male",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "【幕府將軍2完整版】赤 道 大 變 了！",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/MqefemhavSc/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2026-12-31T16:00:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCY1PhS9EJJleWK7dyO9vj-Q",
-          "name": "許可可【回台灣啦.ᐟ.ᐟ.ᐟ】PNGtuber",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-12-05T01:14:36.583Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

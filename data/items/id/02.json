@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:40:04.267Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "318505952610",
@@ -23,9 +23,9 @@
       "publishedAt": "2026-12-04T19:17:28Z",
       "scheduledStart": "2026-12-04T19:17:28Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-05T09:34:29.421Z",
+      "duration": 51421,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -45,7 +45,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T01:15:12.631Z",
-      "updatedAt": "2026-12-05T01:15:12.631Z",
+      "updatedAt": "2026-12-05T09:34:29.421Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1124,7 +1124,54 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:05:03.867Z",
-      "updatedAt": "2026-12-05T01:14:34.386Z",
+      "updatedAt": "2026-12-05T09:34:40.825Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "gTe6mHtK8e8",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCOHbHnhjT71s4uGzfB-EB2A",
+      "channelName": "Oiruka Lovin | SNOWDROP",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "Oiruka Lovin | SNOWDROP Live Stream",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCOHbHnhjT71s4uGzfB-EB2A",
+          "name": "Oiruka Lovin | SNOWDROP",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:30.281Z",
+      "updatedAt": "2026-12-05T09:34:30.281Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

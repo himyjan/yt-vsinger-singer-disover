@@ -1,7 +1,60 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T20:18:42.483Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
+    {
+      "id": "316413117929",
+      "platform": "twitch",
+      "url": "https://twitch.tv/strawberryhyejin",
+      "type": "live",
+      "channelId": "UCfSMURqZwtGYDDPRYbZtYPA",
+      "channelName": "strawberryhyejin vods",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "female",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "[Just Chatting] Merry Xmas ll FIRST: @crammy_  !socials !discord !kofi !clip !tip",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_strawberryhyejin-640x360.jpg",
+      "publishedAt": "2026-12-05T07:52:20Z",
+      "scheduledStart": "2026-12-05T07:52:20Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCfSMURqZwtGYDDPRYbZtYPA",
+          "name": "strawberryhyejin vods",
+          "kind": "virtual",
+          "region": "kr"
+        },
+        {
+          "channelId": null,
+          "name": "mas ll FIRST",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 14,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:30.281Z",
+      "updatedAt": "2026-12-05T09:34:30.281Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "315738165743",
       "platform": "twitch",

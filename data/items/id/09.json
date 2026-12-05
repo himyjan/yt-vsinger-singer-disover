@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:40:04.267Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "PoHghGKU55Q",
@@ -187,6 +187,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "0jy91MtnsBs",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCync2mrSK6giJ3jFc88TvXg",
+      "channelName": "Halens Kyukebie【CA】",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "BERPETUALANG DI TAMAN BERMAIN TERTINGGAL LAGI  | POPPY PLAYTIME 3 | HALENS KYUKEBIE",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-05T09:34:33.139Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-05T09:34:33.139Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCync2mrSK6giJ3jFc88TvXg",
+          "name": "Halens Kyukebie【CA】",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-27T14:44:02.595Z",
+      "updatedAt": "2026-12-05T09:34:33.139Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316384609000",
+      "platform": "twitch",
+      "url": "https://twitch.tv/raddtrap",
+      "type": "live",
+      "channelId": "UCnwavubhNGv15HlChfaZ2jA",
+      "channelName": "raddtrap",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[First time] CHESTNUTS ROASTI- wdym its still too early? | Spoopy Saturday || !yt !socials !MomCrowdfund",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raddtrap-640x360.jpg",
+      "publishedAt": "2026-12-05T07:50:52Z",
+      "scheduledStart": "2026-12-05T07:50:52Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCnwavubhNGv15HlChfaZ2jA",
+          "name": "raddtrap",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 19,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:30.281Z",
+      "updatedAt": "2026-12-05T09:34:30.281Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1175,20 +1269,20 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "0jy91MtnsBs",
+      "id": "HEn4cj7J3aw",
       "platform": "youtube",
       "type": "live",
-      "channelId": "UCync2mrSK6giJ3jFc88TvXg",
-      "channelName": "Halens Kyukebie【CA】",
+      "channelId": "UCXyXN-2nkVeAWuu8AjvPqBw",
+      "channelName": "Reia Saranavratna",
       "channelKind": "virtual",
       "region": "id",
-      "gender": "male",
+      "gender": "female",
       "languages": [
         "id"
       ],
       "isAi": false,
-      "variant": "male_vtuber",
-      "title": "BERPETUALANG DI TAMAN BERMAIN TERTINGGAL LAGI  | POPPY PLAYTIME 3 | HALENS KYUKEBIE",
+      "variant": "female_vtuber",
+      "title": "【🔴LIVE】THE FOREST - Berpetualang Bersama Si  @DzeiyaChannel   | [Reia Sara Navratna | VTUBERID]",
       "description": null,
       "thumbnail": null,
       "publishedAt": null,
@@ -1199,13 +1293,13 @@
       "duration": null,
       "status": "upcoming",
       "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
+      "songTitle": "【🔴LIVE】THE FOREST",
+      "originalArtist": "Berpetualang Bersama Si @DzeiyaChannel | [Reia Sara Navratna | VTUBERID]",
       "isCollab": false,
       "collaborators": [
         {
-          "channelId": "UCync2mrSK6giJ3jFc88TvXg",
-          "name": "Halens Kyukebie【CA】",
+          "channelId": "UCXyXN-2nkVeAWuu8AjvPqBw",
+          "name": "Reia Saranavratna",
           "kind": "virtual",
           "region": "id"
         }
@@ -1216,8 +1310,8 @@
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
-      "addedAt": "2026-11-27T14:44:02.595Z",
-      "updatedAt": "2026-12-05T01:14:36.583Z",
+      "addedAt": "2026-12-05T09:34:35.819Z",
+      "updatedAt": "2026-12-05T09:34:35.819Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

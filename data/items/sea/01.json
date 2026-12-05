@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:40:04.267Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "X4-YLkBo52Y",
@@ -191,6 +191,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316412978537",
+      "platform": "twitch",
+      "url": "https://twitch.tv/roz_arai",
+      "type": "live",
+      "channelId": "UC0LcniUQzd7cG-e0g7BWTmQ",
+      "channelName": "Roz Arai Ch.",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[EN] Part 2: Playthrough of Touhou Game Jam 17! The theme is Remix!",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_roz_arai-640x360.jpg",
+      "publishedAt": "2026-12-05T07:06:01Z",
+      "scheduledStart": "2026-12-05T07:06:01Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0LcniUQzd7cG-e0g7BWTmQ",
+          "name": "Roz Arai Ch.",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 8,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:30.350Z",
+      "updatedAt": "2026-12-05T09:34:30.350Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316434360426",
+      "platform": "twitch",
+      "url": "https://twitch.tv/jellydoughnut",
+      "type": "live",
+      "channelId": "UCjX2SX4e9pdifgm67e6MiFw",
+      "channelName": "jellydoughnut",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "female",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "[ ALL DROPS ] WE DONT STOP UNTIL WE GET GM1 !!!  | !cover !spotify #MarvelRivals",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jellydoughnut-640x360.jpg",
+      "publishedAt": "2026-12-05T07:00:56Z",
+      "scheduledStart": "2026-12-05T07:00:56Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCjX2SX4e9pdifgm67e6MiFw",
+          "name": "jellydoughnut",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 182,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:29.421Z",
+      "updatedAt": "2026-12-05T09:34:29.421Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316382233832",
       "platform": "twitch",
       "url": "https://twitch.tv/cazzidygaming",
@@ -264,9 +358,9 @@
       "publishedAt": "2026-12-04T15:46:25Z",
       "scheduledStart": "2026-12-04T15:46:25Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-05T09:34:37.924Z",
+      "duration": 64092,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -286,7 +380,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T18:17:29.767Z",
-      "updatedAt": "2026-12-05T01:14:28.996Z",
+      "updatedAt": "2026-12-05T09:34:37.924Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2885,6 +2979,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "clV55r4Ntbg",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCG6IU_j4Xt1nrA76FOTgKNg",
+      "channelName": "Sneeze Loaf",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "[Silent Hill 4 - 2] IDK, insert Silent Hill joke here~  | Comfily chilling in a chiller~ |",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": "[Silent Hill 4",
+      "originalArtist": "2] IDK, insert Silent Hill joke here~ | Comfily chilling in a chiller~",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCG6IU_j4Xt1nrA76FOTgKNg",
+          "name": "Sneeze Loaf",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:35.819Z",
+      "updatedAt": "2026-12-05T09:34:35.819Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "nGAUX0z-axo",
       "platform": "youtube",
       "type": "live",
@@ -2927,7 +3068,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:05:07.781Z",
-      "updatedAt": "2026-12-05T01:14:20.326Z",
+      "updatedAt": "2026-12-05T09:34:30.350Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T09:31:43.973Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "_FRpoKpDam0",
@@ -140,6 +140,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "pFzvXUJddYo",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCd7C07ioWuvz0XVR_cFQuMw",
+      "channelName": "Meissa 梅莎 Ch.【香港 HKVtuber】",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【小鼠公告版】🐭吱哩咕嚕🐭【Meissa 梅莎｜HKVtuber】",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/pFzvXUJddYo/hq720.jpg",
+      "publishedAt": "2026-12-31T13:00:00.000Z",
+      "scheduledStart": "2026-12-31T13:00:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-12-05T09:34:33.139Z",
+      "duration": -2258727,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCd7C07ioWuvz0XVR_cFQuMw",
+          "name": "Meissa 梅莎 Ch.【香港 HKVtuber】",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:21.011Z",
+      "updatedAt": "2026-12-05T09:34:33.139Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1077,53 +1124,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "pFzvXUJddYo",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCd7C07ioWuvz0XVR_cFQuMw",
-      "channelName": "Meissa 梅莎 Ch.【香港 HKVtuber】",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【小鼠公告版】🐭吱哩咕嚕🐭【Meissa 梅莎｜HKVtuber】",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/pFzvXUJddYo/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2026-12-31T13:00:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCd7C07ioWuvz0XVR_cFQuMw",
-          "name": "Meissa 梅莎 Ch.【香港 HKVtuber】",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-11-02T11:59:28.769Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "qb0q-Ru4sos",
       "platform": "youtube",
       "type": "live",
@@ -1166,7 +1166,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-12-01T00:16:22.251Z",
+      "updatedAt": "2026-12-05T09:34:40.825Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

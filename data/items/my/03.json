@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:41:47.689Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "f4voFGlbDKA",
@@ -234,6 +234,53 @@
       "source": "api",
       "addedAt": "2026-11-02T05:52:58.691Z",
       "updatedAt": "2026-11-27T23:15:34.053Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316413027689",
+      "platform": "twitch",
+      "url": "https://twitch.tv/makciksimmer",
+      "type": "live",
+      "channelId": "UCHYkTZfnCxH8ezcYlFq9xtw",
+      "channelName": "MakCik Simmer",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "No more underwear to check. So we make dresses and yap~",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_makciksimmer-640x360.jpg",
+      "publishedAt": "2026-12-05T07:21:58Z",
+      "scheduledStart": "2026-12-05T07:21:58Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCHYkTZfnCxH8ezcYlFq9xtw",
+          "name": "MakCik Simmer",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 17,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:35.115Z",
+      "updatedAt": "2026-12-05T09:34:35.115Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

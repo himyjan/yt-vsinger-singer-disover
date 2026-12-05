@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:41:47.689Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "lvX_EFrafyA",
@@ -97,6 +97,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "Zpni0xpTXuE",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCsuuAkf5xb0i5gxSVvHV8TQ",
+      "channelName": "甜椒樂園 Paprika Gameplay",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "甜椒工房成員",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/Zpni0xpTXuE/hq720.jpg",
+      "publishedAt": "2028-01-31T10:35:00.000Z",
+      "scheduledStart": "2028-01-31T10:35:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-12-05T09:34:33.139Z",
+      "duration": -36464427,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCsuuAkf5xb0i5gxSVvHV8TQ",
+          "name": "甜椒樂園 Paprika Gameplay",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:21.011Z",
+      "updatedAt": "2026-12-05T09:34:33.139Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "ymi1ipDINc0",
       "platform": "youtube",
       "type": "live",
@@ -140,6 +187,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "oOL4faTJ3RE",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCOoqtKKiN2xLoI6pDi3tTNw",
+      "channelName": "Misa 草莓貓咪 🍓🐈",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "female",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "Sala para cuando haya horario semanal (୨୧ ❛ᴗ❛)✧",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/oOL4faTJ3RE/hq720.jpg",
+      "publishedAt": "2027-09-25T23:20:00.000Z",
+      "scheduledStart": "2027-09-25T23:20:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-05T09:34:33.139Z",
+      "duration": -25451127,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCOoqtKKiN2xLoI6pDi3tTNw",
+          "name": "Misa 草莓貓咪 🍓🐈",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:21.011Z",
+      "updatedAt": "2026-12-05T09:34:33.139Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -771,7 +865,7 @@
       "publishedAt": null,
       "scheduledStart": "2027-12-31T12:25:00.000Z",
       "actualStart": null,
-      "isMember": false,
+      "isMember": null,
       "actualEnd": null,
       "duration": null,
       "status": "upcoming",
@@ -794,7 +888,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-11-02T11:59:40.570Z",
+      "updatedAt": "2026-12-05T09:34:29.421Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -842,53 +936,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
       "updatedAt": "2026-11-02T11:59:39.129Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "oOL4faTJ3RE",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCOoqtKKiN2xLoI6pDi3tTNw",
-      "channelName": "Misa 草莓貓咪 🍓🐈",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "female",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "Sala para cuando haya horario semanal (୨୧ ❛ᴗ❛)✧",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/oOL4faTJ3RE/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-09-25T23:20:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCOoqtKKiN2xLoI6pDi3tTNw",
-          "name": "Misa 草莓貓咪 🍓🐈",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-12-04T09:08:20.394Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -983,53 +1030,6 @@
       "source": "api",
       "addedAt": "2026-12-03T17:05:07.781Z",
       "updatedAt": "2026-12-03T17:05:07.781Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "Zpni0xpTXuE",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCsuuAkf5xb0i5gxSVvHV8TQ",
-      "channelName": "甜椒樂園 Paprika Gameplay",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "甜椒工房成員",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/Zpni0xpTXuE/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2028-01-31T10:35:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCsuuAkf5xb0i5gxSVvHV8TQ",
-          "name": "甜椒樂園 Paprika Gameplay",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-11-02T11:59:28.769Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

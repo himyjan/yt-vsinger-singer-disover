@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:40:04.267Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "Fzqf6seT8n8",
@@ -140,6 +140,147 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
       "updatedAt": "2026-12-02T14:05:15.366Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316385029224",
+      "platform": "twitch",
+      "url": "https://twitch.tv/aquis_gn",
+      "type": "live",
+      "channelId": "UCzFhW4bpRi1LJwiEAXwcRoQ",
+      "channelName": "Aquis_GN Does Tech",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "[Yoshi and the mysterious book] Returning to yoshi's island !discord !lurk @aquis_gn",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aquis_gn-640x360.jpg",
+      "publishedAt": "2026-12-05T09:47:06Z",
+      "scheduledStart": "2026-12-05T09:47:06Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCzFhW4bpRi1LJwiEAXwcRoQ",
+          "name": "Aquis_GN Does Tech",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 2,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:35.115Z",
+      "updatedAt": "2026-12-05T09:34:35.115Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316413095401",
+      "platform": "twitch",
+      "url": "https://twitch.tv/maytempest",
+      "type": "live",
+      "channelId": "UCVSepfD_W5lHlWPCWVubyZg",
+      "channelName": "May Tempest",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "female",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "🌙Temu Oddyssey part 3|| !comms !lurk !discord",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maytempest-640x360.jpg",
+      "publishedAt": "2026-12-05T07:44:49Z",
+      "scheduledStart": "2026-12-05T07:44:49Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCVSepfD_W5lHlWPCWVubyZg",
+          "name": "May Tempest",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 8,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:37.924Z",
+      "updatedAt": "2026-12-05T09:34:37.924Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316412387305",
+      "platform": "twitch",
+      "url": "https://twitch.tv/chaoplathong",
+      "type": "live",
+      "channelId": "UCxfx5BudsoFOV-TLl0RdFNw",
+      "channelName": "ChaoPlaThong",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【 art 】 ขยันอะพรุ่งนี้ก็จะมาสตรีม | โปรบัตรนักเรียน 400 บาท ถึงวันที่ 6 ธันวา| !dis !cms",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chaoplathong-640x360.jpg",
+      "publishedAt": "2026-12-05T03:40:58Z",
+      "scheduledStart": "2026-12-05T03:40:58Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCxfx5BudsoFOV-TLl0RdFNw",
+          "name": "ChaoPlaThong",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 44,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:30.350Z",
+      "updatedAt": "2026-12-05T09:34:30.350Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2362,7 +2503,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:10.660Z",
-      "updatedAt": "2026-12-05T01:14:11.737Z",
+      "updatedAt": "2026-12-05T09:34:30.281Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T09:31:43.973Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "VtMnYagXXBA",
@@ -328,6 +328,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
       "updatedAt": "2026-12-02T14:05:15.366Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "gs5dE9w3_m4",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCrRFSyMvd_v_A4vkErJ6nzA",
+      "channelName": "-638 Z.A. Beth【HKVTuber】",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【第203週直播時間表】【特務沙伯 Z.A.Beth｜HKvTuber】",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/gs5dE9w3_m4/hqdefault.jpg",
+      "publishedAt": "2026-12-31T15:45:00.000Z",
+      "scheduledStart": "2026-12-31T15:45:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-05T09:34:33.139Z",
+      "duration": -2268627,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCrRFSyMvd_v_A4vkErJ6nzA",
+          "name": "-638 Z.A. Beth【HKVTuber】",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:21.011Z",
+      "updatedAt": "2026-12-05T09:34:33.139Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1121,53 +1168,6 @@
       "source": "api",
       "addedAt": "2026-11-29T13:46:08.301Z",
       "updatedAt": "2026-11-29T13:46:08.301Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "gs5dE9w3_m4",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCrRFSyMvd_v_A4vkErJ6nzA",
-      "channelName": "-638 Z.A. Beth【HKVTuber】",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【第203週直播時間表】【特務沙伯 Z.A.Beth｜HKvTuber】",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/gs5dE9w3_m4/hqdefault.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2026-12-31T15:45:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCrRFSyMvd_v_A4vkErJ6nzA",
-          "name": "-638 Z.A. Beth【HKVTuber】",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-11-28T04:54:08.052Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

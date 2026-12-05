@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:40:04.267Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "FQEtgsxd39w",
@@ -92,6 +92,106 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316384389992",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kirisaki_ritsu",
+      "type": "live",
+      "channelId": "UCmz8wLU2PHmcMWtuX6_HBNA",
+      "channelName": "Kirisaki Ritsu",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "hi ♡ !uid !lurk !twt ♡",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kirisaki_ritsu-640x360.jpg",
+      "publishedAt": "2026-12-05T06:39:29Z",
+      "scheduledStart": "2026-12-05T06:39:29Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCmz8wLU2PHmcMWtuX6_HBNA",
+          "name": "Kirisaki Ritsu",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 8,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:30.281Z",
+      "updatedAt": "2026-12-05T09:34:30.281Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316412287209",
+      "platform": "twitch",
+      "url": "https://twitch.tv/loafykitt",
+      "type": "live",
+      "channelId": "UCGl1tTNhwq1LgK4B2qY_eDA",
+      "channelName": "LoafyKitt【Kat-B】",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "Nothing beats like a Jet2Holiday- except for some Kung Fu Fighting- | !katb !loafy !sos",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_loafykitt-640x360.jpg",
+      "publishedAt": "2026-12-05T03:03:58Z",
+      "scheduledStart": "2026-12-05T03:03:58Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCGl1tTNhwq1LgK4B2qY_eDA",
+          "name": "LoafyKitt【Kat-B】",
+          "kind": "virtual",
+          "region": "my"
+        },
+        {
+          "channelId": null,
+          "name": "cept for some Kung Fu Fighting",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 5,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:37.924Z",
+      "updatedAt": "2026-12-05T09:34:37.924Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

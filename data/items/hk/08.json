@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:53:40.435Z",
+  "generatedAt": "2026-12-05T09:59:04.608Z",
   "items": [
     {
       "id": "l8ZkSW7XTvM",
@@ -93,6 +93,53 @@
       "source": "api",
       "addedAt": "2026-11-01T04:35:27.571Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "M6MC7jeU3MI",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCZgVQBXlzY5tBld0X1thFzA",
+      "channelName": "真白瑠璃 Mashiro Ruri Ch.",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[安眠台] 恆常安眠台",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-05T09:34:33.139Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-05T09:34:33.139Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCZgVQBXlzY5tBld0X1thFzA",
+          "name": "真白瑠璃 Mashiro Ruri Ch.",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T00:16:37.737Z",
+      "updatedAt": "2026-12-05T09:34:33.139Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -703,53 +750,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
       "updatedAt": "2026-10-31T10:12:57.891Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "M6MC7jeU3MI",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCZgVQBXlzY5tBld0X1thFzA",
-      "channelName": "真白瑠璃 Mashiro Ruri Ch.",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "unknown",
-      "title": "[安眠台] 恆常安眠台",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCZgVQBXlzY5tBld0X1thFzA",
-          "name": "真白瑠璃 Mashiro Ruri Ch.",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-01T00:16:37.737Z",
-      "updatedAt": "2026-12-02T14:05:18.205Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }
