@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T13:56:37.858Z",
   "items": [
     {
       "id": "fBmKQilFYt4",
@@ -796,6 +796,53 @@
       "source": "api",
       "addedAt": "2026-11-28T13:35:20.012Z",
       "updatedAt": "2026-11-28T13:35:20.012Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315760662511",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC-vYhb78Njbhcqm5u1XPXYA",
+      "channelName": "璃瑛りえ Ch. Rie",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【璃瑛】快睡著 ヽ( •▴• )ゞ ✦ 訂閱者加入Discord即可下載專屬桌布❣︎ ✦",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-vYhb78Njbhcqm5u1XPXYA",
+          "name": "璃瑛りえ Ch. Rie",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 20,
+      "source": "api",
+      "addedAt": "2026-12-06T13:56:37.858Z",
+      "updatedAt": "2026-12-06T13:56:37.858Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

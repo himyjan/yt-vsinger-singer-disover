@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T13:56:37.858Z",
   "items": [
     {
       "id": "h4d1XWHw7OY",
@@ -28881,12 +28881,12 @@
       "channelName": "音羽奏來 - Otoha Sora -",
       "channelKind": "virtual",
       "region": "jp",
-      "gender": "female",
+      "gender": "unknown",
       "languages": [
         "ja"
       ],
       "isAi": false,
-      "variant": "female_vsinger",
+      "variant": "vtuber",
       "title": "【定期歌枠🌟】3rd Sora LIVE UN: PLUGGED🎸🫧【Re:AcT/音羽奏來】#新人Vtuber #shorts  #弾き語り#歌枠",
       "description": null,
       "thumbnail": "https://i.ytimg.com/vi/b_YcNF4IShw/hq720.jpg",
@@ -30324,12 +30324,12 @@
       "channelName": "人間科おくら / Ningenka Okra",
       "channelKind": "virtual",
       "region": "jp",
-      "gender": "unknown",
+      "gender": "female",
       "languages": [
         "ja"
       ],
       "isAi": false,
-      "variant": "vtuber",
+      "variant": "female_vtuber",
       "title": "ふりちゃーむず(𝑭𝒓𝒆𝒆 𝒄𝒉𝒂𝒕)＆メンバーさんお迎えいらっしゃいませ𝒲ℯ𝓁𝒸ℴ𝓂ℯ",
       "description": null,
       "thumbnail": "https://i.ytimg.com/vi/gmNj1AK_dyc/hq720.jpg",
@@ -31767,6 +31767,56 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-25T07:43:14.768Z",
+      "updatedAt": "2026-10-25T07:43:14.768Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "OLAK5uy_lPIGaycfFKtsN3iq7WM7sGfyVhlyakBbE",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/playlist?list=OLAK5uy_lPIGaycfFKtsN3iq7WM7sGfyVhlyakBbE",
+      "type": "playlist",
+      "channelId": "UCOy0HcyhLvwHVzAn8bTJPOA",
+      "channelName": "さざなみセレナ Serena Sazanami",
+      "channelKind": "virtual",
+      "region": "jp",
+      "gender": "unknown",
+      "languages": [
+        "ja"
+      ],
+      "isAi": false,
+      "variant": "vsinger",
+      "title": "Sazanami Serena Special Single 2025",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/VBxCLCfomxs/default.jpg",
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "past",
+      "category": "other",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCOy0HcyhLvwHVzAn8bTJPOA",
+          "name": "さざなみセレナ Serena Sazanami",
+          "kind": "virtual",
+          "region": "jp"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [
+        "youtube-music",
+        "release"
+      ],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-25T07:36:28.069Z",
       "updatedAt": "2026-10-25T07:43:14.768Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null

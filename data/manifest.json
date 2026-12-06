@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T11:35:21.540Z",
+  "generatedAt": "2026-12-06T13:56:37.858Z",
   "counts": {
-    "channels": 75887,
-    "channelsVirtual": 75849,
+    "channels": 75848,
+    "channelsVirtual": 75810,
     "channelsReal": 38,
-    "channelsSinging": 13034,
-    "items": 34653,
-    "itemsLive": 907,
+    "channelsSinging": 13030,
+    "items": 34664,
+    "itemsLive": 918,
     "itemsUpcoming": 1512,
     "itemsVideo": 0,
     "itemsPlaylist": 922,
-    "itemsCover": 3,
+    "itemsCover": 4,
     "itemsMv": 16,
     "itemsOriginal": 1
   },
@@ -20,71 +20,71 @@
       "code": "jp",
       "label": "Japan",
       "badge": "🇯🇵",
-      "channels": 12001,
-      "items": 45264
+      "channels": 11991,
+      "items": 11542
     },
     {
       "code": "cn",
       "label": "China",
       "badge": "🇨🇳",
-      "channels": 8764,
-      "items": 371
+      "channels": 8760,
+      "items": 94
     },
     {
       "code": "tw",
       "label": "Taiwan",
       "badge": "🇹🇼",
-      "channels": 4379,
-      "items": 9979
+      "channels": 4362,
+      "items": 2537
     },
     {
       "code": "hk",
       "label": "Hong Kong",
       "badge": "🇭🇰",
       "channels": 708,
-      "items": 1644
+      "items": 416
     },
     {
       "code": "kr",
       "label": "Korea",
       "badge": "🇰🇷",
       "channels": 414,
-      "items": 410
+      "items": 108
     },
     {
       "code": "en",
       "label": "English",
       "badge": "🌐",
-      "channels": 39158,
-      "items": 48055
+      "channels": 39150,
+      "items": 12602
     },
     {
       "code": "id",
       "label": "Indonesia",
       "badge": "🇮🇩",
       "channels": 1130,
-      "items": 1847
+      "items": 469
     },
     {
       "code": "my",
       "label": "Malaysia",
       "badge": "🇲🇾",
       "channels": 618,
-      "items": 1226
+      "items": 320
     },
     {
       "code": "sea",
       "label": "SEA",
       "badge": "🌏",
       "channels": 2046,
-      "items": 4252
+      "items": 1098
     },
     {
       "code": "unknown",
       "label": "Unknown",
       "badge": "❔",
       "channels": 6669,
-      "items": 20757
+      "items": 5478
     }
   ],
   "quota": {

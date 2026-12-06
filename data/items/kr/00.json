@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T13:56:37.858Z",
   "items": [
     {
       "id": "320164227671",
@@ -99,6 +99,53 @@
       "source": "api",
       "addedAt": "2026-12-06T00:48:02.404Z",
       "updatedAt": "2026-12-06T08:34:35.307Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "kaksjak0730:299092907",
+      "platform": "soop",
+      "url": "https://play.sooplive.com/kaksjak0730/299092907",
+      "type": "live",
+      "channelId": "UCluZa5CRH783-eU22_N7f7w",
+      "channelName": "한결",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "unknown",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "더테러라이브 처음 봐요 같이 봐욥 / 와우동, 비챤 레이드 UP 눌러조 [이브닛]",
+      "description": null,
+      "thumbnail": "https://liveimg.sooplive.com/m/299092907?636",
+      "publishedAt": "2026-12-05T06:34:13.000Z",
+      "scheduledStart": "2026-12-05T06:34:13.000Z",
+      "actualStart": null,
+      "actualEnd": "2026-12-06T00:48:12.500Z",
+      "duration": 65639,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCluZa5CRH783-eU22_N7f7w",
+          "name": "한결",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 271,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:30.281Z",
+      "updatedAt": "2026-12-06T00:48:12.500Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

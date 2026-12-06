@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T13:56:37.858Z",
   "items": [
     {
       "id": "0nuhXoHXm64",
@@ -6280,6 +6280,100 @@
       "source": "api",
       "addedAt": "2026-10-26T10:32:00.415Z",
       "updatedAt": "2026-10-30T07:01:41.522Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315749338350",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC0ZBZHd4_jlQj_Xr_fbLPnw",
+      "channelName": "愛琳諾菈 Elinora",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "☽ 愛琳 ☾ 1206｜高壓畫畫｜委託開放中 ▸ @elinora_art ԾωԾ .ᐟ.ᐟ",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0ZBZHd4_jlQj_Xr_fbLPnw",
+          "name": "愛琳諾菈 Elinora",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 13,
+      "source": "api",
+      "addedAt": "2026-12-06T13:56:37.858Z",
+      "updatedAt": "2026-12-06T13:56:37.858Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315783470832",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC-lYVZH3Pip5TXUq53zoiYw",
+      "channelName": "莉絲 Risris",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "隨便聊聊天",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-lYVZH3Pip5TXUq53zoiYw",
+          "name": "莉絲 Risris",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 12,
+      "source": "api",
+      "addedAt": "2026-12-06T13:56:37.858Z",
+      "updatedAt": "2026-12-06T13:56:37.858Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
