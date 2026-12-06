@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:12:39.417Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
     {
       "id": "J2mKuieTglU",
@@ -328,6 +328,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316439665514",
+      "platform": "twitch",
+      "url": "https://twitch.tv/catbakeneko",
+      "type": "live",
+      "channelId": "UCFmMaVGYGEu5mEKYrp5wXZg",
+      "channelName": "Cat Bakeneko",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "Drives Grind Part 2 ⋆🐾⋆ !discord !kofi !pp | 18+ vtuber @catbakeneko  #keymailer",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_catbakeneko-640x360.jpg",
+      "publishedAt": "2026-12-06T08:13:28Z",
+      "scheduledStart": "2026-12-06T08:13:28Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCFmMaVGYGEu5mEKYrp5wXZg",
+          "name": "Cat Bakeneko",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 19,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:25.937Z",
+      "updatedAt": "2026-12-06T08:34:25.937Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316388810472",
+      "platform": "twitch",
+      "url": "https://twitch.tv/puccach",
+      "type": "live",
+      "channelId": "UCY39cp5sxNRQXezeCVedwEQ",
+      "channelName": "Pucca",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "there's a new game mode in Limbus? - !discord, !socials",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puccach-640x360.jpg",
+      "publishedAt": "2026-12-06T06:32:58Z",
+      "scheduledStart": "2026-12-06T06:32:58Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCY39cp5sxNRQXezeCVedwEQ",
+          "name": "Pucca",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:42.294Z",
+      "updatedAt": "2026-12-06T08:34:42.294Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

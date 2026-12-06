@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:12:39.417Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
     {
       "id": "uV_cVFVpQx8",
@@ -1691,6 +1691,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.693Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316882635635",
+      "platform": "twitch",
+      "url": "https://twitch.tv/hizumi_y",
+      "type": "live",
+      "channelId": "UC18E_MeZN3yMOxW28cCtcYQ",
+      "channelName": "ひずみ歪 - VT_Ch / Hizumi Hizu",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "꒰ঌ  12/06  合作活動 帶過最差的一屆 ft. @moni319288 @pomeruby @Tisina_bear @mirunastory @linda815ro ໒꒱ 聊天 交流 指導 歡迎  (╯°▽°)╯ YT雙開 自主追隨 訂閱 降落 掛台 大感謝 /",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hizumi_y-640x360.jpg",
+      "publishedAt": "2026-12-06T08:13:01Z",
+      "scheduledStart": "2026-12-06T08:13:01Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UC18E_MeZN3yMOxW28cCtcYQ",
+          "name": "ひずみ歪 - VT_Ch / Hizumi Hizu",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 11,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:49.667Z",
+      "updatedAt": "2026-12-06T08:34:49.667Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5684,6 +5731,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "2nyYvm7RsnM",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCR3CHwRr63QzhHBBLQG54Mw",
+      "channelName": "小頡Jyeness",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【女神異聞錄 3 Reload】特別課外活動部【小頡Jyeness】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCR3CHwRr63QzhHBBLQG54Mw",
+          "name": "小頡Jyeness",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:26.842Z",
+      "updatedAt": "2026-12-06T08:34:26.842Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315726621678",
       "platform": "twitch",
       "type": "live",
@@ -6149,7 +6243,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.693Z",
-      "updatedAt": "2026-12-06T00:48:06.330Z",
+      "updatedAt": "2026-12-06T08:34:25.937Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6337,7 +6431,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-12-05T18:39:27.005Z",
+      "updatedAt": "2026-12-06T08:34:45.506Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6666,7 +6760,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-06T00:48:06.330Z",
+      "updatedAt": "2026-12-06T08:34:25.937Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

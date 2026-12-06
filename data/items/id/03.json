@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
     {
       "id": "l0FrZeZCe0k",
@@ -234,6 +234,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
       "updatedAt": "2026-11-27T23:15:34.053Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316388937576",
+      "platform": "twitch",
+      "url": "https://twitch.tv/septhsch",
+      "type": "live",
+      "channelId": "UC_ez06eP_FLyF-OEJd2pyrw",
+      "channelName": "SepthS",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Day 4. Um, Kibo Labourer need to be increased! | Chill Stream | ID/EN",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_septhsch-640x360.jpg",
+      "publishedAt": "2026-12-06T07:07:53Z",
+      "scheduledStart": "2026-12-06T07:07:53Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_ez06eP_FLyF-OEJd2pyrw",
+          "name": "SepthS",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:42.294Z",
+      "updatedAt": "2026-12-06T08:34:42.294Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

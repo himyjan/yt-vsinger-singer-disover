@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:12:39.417Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
     {
       "id": "LUJdS4IMDd4",
@@ -328,6 +328,100 @@
       "source": "api",
       "addedAt": "2026-10-27T17:58:40.188Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316417729769",
+      "platform": "twitch",
+      "url": "https://twitch.tv/km_bloomerchen",
+      "type": "live",
+      "channelId": "UCq8c953KwlPFKeI994WDoug",
+      "channelName": "Bloomerchen",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "DA วันที่ 2/12/69 วันที่ 3 จัดไปวัยรุ่น ฝากลงได้ในดิสเลยจ้าฟรีหรือโดเนทลัดคิวได้จ้า",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_km_bloomerchen-640x360.jpg",
+      "publishedAt": "2026-12-06T08:31:32Z",
+      "scheduledStart": "2026-12-06T08:31:32Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCq8c953KwlPFKeI994WDoug",
+          "name": "Bloomerchen",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 8,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:35.307Z",
+      "updatedAt": "2026-12-06T08:34:35.307Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316439563754",
+      "platform": "twitch",
+      "url": "https://twitch.tv/grinnazeed",
+      "type": "live",
+      "channelId": "UCZ_ioBC1vSPqP5yeGhDFlIg",
+      "channelName": "Grinn Azeed",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "singer",
+      "title": "I got out of my writer's cave, I'm back",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_grinnazeed-640x360.jpg",
+      "publishedAt": "2026-12-06T07:50:05Z",
+      "scheduledStart": "2026-12-06T07:50:05Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCZ_ioBC1vSPqP5yeGhDFlIg",
+          "name": "Grinn Azeed",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:25.937Z",
+      "updatedAt": "2026-12-06T08:34:25.937Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

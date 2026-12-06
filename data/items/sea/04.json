@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:12:39.417Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
     {
       "id": "DMt6mRxKxn0",
@@ -328,6 +328,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
       "updatedAt": "2026-12-05T09:34:33.139Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316439572586",
+      "platform": "twitch",
+      "url": "https://twitch.tv/murushiii",
+      "type": "live",
+      "channelId": "UCuTBTXpSxzf21cJAo7rW6KQ",
+      "channelName": "Murushii",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "💀 | DOGMA SNEAK PEEK + SPOOKY SUNDAY STREAM!",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_murushiii-640x360.jpg",
+      "publishedAt": "2026-12-06T07:52:35Z",
+      "scheduledStart": "2026-12-06T07:52:35Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCuTBTXpSxzf21cJAo7rW6KQ",
+          "name": "Murushii",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 10,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:49.667Z",
+      "updatedAt": "2026-12-06T08:34:49.667Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316439355882",
+      "platform": "twitch",
+      "url": "https://twitch.tv/cynthia_rowena",
+      "type": "live",
+      "channelId": "UCM96L0HabMkeIGyBViLZ4YQ",
+      "channelName": "Cynthia Rowena Ch.",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "เปิดกล้อง ดูไพ่ดูดวงแล้วทำบุญกันด้วยนะ #22",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cynthia_rowena-640x360.jpg",
+      "publishedAt": "2026-12-06T07:01:44Z",
+      "scheduledStart": "2026-12-06T07:01:44Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCM96L0HabMkeIGyBViLZ4YQ",
+          "name": "Cynthia Rowena Ch.",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:26.842Z",
+      "updatedAt": "2026-12-06T08:34:26.842Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3538,7 +3632,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:21.384Z",
-      "updatedAt": "2026-12-06T00:48:02.404Z",
+      "updatedAt": "2026-12-06T08:34:35.307Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

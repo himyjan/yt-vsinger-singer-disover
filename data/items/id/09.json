@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:12:39.417Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
     {
       "id": "PoHghGKU55Q",
@@ -191,6 +191,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316439435114",
+      "platform": "twitch",
+      "url": "https://twitch.tv/raddtrap",
+      "type": "live",
+      "channelId": "UCnwavubhNGv15HlChfaZ2jA",
+      "channelName": "raddtrap",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "So MANY games, so little time aaaaaa | Sub Sunday || !yt !socials !MomCrowdfund",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raddtrap-640x360.jpg",
+      "publishedAt": "2026-12-06T07:21:04Z",
+      "scheduledStart": "2026-12-06T07:21:04Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCnwavubhNGv15HlChfaZ2jA",
+          "name": "raddtrap",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 24,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:43.697Z",
+      "updatedAt": "2026-12-06T08:34:43.697Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "HEn4cj7J3aw",
       "platform": "youtube",
       "type": "live",
@@ -213,7 +260,7 @@
       "isMember": null,
       "actualEnd": "2026-12-06T00:48:09.696Z",
       "duration": 0,
-      "status": "past",
+      "status": "upcoming",
       "category": "premiere",
       "songTitle": "【🔴LIVE】THE FOREST",
       "originalArtist": "Berpetualang Bersama Si @DzeiyaChannel | [Reia Sara Navratna | VTUBERID]",
@@ -233,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T09:34:35.819Z",
-      "updatedAt": "2026-12-06T00:48:09.696Z",
+      "updatedAt": "2026-12-06T08:34:26.842Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

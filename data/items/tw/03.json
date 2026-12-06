@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:12:39.417Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
     {
       "id": "15tH25OZ8gc",
@@ -2118,6 +2118,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "AylTpOG1FNs",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCUpHlZop6XtRw54pedOpwhg",
+      "channelName": "銀白-開心亂搞小藥師",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【絕區零】想不到標題了",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T08:34:43.697Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T08:34:43.697Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCUpHlZop6XtRw54pedOpwhg",
+          "name": "銀白-開心亂搞小藥師",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T00:48:12.500Z",
+      "updatedAt": "2026-12-06T08:34:43.697Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "Pc5ghzraVl8",
       "platform": "youtube",
       "type": "live",
@@ -2366,7 +2413,7 @@
       ],
       "isAi": false,
       "variant": "male_vtuber",
-      "title": "【角神莫】國際絕伊甸",
+      "title": "【角神莫】什麼 我居然要在絕神兵打MT #1",
       "description": null,
       "thumbnail": null,
       "publishedAt": "2026-12-05T09:34:33.139Z",
@@ -2375,8 +2422,8 @@
       "isMember": null,
       "actualEnd": "2026-12-05T09:34:33.139Z",
       "duration": 0,
-      "status": "past",
-      "category": "premiere",
+      "status": "live",
+      "category": "live",
       "songTitle": null,
       "originalArtist": null,
       "isCollab": false,
@@ -2395,7 +2442,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T01:14:36.583Z",
-      "updatedAt": "2026-12-05T09:34:33.139Z",
+      "updatedAt": "2026-12-06T08:35:13.543Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7085,53 +7132,6 @@
       "source": "api",
       "addedAt": "2026-11-28T13:35:20.012Z",
       "updatedAt": "2026-11-28T13:35:20.012Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "AylTpOG1FNs",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCUpHlZop6XtRw54pedOpwhg",
-      "channelName": "銀白-開心亂搞小藥師",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "male",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "【絕區零】想不到標題了",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCUpHlZop6XtRw54pedOpwhg",
-          "name": "銀白-開心亂搞小藥師",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-06T00:48:12.500Z",
-      "updatedAt": "2026-12-06T00:48:12.500Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

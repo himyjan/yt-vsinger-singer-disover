@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:12:39.417Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
     {
       "id": "VtMnYagXXBA",
@@ -375,6 +375,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
       "updatedAt": "2026-12-05T09:34:33.139Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "eMGuyQn5SPY",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCW5aUJJMCFxGrfM-7FHPO3w",
+      "channelName": "不求人",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "黃仁勳只係犯左全天下男人會犯既錯。",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T08:34:43.697Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T08:34:43.697Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCW5aUJJMCFxGrfM-7FHPO3w",
+          "name": "不求人",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T00:48:12.500Z",
+      "updatedAt": "2026-12-06T08:34:43.697Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1266,53 +1313,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "eMGuyQn5SPY",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCW5aUJJMCFxGrfM-7FHPO3w",
-      "channelName": "不求人",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "黃仁勳只係犯左全天下男人會犯既錯。",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCW5aUJJMCFxGrfM-7FHPO3w",
-          "name": "不求人",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-06T00:48:12.500Z",
-      "updatedAt": "2026-12-06T00:48:12.500Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "J5lu6E5iL_c",
       "platform": "youtube",
       "type": "live",
@@ -1355,7 +1355,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-12-06T00:48:05.761Z",
+      "updatedAt": "2026-12-06T08:35:13.543Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1543,7 +1543,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:18.587Z",
-      "updatedAt": "2026-12-05T18:39:18.587Z",
+      "updatedAt": "2026-12-06T08:34:42.294Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

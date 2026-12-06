@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
     {
       "id": "o9ofLtRN4FU",
@@ -187,6 +187,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "322587737945",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kuuciel99",
+      "type": "live",
+      "channelId": "UC_6jqe3krs802vSC2Ht576Q",
+      "channelName": "Kuu Ciel [Vtuber]",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "Hari Minggu VTuber Ngapain Sih? #NTE #NTECreator",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuuciel99-640x360.jpg",
+      "publishedAt": "2026-12-06T08:53:41Z",
+      "scheduledStart": "2026-12-06T08:53:41Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_6jqe3krs802vSC2Ht576Q",
+          "name": "Kuu Ciel [Vtuber]",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 0,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:49.667Z",
+      "updatedAt": "2026-12-06T08:34:49.667Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1504,7 +1551,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:05:11.815Z",
-      "updatedAt": "2026-12-05T18:39:27.005Z",
+      "updatedAt": "2026-12-06T08:34:45.506Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

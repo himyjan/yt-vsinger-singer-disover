@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:12:39.417Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
     {
       "id": "QlHyUuqiIPY",
@@ -93,6 +93,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316389021544",
+      "platform": "twitch",
+      "url": "https://twitch.tv/yvreux",
+      "type": "live",
+      "channelId": "UCJ089VlaJunAo42rGBH9WQQ",
+      "channelName": "Yvreux",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[Drops] Happy birthday Nikki ฅ^•ﻌ•^ฅ",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yvreux-640x360.jpg",
+      "publishedAt": "2026-12-06T07:35:03Z",
+      "scheduledStart": "2026-12-06T07:35:03Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCJ089VlaJunAo42rGBH9WQQ",
+          "name": "Yvreux",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 3,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:49.667Z",
+      "updatedAt": "2026-12-06T08:34:49.667Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -299,7 +346,7 @@
       ],
       "isAi": false,
       "variant": "vtuber",
-      "title": "[ENG/FIL] TORMENT PLAGUE LAND INTENSITY 20 | first: @yourspicyness",
+      "title": "[ENG/FIL] LAST WEEKEND | first: @yourspicyness",
       "description": null,
       "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nasuvt-640x360.jpg",
       "publishedAt": "2026-12-05T11:48:03Z",
@@ -322,12 +369,12 @@
       ],
       "isAcoustic": false,
       "tags": [],
-      "viewCount": 7,
+      "viewCount": 12,
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:31.755Z",
-      "updatedAt": "2026-12-06T00:48:02.404Z",
+      "updatedAt": "2026-12-06T08:34:35.307Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2530,6 +2577,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
       "updatedAt": "2026-11-02T11:59:29.225Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "OrwQPDo4lgU",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCLUmZp46kwJs1YENDLsGV9A",
+      "channelName": "Lyric Ursae",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[Working Stream ] : ทำงานกับหมี + แอบเล่นเกม",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCLUmZp46kwJs1YENDLsGV9A",
+          "name": "Lyric Ursae",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:42.294Z",
+      "updatedAt": "2026-12-06T08:34:42.294Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:12:39.417Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
     {
       "id": "0nuhXoHXm64",
@@ -1785,6 +1785,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
       "updatedAt": "2026-11-27T23:15:34.053Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315759740527",
+      "platform": "twitch",
+      "url": "https://twitch.tv/ragdust1995",
+      "type": "live",
+      "channelId": "UCAxva0NL5K_bPNwlDf3S-Bg",
+      "channelName": "抹布 Rag Dust",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "阿婆基",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ragdust1995-640x360.jpg",
+      "publishedAt": "2026-12-06T06:24:28Z",
+      "scheduledStart": "2026-12-06T06:24:28Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCAxva0NL5K_bPNwlDf3S-Bg",
+          "name": "抹布 Rag Dust",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 18,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:42.294Z",
+      "updatedAt": "2026-12-06T08:34:42.294Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315747933294",
+      "platform": "twitch",
+      "url": "https://twitch.tv/lyynx2022",
+      "type": "live",
+      "channelId": "UCxH9DYqOL1i6CaIM_ZwIy3Q",
+      "channelName": "山山貓",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "早安1800",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lyynx2022-640x360.jpg",
+      "publishedAt": "2026-12-06T02:11:45Z",
+      "scheduledStart": "2026-12-06T02:11:45Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCxH9DYqOL1i6CaIM_ZwIy3Q",
+          "name": "山山貓",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 25,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:35.307Z",
+      "updatedAt": "2026-12-06T08:34:35.307Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6373,7 +6467,54 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:12.127Z",
-      "updatedAt": "2026-12-05T18:39:27.005Z",
+      "updatedAt": "2026-12-06T08:34:45.506Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "8COK9rHnUUA",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCWUQgbMhcrR_OXhZtZ3T6kg",
+      "channelName": "鶴目瑞羽",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【異病偵探 Psycho-Sleuth】pt.7 蒙斯塔爹瓦乃依、咖米搭！(理解)（第五章～）【鶴目瑞羽】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCWUQgbMhcrR_OXhZtZ3T6kg",
+          "name": "鶴目瑞羽",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:42.294Z",
+      "updatedAt": "2026-12-06T08:34:42.294Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6655,7 +6796,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-12-06T00:48:05.761Z",
+      "updatedAt": "2026-12-06T08:35:13.543Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6702,7 +6843,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-12-06T00:48:06.330Z",
+      "updatedAt": "2026-12-06T08:34:25.937Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

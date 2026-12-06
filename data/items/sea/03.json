@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:12:39.417Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
     {
       "id": "47qHYVi6sI4",
@@ -97,6 +97,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316439077482",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kuroganekei",
+      "type": "live",
+      "channelId": "UCqUeOUQ3vy9cTIx1bq7Cvnw",
+      "channelName": "Kurogane Kei",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "What is different this time? | Action/Puzzle: Casual/Story.",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuroganekei-640x360.jpg",
+      "publishedAt": "2026-12-06T06:00:40Z",
+      "scheduledStart": "2026-12-06T06:00:40Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCqUeOUQ3vy9cTIx1bq7Cvnw",
+          "name": "Kurogane Kei",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:42.294Z",
+      "updatedAt": "2026-12-06T08:34:42.294Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316438019818",
       "platform": "twitch",
       "url": "https://twitch.tv/shirogane_haruyuki",
@@ -117,9 +164,9 @@
       "publishedAt": "2026-12-06T00:55:15Z",
       "scheduledStart": "2026-12-06T00:55:15Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T08:34:25.937Z",
+      "duration": 27550,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T00:48:06.330Z",
-      "updatedAt": "2026-12-06T00:48:06.330Z",
+      "updatedAt": "2026-12-06T08:34:25.937Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2870,6 +2917,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "8H6_oaUi1yk",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCXN6Yf7IvPjeT9cL7JV9Tbg",
+      "channelName": "DragonFangVT",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "Shaking the wood w/ @Ryzerik",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCXN6Yf7IvPjeT9cL7JV9Tbg",
+          "name": "DragonFangVT",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:35:13.543Z",
+      "updatedAt": "2026-12-06T08:35:13.543Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "mhG1hPP9Los",
       "platform": "youtube",
       "type": "live",
@@ -2912,7 +3006,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:31.755Z",
-      "updatedAt": "2026-12-06T00:48:02.404Z",
+      "updatedAt": "2026-12-06T08:34:35.307Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3006,7 +3100,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T00:48:05.761Z",
-      "updatedAt": "2026-12-06T00:48:05.761Z",
+      "updatedAt": "2026-12-06T08:35:13.543Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

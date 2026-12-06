@@ -1,7 +1,101 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T09:59:04.608Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
+    {
+      "id": "UL9xC5cyEhg",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCthfPvgJ-LFYoq8o72tlCcg",
+      "channelName": "Den癲電 Ch.",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【DEN遊玩】閒蘿牌局🔋不想抽到粑粑牌！ #桃源深處有人家",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T08:34:35.307Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T08:34:35.307Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCthfPvgJ-LFYoq8o72tlCcg",
+          "name": "Den癲電 Ch.",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:29.421Z",
+      "updatedAt": "2026-12-06T08:34:35.307Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "322629135322",
+      "platform": "twitch",
+      "url": "https://twitch.tv/tetsuya_shin",
+      "type": "live",
+      "channelId": "UCybUc9A6vIHPNN_pzebSyXw",
+      "channelName": "tetsuya_shin",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🌱 ⋮ konfi mistria -> personaaa",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tetsuya_shin-640x360.jpg",
+      "publishedAt": "2026-12-06T05:46:07Z",
+      "scheduledStart": "2026-12-06T05:46:07Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCybUc9A6vIHPNN_pzebSyXw",
+          "name": "tetsuya_shin",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 32,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:25.937Z",
+      "updatedAt": "2026-12-06T08:34:25.937Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316400511209",
       "platform": "twitch",
@@ -568,53 +662,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
       "updatedAt": "2026-10-31T10:13:08.637Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "UL9xC5cyEhg",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCthfPvgJ-LFYoq8o72tlCcg",
-      "channelName": "Den癲電 Ch.",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "unknown",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【DEN遊玩】閒蘿牌局🔋不想抽到粑粑牌！ #桃源深處有人家",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCthfPvgJ-LFYoq8o72tlCcg",
-          "name": "Den癲電 Ch.",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-05T09:34:29.421Z",
-      "updatedAt": "2026-12-05T09:34:29.421Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:12:39.417Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
     {
       "id": "eKDd4unR8Yg",
@@ -1930,6 +1930,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316388881384",
+      "platform": "twitch",
+      "url": "https://twitch.tv/twotwo777",
+      "type": "live",
+      "channelId": "UCGZnZi6U1vFDXU46O3VomjA",
+      "channelName": "萬萬丶",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "ᘏ⑅ᘏ ₊ * 12/6 不小心睡著了 !斗內｜ ꉂ ˶ᵒ ᵕ ˂˶ ฅ｜ @twotwo777 ｜⋆ ·ฺ. ₊˚ ᘏ⑅ᘏ",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_twotwo777-640x360.jpg",
+      "publishedAt": "2026-12-06T06:49:34Z",
+      "scheduledStart": "2026-12-06T06:49:34Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCGZnZi6U1vFDXU46O3VomjA",
+          "name": "萬萬丶",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 44,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:49.667Z",
+      "updatedAt": "2026-12-06T08:34:49.667Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315759412079",
+      "platform": "twitch",
+      "url": "https://twitch.tv/vtuberbanana",
+      "type": "live",
+      "channelId": "UCSQWqFoh4IbI4RMxYo35esw",
+      "channelName": "香蕉哈德斯芬",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "🍌2026-12-06🍌繼續刷刷┃ !簽到 !點歌┃魔獸世界：永恆┃ft. @haruakira0119",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vtuberbanana-640x360.jpg",
+      "publishedAt": "2026-12-06T04:05:25Z",
+      "scheduledStart": "2026-12-06T04:05:25Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCSQWqFoh4IbI4RMxYo35esw",
+          "name": "香蕉哈德斯芬",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 9,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:25.937Z",
+      "updatedAt": "2026-12-06T08:34:25.937Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315781647216",
       "platform": "twitch",
       "url": "https://twitch.tv/annasweetsvt",
@@ -1950,9 +2044,9 @@
       "publishedAt": "2026-12-05T23:38:16Z",
       "scheduledStart": "2026-12-05T23:38:16Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T08:35:13.543Z",
+      "duration": 32217,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1972,7 +2066,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T00:48:05.761Z",
-      "updatedAt": "2026-12-06T00:48:05.761Z",
+      "updatedAt": "2026-12-06T08:35:13.543Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7485,7 +7579,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-12-06T00:48:06.330Z",
+      "updatedAt": "2026-12-06T08:34:25.937Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7817,7 +7911,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:33.129Z",
-      "updatedAt": "2026-12-06T00:48:02.404Z",
+      "updatedAt": "2026-12-06T08:34:35.307Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7911,7 +8005,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-12-06T00:48:02.404Z",
+      "updatedAt": "2026-12-06T08:34:35.307Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -8052,7 +8146,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
-      "updatedAt": "2026-12-06T00:48:02.404Z",
+      "updatedAt": "2026-12-06T08:34:35.307Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

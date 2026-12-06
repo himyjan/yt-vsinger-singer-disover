@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
     {
       "id": "rAXC8-Qf83U",
@@ -328,6 +328,59 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
       "updatedAt": "2026-12-02T14:05:15.366Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316417593577",
+      "platform": "twitch",
+      "url": "https://twitch.tv/acrivos",
+      "type": "live",
+      "channelId": "UCkZT-iHztYzUzHj36yjLMEA",
+      "channelName": "Acrivos",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Farming Ice with lasers | Blood and Ice Expansion 🩸❄️",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_acrivos-640x360.jpg",
+      "publishedAt": "2026-12-06T07:56:12Z",
+      "scheduledStart": "2026-12-06T07:56:12Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCkZT-iHztYzUzHj36yjLMEA",
+          "name": "Acrivos",
+          "kind": "virtual",
+          "region": "id"
+        },
+        {
+          "channelId": null,
+          "name": "lasers",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 5,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:42.294Z",
+      "updatedAt": "2026-12-06T08:34:42.294Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

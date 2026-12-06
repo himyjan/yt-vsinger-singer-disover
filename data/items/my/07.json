@@ -1,7 +1,101 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
+    {
+      "id": "316389262952",
+      "platform": "twitch",
+      "url": "https://twitch.tv/mofusakura",
+      "type": "live",
+      "channelId": "UCcpBPZKYO3XkFyH_JjQsGEA",
+      "channelName": "Mofu Ch. さくら もふ",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "[DROPS] ANOTHER DAY, ANOTHER GAMBA!",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mofusakura-640x360.jpg",
+      "publishedAt": "2026-12-06T08:48:00Z",
+      "scheduledStart": "2026-12-06T08:48:00Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCcpBPZKYO3XkFyH_JjQsGEA",
+          "name": "Mofu Ch. さくら もふ",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 24,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:43.697Z",
+      "updatedAt": "2026-12-06T08:34:43.697Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316417073385",
+      "platform": "twitch",
+      "url": "https://twitch.tv/zakurou40",
+      "type": "live",
+      "channelId": "UCdvca9gv6-2HYX9W_BbEGQA",
+      "channelName": "檀裳 zakurou",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【REPO】午安~ 吃完午餐久違REPO~",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zakurou40-640x360.jpg",
+      "publishedAt": "2026-12-06T05:34:30Z",
+      "scheduledStart": "2026-12-06T05:34:30Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCdvca9gv6-2HYX9W_BbEGQA",
+          "name": "檀裳 zakurou",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 11,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:49.667Z",
+      "updatedAt": "2026-12-06T08:34:49.667Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316384701544",
       "platform": "twitch",

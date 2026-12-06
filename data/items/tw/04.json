@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:12:39.417Z",
+  "generatedAt": "2026-12-06T08:58:56.953Z",
   "items": [
     {
       "id": "qJHJes0xNAM",
@@ -1503,6 +1503,53 @@
       "source": "api",
       "addedAt": "2026-10-31T18:28:58.720Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316819009394",
+      "platform": "twitch",
+      "url": "https://twitch.tv/nidnid07",
+      "type": "live",
+      "channelId": "UC-zb5x9qibhXiwlBOYhjvwA",
+      "channelName": "Nid",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "倒數的基礎練習 | 雙平台直播   | 目標明年也要參加水餃盃   |  請幫我按個追隨謝謝 | @NIDNID07",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nidnid07-640x360.jpg",
+      "publishedAt": "2026-12-06T04:15:16Z",
+      "scheduledStart": "2026-12-06T04:15:16Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-zb5x9qibhXiwlBOYhjvwA",
+          "name": "Nid",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 19,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:42.294Z",
+      "updatedAt": "2026-12-06T08:34:42.294Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6199,6 +6246,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "53ZX-XNimIU",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCH6hPGk10X9GQZr9ZeHwflg",
+      "channelName": "多洛莉絲 Dolores ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "⚰️11/30- 12/06週表💜 抱抱！！",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCH6hPGk10X9GQZr9ZeHwflg",
+          "name": "多洛莉絲 Dolores ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:26.842Z",
+      "updatedAt": "2026-12-06T08:34:26.842Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "8DaVrGTsA4Q",
       "platform": "youtube",
       "type": "live",
@@ -6476,7 +6570,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.693Z",
-      "updatedAt": "2026-12-06T00:48:06.330Z",
+      "updatedAt": "2026-12-06T08:34:25.937Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6523,7 +6617,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T18:17:25.570Z",
-      "updatedAt": "2026-12-06T00:48:11.519Z",
+      "updatedAt": "2026-12-06T08:34:42.294Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
