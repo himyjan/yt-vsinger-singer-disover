@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T18:04:25.649Z",
   "items": [
     {
       "id": "dDiG_ixrbgY",
@@ -144,6 +144,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316390527080",
+      "platform": "twitch",
+      "url": "https://twitch.tv/chuwit_number7",
+      "type": "live",
+      "channelId": "UC7OVCd4dKcrwjuALgfj2n5A",
+      "channelName": "Chuwit 1-1 Ch.",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[LIVE!] (The Last December)  = 7/31",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chuwit_number7-640x360.jpg",
+      "publishedAt": "2026-12-06T14:36:28Z",
+      "scheduledStart": "2026-12-06T14:36:28Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC7OVCd4dKcrwjuALgfj2n5A",
+          "name": "Chuwit 1-1 Ch.",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:28.554Z",
+      "updatedAt": "2026-12-06T17:41:28.554Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316441129450",
+      "platform": "twitch",
+      "url": "https://twitch.tv/casualhexagons",
+      "type": "live",
+      "channelId": "UCcwP_t-3UZ7qeGszqRChF-A",
+      "channelName": "CasualHexagons",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[EN/FIL] I MISSED YOU. | 7-93: Free For All | !discord !diaries | FIRST: @axiomatism",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_casualhexagons-640x360.jpg",
+      "publishedAt": "2026-12-06T13:35:38Z",
+      "scheduledStart": "2026-12-06T13:35:38Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCcwP_t-3UZ7qeGszqRChF-A",
+          "name": "CasualHexagons",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 6,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:28.554Z",
+      "updatedAt": "2026-12-06T17:41:28.554Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316388912872",
       "platform": "twitch",
       "url": "https://twitch.tv/kurix_tooper",
@@ -164,9 +258,9 @@
       "publishedAt": "2026-12-06T07:00:25Z",
       "scheduledStart": "2026-12-06T07:00:25Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T17:41:18.840Z",
+      "duration": 38453,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T08:34:25.937Z",
-      "updatedAt": "2026-12-06T08:34:25.937Z",
+      "updatedAt": "2026-12-06T17:41:18.840Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3503,7 +3597,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:21.384Z",
-      "updatedAt": "2026-12-06T08:34:35.307Z",
+      "updatedAt": "2026-12-06T17:41:21.275Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

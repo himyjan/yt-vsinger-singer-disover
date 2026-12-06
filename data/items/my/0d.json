@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T18:04:25.649Z",
   "items": [
     {
       "id": "913ZKnn-pbs",
@@ -164,9 +164,9 @@
       "publishedAt": "2026-12-06T07:38:29Z",
       "scheduledStart": "2026-12-06T07:38:29Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T17:41:21.275Z",
+      "duration": 36172,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T08:34:35.307Z",
-      "updatedAt": "2026-12-06T08:34:35.307Z",
+      "updatedAt": "2026-12-06T17:41:21.275Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -855,6 +855,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "1tGE_fdtwO0",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCfJ2jtvboVl9s3LItgcMjPQ",
+      "channelName": "Mifflue Azuna 🍡【Project Orbit】",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "Ranch Time !! Blind playthrough 【The Legend of Zelda: Ocarina of Time】 EP 3",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCfJ2jtvboVl9s3LItgcMjPQ",
+          "name": "Mifflue Azuna 🍡【Project Orbit】",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:21.087Z",
+      "updatedAt": "2026-12-06T17:41:21.087Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "97cXdBJk624",
       "platform": "youtube",
       "type": "live",
@@ -897,7 +944,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-03T17:04:59.865Z",
-      "updatedAt": "2026-12-03T17:04:59.865Z",
+      "updatedAt": "2026-12-06T17:41:18.772Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

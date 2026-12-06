@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T18:04:25.649Z",
   "items": [
     {
       "id": "47qHYVi6sI4",
@@ -97,6 +97,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316418122729",
+      "platform": "twitch",
+      "url": "https://twitch.tv/okayube",
+      "type": "live",
+      "channelId": "UCMFKcOp9bA1rHPEPwP_KSiQ",
+      "channelName": "Ube",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "late night ubes【Ube Corner】",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_okayube-640x360.jpg",
+      "publishedAt": "2026-12-06T10:13:07Z",
+      "scheduledStart": "2026-12-06T10:13:07Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCMFKcOp9bA1rHPEPwP_KSiQ",
+          "name": "Ube",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 19,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:21.275Z",
+      "updatedAt": "2026-12-06T17:41:21.275Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316439077482",
       "platform": "twitch",
       "url": "https://twitch.tv/kuroganekei",
@@ -117,9 +164,9 @@
       "publishedAt": "2026-12-06T06:00:40Z",
       "scheduledStart": "2026-12-06T06:00:40Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T17:41:28.307Z",
+      "duration": 42048,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T08:34:42.294Z",
-      "updatedAt": "2026-12-06T08:34:42.294Z",
+      "updatedAt": "2026-12-06T17:41:28.307Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2959,7 +3006,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T08:35:13.543Z",
-      "updatedAt": "2026-12-06T08:35:13.543Z",
+      "updatedAt": "2026-12-06T17:41:21.883Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3006,7 +3053,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:31.755Z",
-      "updatedAt": "2026-12-06T08:34:35.307Z",
+      "updatedAt": "2026-12-06T17:41:21.275Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

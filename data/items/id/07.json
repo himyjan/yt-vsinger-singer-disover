@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T18:04:25.649Z",
   "items": [
     {
       "id": "3TxNKzCYIDU",
@@ -93,6 +93,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:19.448Z",
       "updatedAt": "2026-11-30T11:07:45.603Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "8G4nQqMT4ys",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCMCBdyUhjf372hVCKDxoh8w",
+      "channelName": "Airi Cordelia Ch. 🐠🌊",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【COVER】If I could be a constellation (Indonesian ver.) / Airi Cordelia",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T17:41:28.554Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T17:41:28.554Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": "If I could be a constellation (Indonesian ver.) / Airi Cordelia",
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCMCBdyUhjf372hVCKDxoh8w",
+          "name": "Airi Cordelia Ch. 🐠🌊",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:26.842Z",
+      "updatedAt": "2026-12-06T17:41:28.554Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1133,20 +1180,20 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "8G4nQqMT4ys",
+      "id": "VaYzI6j2NjA",
       "platform": "youtube",
       "type": "live",
-      "channelId": "UCMCBdyUhjf372hVCKDxoh8w",
-      "channelName": "Airi Cordelia Ch. 🐠🌊",
+      "channelId": "UCkVqYiNZw4py4u2mV8uwk9w",
+      "channelName": "Uriel Mavis Ch. 【Lighthouse Live】",
       "channelKind": "virtual",
       "region": "id",
-      "gender": "male",
+      "gender": "female",
       "languages": [
         "id"
       ],
       "isAi": false,
-      "variant": "male_vtuber",
-      "title": "【COVER】If I could be a constellation (Indonesian ver.) / Airi Cordelia",
+      "variant": "female_vtuber",
+      "title": "Uriel Mavis Ch. 【Lighthouse Live】 Live Stream",
       "description": null,
       "thumbnail": null,
       "publishedAt": null,
@@ -1157,13 +1204,13 @@
       "duration": null,
       "status": "upcoming",
       "category": "premiere",
-      "songTitle": "If I could be a constellation (Indonesian ver.) / Airi Cordelia",
+      "songTitle": null,
       "originalArtist": null,
       "isCollab": false,
       "collaborators": [
         {
-          "channelId": "UCMCBdyUhjf372hVCKDxoh8w",
-          "name": "Airi Cordelia Ch. 🐠🌊",
+          "channelId": "UCkVqYiNZw4py4u2mV8uwk9w",
+          "name": "Uriel Mavis Ch. 【Lighthouse Live】",
           "kind": "virtual",
           "region": "id"
         }
@@ -1174,8 +1221,8 @@
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
-      "addedAt": "2026-12-06T08:34:26.842Z",
-      "updatedAt": "2026-12-06T08:34:26.842Z",
+      "addedAt": "2026-12-06T17:41:21.275Z",
+      "updatedAt": "2026-12-06T17:41:21.275Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

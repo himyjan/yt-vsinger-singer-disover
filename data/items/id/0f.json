@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T18:04:25.649Z",
   "items": [
     {
       "id": "rAXC8-Qf83U",
@@ -332,6 +332,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "XuCuyalCJIE",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UChPDbSFFQAngGIQ9XvLOHxQ",
+      "channelName": "Abe Sama Ch.",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【Slay The Princess】selamatkan atau....?",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T17:41:28.307Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T17:41:28.307Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UChPDbSFFQAngGIQ9XvLOHxQ",
+          "name": "Abe Sama Ch.",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:39.821Z",
+      "updatedAt": "2026-12-06T17:41:28.307Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316417593577",
       "platform": "twitch",
       "url": "https://twitch.tv/acrivos",
@@ -352,9 +399,9 @@
       "publishedAt": "2026-12-06T07:56:12Z",
       "scheduledStart": "2026-12-06T07:56:12Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T17:41:28.307Z",
+      "duration": 35116,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -380,7 +427,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T08:34:42.294Z",
-      "updatedAt": "2026-12-06T08:34:42.294Z",
+      "updatedAt": "2026-12-06T17:41:28.307Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1366,53 +1413,6 @@
       "source": "api",
       "addedAt": "2026-10-24T15:54:59.721Z",
       "updatedAt": "2026-11-30T01:53:11.621Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "XuCuyalCJIE",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UChPDbSFFQAngGIQ9XvLOHxQ",
-      "channelName": "Abe Sama Ch.",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "male",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "【Slay The Princess】selamatkan atau....?",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UChPDbSFFQAngGIQ9XvLOHxQ",
-          "name": "Abe Sama Ch.",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-01T16:29:39.821Z",
-      "updatedAt": "2026-12-01T16:29:39.821Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T18:04:25.649Z",
   "items": [
     {
       "id": "laSJQjHKKl0",
@@ -1950,9 +1950,9 @@
       "publishedAt": "2026-12-05T13:16:04Z",
       "scheduledStart": "2026-12-05T13:16:04Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T17:41:21.883Z",
+      "duration": 102317,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1972,7 +1972,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:32.736Z",
-      "updatedAt": "2026-12-06T08:35:13.543Z",
+      "updatedAt": "2026-12-06T17:41:21.883Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6848,7 +6848,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-06T08:34:25.937Z",
+      "updatedAt": "2026-12-06T17:41:18.840Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7271,7 +7271,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.693Z",
-      "updatedAt": "2026-12-06T08:34:25.937Z",
+      "updatedAt": "2026-12-06T17:41:18.840Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7365,7 +7365,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
-      "updatedAt": "2026-12-06T08:34:35.307Z",
+      "updatedAt": "2026-12-06T17:41:21.275Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7459,7 +7459,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-27T14:43:52.802Z",
-      "updatedAt": "2026-12-06T08:34:25.937Z",
+      "updatedAt": "2026-12-06T17:41:18.840Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7651,6 +7651,100 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-12-05T18:39:35.056Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "pbErPiv2JzU",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCL6jgwybTsbJeGZRBM1ctNg",
+      "channelName": "燈源火",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【遊戲連動】詐騙模擬器，邀請來了那個黑夜帝王，教我怎麼騙人！feat.蓋爾#新人vtuber #台V",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCL6jgwybTsbJeGZRBM1ctNg",
+          "name": "燈源火",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:21.087Z",
+      "updatedAt": "2026-12-06T17:41:21.087Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "sq0p9GgKtLQ",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCUhP5tDqyivUMH2so81BlZQ",
+      "channelName": "立花TachiDaMo Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "標題不符の雜談｜好久不見 #vtuber #中文Vtuber​ #雜談 #初見歡迎",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCUhP5tDqyivUMH2so81BlZQ",
+          "name": "立花TachiDaMo Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:18.840Z",
+      "updatedAt": "2026-12-06T17:41:18.840Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

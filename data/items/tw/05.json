@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T13:56:37.858Z",
+  "generatedAt": "2026-12-06T18:04:25.649Z",
   "items": [
     {
       "id": "uV_cVFVpQx8",
@@ -1695,6 +1695,153 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "2nyYvm7RsnM",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCR3CHwRr63QzhHBBLQG54Mw",
+      "channelName": "小頡Jyeness",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【女神異聞錄 3 Reload】特別課外活動部【小頡Jyeness】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T17:41:28.554Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T17:41:28.554Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCR3CHwRr63QzhHBBLQG54Mw",
+          "name": "小頡Jyeness",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:26.842Z",
+      "updatedAt": "2026-12-06T17:41:28.554Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315749166958",
+      "platform": "twitch",
+      "url": "https://twitch.tv/mashiro_14067",
+      "type": "live",
+      "channelId": "UC_nMaPrSxht1oiQjqOquttg",
+      "channelName": "麻糬熊熊",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "12/6 健康的偷蛋國王又來啦 | Aniimo | @mashiro_14067 | ʕ·ᴥ·ʔ",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mashiro_14067-640x360.jpg",
+      "publishedAt": "2026-12-06T11:05:59Z",
+      "scheduledStart": "2026-12-06T11:05:59Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_nMaPrSxht1oiQjqOquttg",
+          "name": "麻糬熊熊",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 26,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:28.307Z",
+      "updatedAt": "2026-12-06T17:41:28.307Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315783142640",
+      "platform": "twitch",
+      "url": "https://twitch.tv/ren0809k",
+      "type": "live",
+      "channelId": "UCgFfIQzgZn-kTKLlRLlMzSQ",
+      "channelName": "Ren",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "[中文/En] 12/6 快打爬分 @ren0809k ◆ 看臺記得安裝7tv｜!RX計畫 !7tv !youtube !Exitlag",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ren0809k-640x360.jpg",
+      "publishedAt": "2026-12-06T10:54:22Z",
+      "scheduledStart": "2026-12-06T10:54:22Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCgFfIQzgZn-kTKLlRLlMzSQ",
+          "name": "Ren",
+          "kind": "virtual",
+          "region": "tw"
+        },
+        {
+          "channelId": null,
+          "name": "計畫 !7tv !youtube !Exitlag",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 793,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:21.883Z",
+      "updatedAt": "2026-12-06T17:41:21.883Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316882635635",
       "platform": "twitch",
       "url": "https://twitch.tv/hizumi_y",
@@ -1715,9 +1862,9 @@
       "publishedAt": "2026-12-06T08:13:01Z",
       "scheduledStart": "2026-12-06T08:13:01Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T17:41:18.772Z",
+      "duration": 34097,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1737,7 +1884,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T08:34:49.667Z",
-      "updatedAt": "2026-12-06T08:34:49.667Z",
+      "updatedAt": "2026-12-06T17:41:18.772Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -5731,53 +5878,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "2nyYvm7RsnM",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCR3CHwRr63QzhHBBLQG54Mw",
-      "channelName": "小頡Jyeness",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "male",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "【女神異聞錄 3 Reload】特別課外活動部【小頡Jyeness】",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCR3CHwRr63QzhHBBLQG54Mw",
-          "name": "小頡Jyeness",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-06T08:34:26.842Z",
-      "updatedAt": "2026-12-06T08:34:26.842Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "315726621678",
       "platform": "twitch",
       "type": "live",
@@ -6337,7 +6437,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.693Z",
-      "updatedAt": "2026-12-06T08:34:25.937Z",
+      "updatedAt": "2026-12-06T17:41:18.840Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6525,7 +6625,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-12-06T08:34:45.506Z",
+      "updatedAt": "2026-12-06T17:41:23.402Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6765,6 +6865,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "SzoM3uqY8dA",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCINtjxX0IZnen8ixDwiYvTg",
+      "channelName": "Jelena De Lune",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Jelena De Lune的即時串流",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCINtjxX0IZnen8ixDwiYvTg",
+          "name": "Jelena De Lune",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:28.307Z",
+      "updatedAt": "2026-12-06T17:41:28.307Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "vVxHce3wADM",
       "platform": "youtube",
       "type": "live",
@@ -6854,7 +7001,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-06T08:34:25.937Z",
+      "updatedAt": "2026-12-06T17:41:18.840Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

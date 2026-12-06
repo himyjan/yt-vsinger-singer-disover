@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T18:04:25.649Z",
   "items": [
     {
       "id": "_DETkWcliK0",
@@ -1691,6 +1691,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315749774190",
+      "platform": "twitch",
+      "url": "https://twitch.tv/musha0324",
+      "type": "live",
+      "channelId": "UCf1ekJSpYViVDw8NjDUi0ZA",
+      "channelName": "穆夏夏 MuSha Official",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[ 穆夏夏 ] 看要做啥 開到想睡",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_musha0324-640x360.jpg",
+      "publishedAt": "2026-12-06T15:01:33Z",
+      "scheduledStart": "2026-12-06T15:01:33Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCf1ekJSpYViVDw8NjDUi0ZA",
+          "name": "穆夏夏 MuSha Official",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 173,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:18.772Z",
+      "updatedAt": "2026-12-06T17:41:18.772Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6463,7 +6510,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-12-01T00:16:22.251Z",
+      "updatedAt": "2026-12-06T17:41:18.840Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6510,7 +6557,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:41.206Z",
-      "updatedAt": "2026-12-06T08:34:49.667Z",
+      "updatedAt": "2026-12-06T17:41:18.772Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6891,6 +6938,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "eGi-xFD4JDI",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCj76pRLEg2JHwDwJJXvZtSw",
+      "channelName": "酒樂霧子 Kiriko Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【三周年】酒鬼降臨三周年！今年也要快樂的喝酒欸【酒樂霧子 | Shuraku Kiriko】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCj76pRLEg2JHwDwJJXvZtSw",
+          "name": "酒樂霧子 Kiriko Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:21.883Z",
+      "updatedAt": "2026-12-06T17:41:21.883Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "FeQvXhkpa14",
       "platform": "youtube",
       "type": "live",
@@ -7215,7 +7309,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-12-06T08:34:25.937Z",
+      "updatedAt": "2026-12-06T17:41:18.840Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7309,7 +7403,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-06T08:34:35.307Z",
+      "updatedAt": "2026-12-06T17:41:21.275Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T18:04:25.649Z",
   "items": [
     {
       "id": "l0FrZeZCe0k",
@@ -238,6 +238,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316441682922",
+      "platform": "twitch",
+      "url": "https://twitch.tv/tokimarutohru",
+      "type": "live",
+      "channelId": "UCTL79EtYkU5x-YQEHaJ10Cw",
+      "channelName": "Tokimaru Tohru Ch. ( とおる )",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "[18+] Cutting freebies out and maybe Deadlock if there's still time | EN/JP a little | !hug !lurk !discord",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tokimarutohru-640x360.jpg",
+      "publishedAt": "2026-12-06T16:05:26Z",
+      "scheduledStart": "2026-12-06T16:05:26Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCTL79EtYkU5x-YQEHaJ10Cw",
+          "name": "Tokimaru Tohru Ch. ( とおる )",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 7,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:21.883Z",
+      "updatedAt": "2026-12-06T17:41:21.883Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316388937576",
       "platform": "twitch",
       "url": "https://twitch.tv/septhsch",
@@ -258,9 +305,9 @@
       "publishedAt": "2026-12-06T07:07:53Z",
       "scheduledStart": "2026-12-06T07:07:53Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T17:41:28.307Z",
+      "duration": 38015,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -280,7 +327,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T08:34:42.294Z",
-      "updatedAt": "2026-12-06T08:34:42.294Z",
+      "updatedAt": "2026-12-06T17:41:28.307Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

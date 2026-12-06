@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-06T18:04:25.649Z",
   "items": [
     {
       "id": "lvX_EFrafyA",
@@ -422,6 +422,53 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "runr_pS6cG4",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCE8b1BywujYbTfVG8Zzw42w",
+      "channelName": "凱婷 Hoiting ch.",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【涼茶王】濕熱的陳凱婷重生成為涼茶王!!! Ft.【陳凱婷】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T17:41:28.307Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T17:41:28.307Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCE8b1BywujYbTfVG8Zzw42w",
+          "name": "凱婷 Hoiting ch.",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-03T17:05:07.781Z",
+      "updatedAt": "2026-12-06T17:41:28.307Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1077,53 +1124,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
       "updatedAt": "2026-12-05T18:39:35.056Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "runr_pS6cG4",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCE8b1BywujYbTfVG8Zzw42w",
-      "channelName": "凱婷 Hoiting ch.",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【涼茶王】濕熱的陳凱婷重生成為涼茶王!!! Ft.【陳凱婷】",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCE8b1BywujYbTfVG8Zzw42w",
-          "name": "凱婷 Hoiting ch.",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-03T17:05:07.781Z",
-      "updatedAt": "2026-12-03T17:05:07.781Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

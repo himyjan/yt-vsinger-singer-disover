@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T18:04:25.649Z",
   "items": [
     {
       "id": "DMt6mRxKxn0",
@@ -332,6 +332,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "DVBcERsLcA8",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCRNJOb6iROvOKqWiB9H1lBg",
+      "channelName": "JayVounter",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "&quot;ม่านฝัน&quot; (Fansong of #อโยธยาเอยาวดี) | JayVounter X @XetsuVibeENT  Cover",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T17:41:21.275Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T17:41:21.275Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCRNJOb6iROvOKqWiB9H1lBg",
+          "name": "JayVounter",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:21.384Z",
+      "updatedAt": "2026-12-06T17:41:21.275Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316439572586",
       "platform": "twitch",
       "url": "https://twitch.tv/murushiii",
@@ -352,9 +399,9 @@
       "publishedAt": "2026-12-06T07:52:35Z",
       "scheduledStart": "2026-12-06T07:52:35Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T17:41:18.772Z",
+      "duration": 35323,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -374,7 +421,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T08:34:49.667Z",
-      "updatedAt": "2026-12-06T08:34:49.667Z",
+      "updatedAt": "2026-12-06T17:41:18.772Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -399,9 +446,9 @@
       "publishedAt": "2026-12-06T07:01:44Z",
       "scheduledStart": "2026-12-06T07:01:44Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T17:41:28.554Z",
+      "duration": 38384,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -421,7 +468,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T08:34:26.842Z",
-      "updatedAt": "2026-12-06T08:34:26.842Z",
+      "updatedAt": "2026-12-06T17:41:28.554Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3543,6 +3590,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "_KV0jlylH1Q",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCx-794HAMtHCZBnV_GSdduA",
+      "channelName": "Renncia",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【Live】แล้วมา | Renncia",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCx-794HAMtHCZBnV_GSdduA",
+          "name": "Renncia",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:21.087Z",
+      "updatedAt": "2026-12-06T17:41:21.087Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "0luc0JQ8QBY",
       "platform": "youtube",
       "type": "live",
@@ -3562,7 +3656,7 @@
       "publishedAt": null,
       "scheduledStart": "2028-06-30T15:45:00.000Z",
       "actualStart": null,
-      "isMember": false,
+      "isMember": null,
       "actualEnd": null,
       "duration": null,
       "status": "upcoming",
@@ -3585,16 +3679,16 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
-      "updatedAt": "2026-11-02T11:59:29.225Z",
+      "updatedAt": "2026-12-06T17:41:28.554Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "DVBcERsLcA8",
+      "id": "m0Sis0afmK8",
       "platform": "youtube",
       "type": "live",
-      "channelId": "UCRNJOb6iROvOKqWiB9H1lBg",
-      "channelName": "JayVounter",
+      "channelId": "UCvCbeK1g1cKhXLPSxh_4PIA",
+      "channelName": "Ascending P",
       "channelKind": "virtual",
       "region": "sea",
       "gender": "unknown",
@@ -3603,7 +3697,7 @@
       ],
       "isAi": false,
       "variant": "vtuber",
-      "title": "&quot;ม่านฝัน&quot; (Fansong of #อโยธยาเอยาวดี) | JayVounter X @XetsuVibeENT  Cover",
+      "title": "[BlueArchive72] ไกปู | เลิกดองแชท12",
       "description": null,
       "thumbnail": null,
       "publishedAt": null,
@@ -3619,8 +3713,8 @@
       "isCollab": false,
       "collaborators": [
         {
-          "channelId": "UCRNJOb6iROvOKqWiB9H1lBg",
-          "name": "JayVounter",
+          "channelId": "UCvCbeK1g1cKhXLPSxh_4PIA",
+          "name": "Ascending P",
           "kind": "virtual",
           "region": "sea"
         }
@@ -3631,8 +3725,8 @@
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
-      "addedAt": "2026-12-04T09:08:21.384Z",
-      "updatedAt": "2026-12-06T08:34:35.307Z",
+      "addedAt": "2026-12-06T17:41:18.840Z",
+      "updatedAt": "2026-12-06T17:41:18.840Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

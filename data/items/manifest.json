@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T13:56:37.858Z",
+  "generatedAt": "2026-12-06T18:04:25.649Z",
   "regions": [
     {
       "code": "jp",
@@ -24,7 +24,7 @@
         "0e",
         "0f"
       ],
-      "items": 11542
+      "items": 11686
     },
     {
       "code": "cn",
@@ -72,7 +72,7 @@
         "0e",
         "0f"
       ],
-      "items": 2537
+      "items": 2567
     },
     {
       "code": "hk",
@@ -120,7 +120,7 @@
         "0e",
         "0f"
       ],
-      "items": 108
+      "items": 110
     },
     {
       "code": "en",
@@ -144,7 +144,7 @@
         "0e",
         "0f"
       ],
-      "items": 12602
+      "items": 13036
     },
     {
       "code": "id",
@@ -168,7 +168,7 @@
         "0e",
         "0f"
       ],
-      "items": 469
+      "items": 474
     },
     {
       "code": "my",
@@ -192,7 +192,7 @@
         "0e",
         "0f"
       ],
-      "items": 320
+      "items": 328
     },
     {
       "code": "sea",
@@ -216,7 +216,7 @@
         "0e",
         "0f"
       ],
-      "items": 1098
+      "items": 1131
     },
     {
       "code": "unknown",
@@ -240,13 +240,13 @@
         "0e",
         "0f"
       ],
-      "items": 5478
+      "items": 5735
     }
   ],
   "counts": {
-    "total": 34664,
-    "live": 918,
-    "upcoming": 1512
+    "total": 35577,
+    "live": 1239,
+    "upcoming": 1533
   },
   "liveParts": [
     "live.json"

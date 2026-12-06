@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T18:04:25.649Z",
   "items": [
     {
       "id": "Fx_yVdv-4F8",
@@ -238,6 +238,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316391041768",
+      "platform": "twitch",
+      "url": "https://twitch.tv/nocuttsu",
+      "type": "live",
+      "channelId": "UClsUbiwO5-oPbQUXjbsTpjg",
+      "channelName": "Nocuttsu",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "คือง่วง และง่วงมาก o( •̀ ω •́ )o",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nocuttsu-640x360.jpg",
+      "publishedAt": "2026-12-06T17:53:36Z",
+      "scheduledStart": "2026-12-06T17:53:36Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UClsUbiwO5-oPbQUXjbsTpjg",
+          "name": "Nocuttsu",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:28.554Z",
+      "updatedAt": "2026-12-06T17:41:28.554Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316417538537",
       "platform": "twitch",
       "url": "https://twitch.tv/xlazyyui",
@@ -258,9 +305,9 @@
       "publishedAt": "2026-12-06T07:41:07Z",
       "scheduledStart": "2026-12-06T07:41:07Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T17:41:21.883Z",
+      "duration": 36014,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -280,7 +327,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T08:35:13.543Z",
-      "updatedAt": "2026-12-06T08:35:13.543Z",
+      "updatedAt": "2026-12-06T17:41:21.883Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

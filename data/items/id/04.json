@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T18:04:25.649Z",
   "items": [
     {
       "id": "mSsBjeEXJsc",
@@ -238,6 +238,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "tYAs48rvpMI",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCu54n7I9z1hIy1FeUtuxGQA",
+      "channelName": "Ade Deviela Ch.【Noxveris】",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "I'M BACK GUYS!!",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T17:41:18.840Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T17:41:18.840Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCu54n7I9z1hIy1FeUtuxGQA",
+          "name": "Ade Deviela Ch.【Noxveris】",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T08:34:25.937Z",
+      "updatedAt": "2026-12-06T17:41:18.840Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316439134698",
       "platform": "twitch",
       "url": "https://twitch.tv/sorrowakoji",
@@ -258,9 +305,9 @@
       "publishedAt": "2026-12-06T06:14:56Z",
       "scheduledStart": "2026-12-06T06:14:56Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T17:41:21.275Z",
+      "duration": 41185,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -280,7 +327,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T08:34:35.307Z",
-      "updatedAt": "2026-12-06T08:34:35.307Z",
+      "updatedAt": "2026-12-06T17:41:21.275Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1406,16 +1453,16 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-01T16:29:39.821Z",
-      "updatedAt": "2026-12-06T08:34:42.294Z",
+      "updatedAt": "2026-12-06T17:41:28.307Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "tYAs48rvpMI",
+      "id": "oRcxUVZf8OQ",
       "platform": "youtube",
       "type": "live",
-      "channelId": "UCu54n7I9z1hIy1FeUtuxGQA",
-      "channelName": "Ade Deviela Ch.【Noxveris】",
+      "channelId": "UCo8TRw1BCoaf6-z8_LgaYjA",
+      "channelName": "Purin Kokoa",
       "channelKind": "virtual",
       "region": "id",
       "gender": "female",
@@ -1424,7 +1471,7 @@
       ],
       "isAi": false,
       "variant": "female_vtuber",
-      "title": "I'M BACK GUYS!!",
+      "title": "Bakal Addicted atau Nggak? Kita Coba! 【Petit Planet】",
       "description": null,
       "thumbnail": null,
       "publishedAt": null,
@@ -1440,8 +1487,8 @@
       "isCollab": false,
       "collaborators": [
         {
-          "channelId": "UCu54n7I9z1hIy1FeUtuxGQA",
-          "name": "Ade Deviela Ch.【Noxveris】",
+          "channelId": "UCo8TRw1BCoaf6-z8_LgaYjA",
+          "name": "Purin Kokoa",
           "kind": "virtual",
           "region": "id"
         }
@@ -1452,8 +1499,8 @@
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
-      "addedAt": "2026-12-06T08:34:25.937Z",
-      "updatedAt": "2026-12-06T08:34:25.937Z",
+      "addedAt": "2026-12-06T17:41:18.840Z",
+      "updatedAt": "2026-12-06T17:41:18.840Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

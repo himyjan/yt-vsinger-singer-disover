@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T18:04:25.649Z",
   "items": [
+    {
+      "id": "316390717800",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kyleianyxshade",
+      "type": "live",
+      "channelId": "UCGpsAZSzlGAq6JcFApNouPg",
+      "channelName": "Kyleia",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "MY/EN/ID/KR ♯ ROAD TO 1.2K ⟶ VALORANT ♯ Late night HUSS HUSS HUSS 𑣲⋆ First : @gl1tchm8 ᝰ.ᐟ !discord !donate !socials",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kyleianyxshade-640x360.jpg",
+      "publishedAt": "2026-12-06T15:37:39Z",
+      "scheduledStart": "2026-12-06T15:37:39Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCGpsAZSzlGAq6JcFApNouPg",
+          "name": "Kyleia",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 15,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:21.087Z",
+      "updatedAt": "2026-12-06T17:41:21.087Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316416998121",
       "platform": "twitch",
@@ -23,9 +70,9 @@
       "publishedAt": "2026-12-06T05:11:40Z",
       "scheduledStart": "2026-12-06T05:11:40Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T17:41:18.840Z",
+      "duration": 44978,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -45,7 +92,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T08:34:25.937Z",
-      "updatedAt": "2026-12-06T08:34:25.937Z",
+      "updatedAt": "2026-12-06T17:41:18.840Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -708,7 +755,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-12-06T08:35:13.543Z",
+      "updatedAt": "2026-12-06T17:41:21.883Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

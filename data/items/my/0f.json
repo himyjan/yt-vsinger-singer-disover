@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T08:58:56.953Z",
+  "generatedAt": "2026-12-06T18:04:25.649Z",
   "items": [
     {
       "id": "bjD8PyX8Yf4",
@@ -46,6 +46,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
       "updatedAt": "2026-11-27T04:48:49.083Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316419422697",
+      "platform": "twitch",
+      "url": "https://twitch.tv/asahiten",
+      "type": "live",
+      "channelId": "UC_uonkL8p4djiInZ2zPN0LQ",
+      "channelName": "Asahiten",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Going through ARAM withdrawals | League of Legends",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asahiten-640x360.jpg",
+      "publishedAt": "2026-12-06T15:45:14Z",
+      "scheduledStart": "2026-12-06T15:45:14Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_uonkL8p4djiInZ2zPN0LQ",
+          "name": "Asahiten",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 8,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:18.772Z",
+      "updatedAt": "2026-12-06T17:41:18.772Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316390147688",
+      "platform": "twitch",
+      "url": "https://twitch.tv/yozakurakawa",
+      "type": "live",
+      "channelId": "UC10YprBczjNIT8w2yFioZFQ",
+      "channelName": "Yozakura Kawa Ch. 夜桜川",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【Petit Planet】 Trying out the new hoyo cozy gacha",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yozakurakawa-640x360.jpg",
+      "publishedAt": "2026-12-06T13:01:23Z",
+      "scheduledStart": "2026-12-06T13:01:23Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC10YprBczjNIT8w2yFioZFQ",
+          "name": "Yozakura Kawa Ch. 夜桜川",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:18.772Z",
+      "updatedAt": "2026-12-06T17:41:18.772Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -520,7 +614,54 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:21.384Z",
-      "updatedAt": "2026-12-06T08:34:35.307Z",
+      "updatedAt": "2026-12-06T17:41:21.275Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "LB9UFhIrjls",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCen6BBrqqlyeVRpQVJDVaxQ",
+      "channelName": "Sakuya咲夜 Ch.",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "#4 【薩爾達傳說：時之笛】開始進入長大後的主線！ #歡迎初見 #歡迎掛台 #收益化衝刺",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCen6BBrqqlyeVRpQVJDVaxQ",
+          "name": "Sakuya咲夜 Ch.",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:18.840Z",
+      "updatedAt": "2026-12-06T17:41:18.840Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }
