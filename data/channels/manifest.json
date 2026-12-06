@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T07:42:26.479Z",
-  "total": 75829,
+  "generatedAt": "2026-12-06T11:35:21.540Z",
+  "total": 75887,
   "regions": [
     {
       "code": "jp",
-      "channels": 12000,
+      "channels": 12001,
       "virtual": {
-        "channels": 11983,
+        "channels": 11984,
         "buckets": [
           "00",
           "01",
@@ -80,9 +80,9 @@
     },
     {
       "code": "tw",
-      "channels": 4323,
+      "channels": 4379,
       "virtual": {
-        "channels": 4323,
+        "channels": 4379,
         "buckets": [
           "00",
           "01",
@@ -170,9 +170,9 @@
     },
     {
       "code": "en",
-      "channels": 39157,
+      "channels": 39158,
       "virtual": {
-        "channels": 39142,
+        "channels": 39143,
         "buckets": [
           "00",
           "01",
