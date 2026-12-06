@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-06T01:12:39.417Z",
   "items": [
     {
       "id": "25wkOy0dA04",
@@ -281,6 +281,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "vOXgsiMHfFI",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCmsnBJJ-lsoXZo2VulBaOLg",
+      "channelName": "甜椒工房 Paprika Factory",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【直播】魚魚生日倒數！【彌歌魚】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T00:48:09.696Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T00:48:09.696Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCmsnBJJ-lsoXZo2VulBaOLg",
+          "name": "甜椒工房 Paprika Factory",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T18:17:34.395Z",
+      "updatedAt": "2026-12-06T00:48:09.696Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1313,53 +1360,6 @@
       "source": "api",
       "addedAt": "2026-11-29T11:33:04.777Z",
       "updatedAt": "2026-11-29T11:33:04.777Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "vOXgsiMHfFI",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCmsnBJJ-lsoXZo2VulBaOLg",
-      "channelName": "甜椒工房 Paprika Factory",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【直播】魚魚生日倒數！【彌歌魚】",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCmsnBJJ-lsoXZo2VulBaOLg",
-          "name": "甜椒工房 Paprika Factory",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-04T18:17:34.395Z",
-      "updatedAt": "2026-12-05T18:39:41.604Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

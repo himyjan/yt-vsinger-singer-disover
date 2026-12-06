@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-06T01:12:39.417Z",
   "items": [
     {
       "id": "_DETkWcliK0",
@@ -1084,6 +1084,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "7-pRKxtAX74",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC3Ms3hR_J3z7PdJuCbfzw6A",
+      "channelName": "浮世惑夢 Wayume Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🔮音訊空間の聊天室🔮",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/7-pRKxtAX74/hq720.jpg",
+      "publishedAt": "2027-05-31T11:30:00.000Z",
+      "scheduledStart": "2027-05-31T11:30:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T00:48:09.696Z",
+      "duration": -15244911,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC3Ms3hR_J3z7PdJuCbfzw6A",
+          "name": "浮世惑夢 Wayume Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:23.042Z",
+      "updatedAt": "2026-12-06T00:48:09.696Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "OFikSgRV_ds",
       "platform": "youtube",
       "type": "live",
@@ -1762,9 +1809,9 @@
       "publishedAt": "2026-12-05T12:19:56Z",
       "scheduledStart": "2026-12-05T12:19:56Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T00:48:05.761Z",
+      "duration": 44889,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1784,7 +1831,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:32.736Z",
-      "updatedAt": "2026-12-05T18:39:32.736Z",
+      "updatedAt": "2026-12-06T00:48:05.761Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6322,7 +6369,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-05T18:39:31.755Z",
+      "updatedAt": "2026-12-06T00:48:02.404Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6416,7 +6463,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:41.206Z",
-      "updatedAt": "2026-12-05T18:39:41.206Z",
+      "updatedAt": "2026-12-06T00:47:58.499Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6651,54 +6698,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-04T09:08:17.280Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "7-pRKxtAX74",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC3Ms3hR_J3z7PdJuCbfzw6A",
-      "channelName": "浮世惑夢 Wayume Ch.",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "unknown",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "🔮音訊空間の聊天室🔮",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/7-pRKxtAX74/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-05-31T11:30:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC3Ms3hR_J3z7PdJuCbfzw6A",
-          "name": "浮世惑夢 Wayume Ch.",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-12-02T14:05:07.865Z",
+      "updatedAt": "2026-12-06T00:48:06.330Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7215,7 +7215,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-12-03T17:05:03.867Z",
+      "updatedAt": "2026-12-06T00:48:06.330Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7309,7 +7309,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-05T18:39:31.755Z",
+      "updatedAt": "2026-12-06T00:48:02.404Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

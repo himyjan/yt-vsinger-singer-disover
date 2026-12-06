@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-06T01:12:39.417Z",
   "items": [
     {
       "id": "yrDpdpt60fY",
@@ -2306,6 +2306,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "315758279023",
+      "platform": "twitch",
+      "url": "https://twitch.tv/q20781",
+      "type": "live",
+      "channelId": "UCN6BUpbIMvS1bvk1MKx2XFQ",
+      "channelName": "阿宏遊戲實況 hong's Game Channel",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "美少女放置PLAY 【 桌面遠征少女 】 Desktop Maidens 新手 菜鳥 vtuber 台v 台灣vtuber 【 2026/12/6 】",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_q20781-640x360.jpg",
+      "publishedAt": "2026-12-05T18:46:51Z",
+      "scheduledStart": "2026-12-05T18:46:51Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCN6BUpbIMvS1bvk1MKx2XFQ",
+          "name": "阿宏遊戲實況 hong's Game Channel",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T00:48:05.761Z",
+      "updatedAt": "2026-12-06T00:48:05.761Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "UOC-tOeuxW4",
       "platform": "youtube",
       "type": "live",
@@ -2390,12 +2437,12 @@
       ],
       "isAcoustic": false,
       "tags": [],
-      "viewCount": 16,
+      "viewCount": 45,
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:41.604Z",
-      "updatedAt": "2026-12-05T18:39:41.604Z",
+      "updatedAt": "2026-12-06T00:48:09.696Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2537,12 +2584,12 @@
       ],
       "isAcoustic": false,
       "tags": [],
-      "viewCount": 13,
+      "viewCount": 2,
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T09:34:35.819Z",
-      "updatedAt": "2026-12-05T18:39:41.604Z",
+      "updatedAt": "2026-12-06T00:48:09.696Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7321,7 +7368,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-05T18:39:35.056Z",
+      "updatedAt": "2026-12-06T00:48:06.330Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

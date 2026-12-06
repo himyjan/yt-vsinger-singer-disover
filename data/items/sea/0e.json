@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-06T01:12:39.417Z",
   "items": [
     {
       "id": "vQlrWzFcfwE",
@@ -144,6 +144,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316437893610",
+      "platform": "twitch",
+      "url": "https://twitch.tv/rora_vt",
+      "type": "live",
+      "channelId": "UCdvY6e5p3oZFknpGt-WHDKQ",
+      "channelName": "RoRa",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "female",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "[CHARITY DONOTHON] || (UNDERTALE + WITCHER 3) letting someone watch you play is basically an act of love. 🫧💋🪼 !dono !discord",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rora_vt-640x360.jpg",
+      "publishedAt": "2026-12-06T00:05:50Z",
+      "scheduledStart": "2026-12-06T00:05:50Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCdvY6e5p3oZFknpGt-WHDKQ",
+          "name": "RoRa",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 22,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T00:47:58.499Z",
+      "updatedAt": "2026-12-06T00:47:58.499Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316414129385",
       "platform": "twitch",
       "url": "https://twitch.tv/dragonfangvt",
@@ -164,9 +211,9 @@
       "publishedAt": "2026-12-05T12:30:52Z",
       "scheduledStart": "2026-12-05T12:30:52Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T00:48:05.761Z",
+      "duration": 44233,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:32.736Z",
-      "updatedAt": "2026-12-05T18:39:32.736Z",
+      "updatedAt": "2026-12-06T00:48:05.761Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -211,9 +258,9 @@
       "publishedAt": "2026-12-05T11:21:29Z",
       "scheduledStart": "2026-12-05T11:21:29Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T00:48:06.330Z",
+      "duration": 48397,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -233,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:35.056Z",
-      "updatedAt": "2026-12-05T18:39:35.056Z",
+      "updatedAt": "2026-12-06T00:48:06.330Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

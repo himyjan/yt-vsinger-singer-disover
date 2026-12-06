@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-06T01:12:39.417Z",
   "items": [
     {
       "id": "PoHghGKU55Q",
@@ -187,6 +187,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "HEn4cj7J3aw",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCXyXN-2nkVeAWuu8AjvPqBw",
+      "channelName": "Reia Saranavratna",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【🔴LIVE】THE FOREST - Berpetualang Bersama Si  @DzeiyaChannel   | [Reia Sara Navratna | VTUBERID]",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T00:48:09.696Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T00:48:09.696Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": "【🔴LIVE】THE FOREST",
+      "originalArtist": "Berpetualang Bersama Si @DzeiyaChannel | [Reia Sara Navratna | VTUBERID]",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCXyXN-2nkVeAWuu8AjvPqBw",
+          "name": "Reia Saranavratna",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-05T09:34:35.819Z",
+      "updatedAt": "2026-12-06T00:48:09.696Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1265,53 +1312,6 @@
       "source": "api",
       "addedAt": "2026-10-31T10:12:57.779Z",
       "updatedAt": "2026-10-31T18:28:43.086Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "HEn4cj7J3aw",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCXyXN-2nkVeAWuu8AjvPqBw",
-      "channelName": "Reia Saranavratna",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "female",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【🔴LIVE】THE FOREST - Berpetualang Bersama Si  @DzeiyaChannel   | [Reia Sara Navratna | VTUBERID]",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": "【🔴LIVE】THE FOREST",
-      "originalArtist": "Berpetualang Bersama Si @DzeiyaChannel | [Reia Sara Navratna | VTUBERID]",
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCXyXN-2nkVeAWuu8AjvPqBw",
-          "name": "Reia Saranavratna",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-05T09:34:35.819Z",
-      "updatedAt": "2026-12-05T18:39:41.604Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

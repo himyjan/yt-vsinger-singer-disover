@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-06T01:12:39.417Z",
   "items": [
     {
       "id": "dwli_-WpTr4",
@@ -2091,9 +2091,9 @@
       "publishedAt": "2026-12-05T16:35:09Z",
       "scheduledStart": "2026-12-05T16:35:09Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T00:48:09.696Z",
+      "duration": 29580,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -2113,7 +2113,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:41.604Z",
-      "updatedAt": "2026-12-05T18:39:41.604Z",
+      "updatedAt": "2026-12-06T00:48:09.696Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6328,6 +6328,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "1zOTqsXGDMU",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCxI5FyblWfEVBJDbSwRPzyw",
+      "channelName": "橙Yuzumi Channel",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【 早橙電台 】おはよう🔅聽說今年FFK是有史以來人最多的一次😧 【橙Yuzumi】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCxI5FyblWfEVBJDbSwRPzyw",
+          "name": "橙Yuzumi Channel",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T00:48:05.761Z",
+      "updatedAt": "2026-12-06T00:48:05.761Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "2TBAiaZ0w4o",
       "platform": "youtube",
       "type": "live",
@@ -6937,7 +6984,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-05T18:39:31.755Z",
+      "updatedAt": "2026-12-06T00:48:02.404Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

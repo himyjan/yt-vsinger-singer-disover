@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-06T01:12:39.417Z",
   "items": [
     {
       "id": "47qHYVi6sI4",
@@ -97,6 +97,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316438019818",
+      "platform": "twitch",
+      "url": "https://twitch.tv/shirogane_haruyuki",
+      "type": "live",
+      "channelId": "UCIZVEzJYN309cssSho-nlHw",
+      "channelName": "白金はるゆきl SHIROGANE HARUYUKI",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "มีสกินไม่มีพ้อย",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shirogane_haruyuki-640x360.jpg",
+      "publishedAt": "2026-12-06T00:55:15Z",
+      "scheduledStart": "2026-12-06T00:55:15Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCIZVEzJYN309cssSho-nlHw",
+          "name": "白金はるゆきl SHIROGANE HARUYUKI",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T00:48:06.330Z",
+      "updatedAt": "2026-12-06T00:48:06.330Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "5mx8bHk0_uk",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCfI5PfgpNZ3a2p7MS-m5gPA",
+      "channelName": "Ponpun.",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🔴 [LIVE] เรื่องราวของ Lisse EP.3 END | Disney Sparklink Stars",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T00:48:09.696Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T00:48:09.696Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCfI5PfgpNZ3a2p7MS-m5gPA",
+          "name": "Ponpun.",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T00:16:26.319Z",
+      "updatedAt": "2026-12-06T00:48:09.696Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316386364136",
       "platform": "twitch",
       "url": "https://twitch.tv/rainbykello",
@@ -117,9 +211,9 @@
       "publishedAt": "2026-12-05T16:13:42Z",
       "scheduledStart": "2026-12-05T16:13:42Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T00:48:06.330Z",
+      "duration": 30864,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:35.056Z",
-      "updatedAt": "2026-12-05T18:39:35.056Z",
+      "updatedAt": "2026-12-06T00:48:06.330Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2776,53 +2870,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "5mx8bHk0_uk",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCfI5PfgpNZ3a2p7MS-m5gPA",
-      "channelName": "Ponpun.",
-      "channelKind": "virtual",
-      "region": "sea",
-      "gender": "unknown",
-      "languages": [
-        "en"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "🔴 [LIVE] เรื่องราวของ Lisse EP.3 END | Disney Sparklink Stars",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCfI5PfgpNZ3a2p7MS-m5gPA",
-          "name": "Ponpun.",
-          "kind": "virtual",
-          "region": "sea"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-01T00:16:26.319Z",
-      "updatedAt": "2026-12-01T00:16:26.319Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "mhG1hPP9Los",
       "platform": "youtube",
       "type": "live",
@@ -2865,7 +2912,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:31.755Z",
-      "updatedAt": "2026-12-05T18:39:31.755Z",
+      "updatedAt": "2026-12-06T00:48:02.404Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2913,6 +2960,53 @@
       "source": "api",
       "addedAt": "2026-12-03T17:05:07.781Z",
       "updatedAt": "2026-12-05T09:34:30.350Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "N7suj7YQVyo",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCX_lpBjVENv-6AmJmtGAuig",
+      "channelName": "Aoi Nekomori",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【SCHEDULE 7 - 13】ช่วงนี้หายไปเข้าสังคมคั้บ✌🏻😣【Aoi Nekomori】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": "【SCHEDULE 7",
+      "originalArtist": "13】ช่วงนี้หายไปเข้าสังคมคั้บ✌🏻😣【Aoi Nekomori】",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCX_lpBjVENv-6AmJmtGAuig",
+          "name": "Aoi Nekomori",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T00:48:05.761Z",
+      "updatedAt": "2026-12-06T00:48:05.761Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

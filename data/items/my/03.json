@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-06T01:12:39.417Z",
   "items": [
     {
       "id": "f4voFGlbDKA",
@@ -258,9 +258,9 @@
       "publishedAt": "2026-12-05T16:45:18Z",
       "scheduledStart": "2026-12-05T16:45:18Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T00:48:06.330Z",
+      "duration": 28968,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -280,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:35.056Z",
-      "updatedAt": "2026-12-05T18:39:35.056Z",
+      "updatedAt": "2026-12-06T00:48:06.330Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1289,6 +1289,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
       "updatedAt": "2026-12-04T18:17:23.382Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "ddjtgmT9KWw",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCrmQPGcxLp3RNxZIXKHWUvw",
+      "channelName": "ArtificialQT",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[DM Study Night: Star Wars FFG] Learning the system [!ttrpg]",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCrmQPGcxLp3RNxZIXKHWUvw",
+          "name": "ArtificialQT",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T00:48:05.761Z",
+      "updatedAt": "2026-12-06T00:48:05.761Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

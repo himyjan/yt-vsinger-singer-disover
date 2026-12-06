@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-06T01:12:39.417Z",
   "items": [
     {
       "id": "eKDd4unR8Yg",
@@ -1926,6 +1926,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
       "updatedAt": "2026-12-05T09:34:33.139Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315781647216",
+      "platform": "twitch",
+      "url": "https://twitch.tv/annasweetsvt",
+      "type": "live",
+      "channelId": "UCLBhv1gDmQFZQW36FE_RXtw",
+      "channelName": "Anna Sweets",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "STILL in ARR? 🩵 Bunny Sprout B O N K S",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_annasweetsvt-640x360.jpg",
+      "publishedAt": "2026-12-05T23:38:16Z",
+      "scheduledStart": "2026-12-05T23:38:16Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCLBhv1gDmQFZQW36FE_RXtw",
+          "name": "Anna Sweets",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 16,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T00:48:05.761Z",
+      "updatedAt": "2026-12-06T00:48:05.761Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7438,7 +7485,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-12-05T18:39:35.056Z",
+      "updatedAt": "2026-12-06T00:48:06.330Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7770,7 +7817,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:33.129Z",
-      "updatedAt": "2026-12-05T18:39:31.755Z",
+      "updatedAt": "2026-12-06T00:48:02.404Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7864,7 +7911,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-12-05T18:39:31.755Z",
+      "updatedAt": "2026-12-06T00:48:02.404Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -8005,7 +8052,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
-      "updatedAt": "2026-12-05T18:39:31.755Z",
+      "updatedAt": "2026-12-06T00:48:02.404Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

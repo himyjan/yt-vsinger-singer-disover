@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-06T01:12:39.417Z",
   "items": [
     {
       "id": "VtMnYagXXBA",
@@ -379,6 +379,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "qYhjqkzGqxE",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCvSp7ng1F-23oP5l2gs8pDg",
+      "channelName": "Luna龍娜 HKVtuber",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "male",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "(國/粵)【香港美食二選一】菠蘿油VS西多士？香港特色美食淘汰賽！🍜😋🔥【Luna龍娜】#初見歡迎",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T00:48:09.696Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T00:48:09.696Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCvSp7ng1F-23oP5l2gs8pDg",
+          "name": "Luna龍娜 HKVtuber",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:07.865Z",
+      "updatedAt": "2026-12-06T00:48:09.696Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315746317806",
       "platform": "twitch",
       "url": "https://twitch.tv/cledo2ha",
@@ -399,9 +446,9 @@
       "publishedAt": "2026-12-05T13:31:00Z",
       "scheduledStart": "2026-12-05T13:31:00Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T00:47:58.499Z",
+      "duration": 40618,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -421,7 +468,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:41.206Z",
-      "updatedAt": "2026-12-05T18:39:41.206Z",
+      "updatedAt": "2026-12-06T00:47:58.499Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1219,6 +1266,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "eMGuyQn5SPY",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCW5aUJJMCFxGrfM-7FHPO3w",
+      "channelName": "不求人",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "黃仁勳只係犯左全天下男人會犯既錯。",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCW5aUJJMCFxGrfM-7FHPO3w",
+          "name": "不求人",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T00:48:12.500Z",
+      "updatedAt": "2026-12-06T00:48:12.500Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "J5lu6E5iL_c",
       "platform": "youtube",
       "type": "live",
@@ -1261,7 +1355,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-12-05T18:39:32.736Z",
+      "updatedAt": "2026-12-06T00:48:05.761Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1356,53 +1450,6 @@
       "source": "api",
       "addedAt": "2026-12-01T16:29:39.236Z",
       "updatedAt": "2026-12-02T14:05:12.127Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "qYhjqkzGqxE",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCvSp7ng1F-23oP5l2gs8pDg",
-      "channelName": "Luna龍娜 HKVtuber",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "male",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "(國/粵)【香港美食二選一】菠蘿油VS西多士？香港特色美食淘汰賽！🍜😋🔥【Luna龍娜】#初見歡迎",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCvSp7ng1F-23oP5l2gs8pDg",
-          "name": "Luna龍娜 HKVtuber",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-02T14:05:07.865Z",
-      "updatedAt": "2026-12-02T14:05:07.865Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

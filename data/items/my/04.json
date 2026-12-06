@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-06T01:12:39.417Z",
   "items": [
     {
       "id": "D-9IjSX594I",
@@ -97,6 +97,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "uPlJVA2pbXk",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCZOdW2Nm35fclL8-CJxZuUQ",
+      "channelName": "Lium WinterField_Ch",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【Stardew Valley】Winter is coming, so does my 3rd love...?!",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T00:48:09.696Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T00:48:09.696Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCZOdW2Nm35fclL8-CJxZuUQ",
+          "name": "Lium WinterField_Ch",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:07.865Z",
+      "updatedAt": "2026-12-06T00:48:09.696Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316436156778",
       "platform": "twitch",
       "url": "https://twitch.tv/geerong",
@@ -117,9 +164,9 @@
       "publishedAt": "2026-12-05T14:40:24Z",
       "scheduledStart": "2026-12-05T14:40:24Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T00:48:09.696Z",
+      "duration": 36465,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T18:39:41.604Z",
-      "updatedAt": "2026-12-05T18:39:41.604Z",
+      "updatedAt": "2026-12-06T00:48:09.696Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -935,53 +982,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
       "updatedAt": "2026-12-02T14:05:16.056Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "uPlJVA2pbXk",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCZOdW2Nm35fclL8-CJxZuUQ",
-      "channelName": "Lium WinterField_Ch",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "unknown",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【Stardew Valley】Winter is coming, so does my 3rd love...?!",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCZOdW2Nm35fclL8-CJxZuUQ",
-          "name": "Lium WinterField_Ch",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-02T14:05:07.865Z",
-      "updatedAt": "2026-12-02T14:05:07.865Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }
