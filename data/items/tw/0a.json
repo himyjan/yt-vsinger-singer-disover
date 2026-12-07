@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:07:44.839Z",
+  "generatedAt": "2026-12-07T16:17:57.295Z",
   "items": [
     {
       "id": "eKDd4unR8Yg",
@@ -7392,6 +7392,53 @@
       "source": "api",
       "addedAt": "2026-11-29T13:46:08.301Z",
       "updatedAt": "2026-11-29T13:46:08.301Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316813984369",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC0rXfqm9zSH-XcGiQNq1q0g",
+      "channelName": "帕芙亞",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "12/7【帕芙亞 】| AI帕帕亂說話 | 全職無性無聲 | 賽博乞丐",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0rXfqm9zSH-XcGiQNq1q0g",
+          "name": "帕芙亞",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 22,
+      "source": "api",
+      "addedAt": "2026-12-07T16:17:57.295Z",
+      "updatedAt": "2026-12-07T16:17:57.295Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

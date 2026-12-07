@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:20:49.475Z",
+  "generatedAt": "2026-12-07T16:17:57.295Z",
   "items": [
     {
       "id": "CCnU3p-PcY0",
@@ -1454,6 +1454,53 @@
       "source": "api",
       "addedAt": "2026-10-31T10:12:57.779Z",
       "updatedAt": "2026-10-31T18:28:43.086Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316444983274",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC0Oc0ZKZutGHDt0cO3_VJDw",
+      "channelName": "TiMu蒂姆🔫┆Gamer",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "繼續玩ada｜🔫歡迎初見/掛台/揪團",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0Oc0ZKZutGHDt0cO3_VJDw",
+          "name": "TiMu蒂姆🔫┆Gamer",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 12,
+      "source": "api",
+      "addedAt": "2026-12-07T16:17:57.295Z",
+      "updatedAt": "2026-12-07T16:17:57.295Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

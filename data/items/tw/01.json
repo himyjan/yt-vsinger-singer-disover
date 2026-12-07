@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:07:44.839Z",
+  "generatedAt": "2026-12-07T16:17:57.295Z",
   "items": [
     {
       "id": "G-0nfX2yXdo",
@@ -6328,6 +6328,53 @@
       "source": "api",
       "addedAt": "2026-11-30T16:22:04.094Z",
       "updatedAt": "2026-11-30T16:22:04.094Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315752741102",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC0Y6F96OILeUKJM2IPCEJ5g",
+      "channelName": "Enola Ch. 愛諾拉",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "12/7 換鍵盤了好開心 !桌布圖 !鼠標 !魔儲┃掛台感謝♡ @enola0305 ｜愛諾拉ღ",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0Y6F96OILeUKJM2IPCEJ5g",
+          "name": "Enola Ch. 愛諾拉",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 20,
+      "source": "api",
+      "addedAt": "2026-12-07T16:17:57.295Z",
+      "updatedAt": "2026-12-07T16:17:57.295Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
