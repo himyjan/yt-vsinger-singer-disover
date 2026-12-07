@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T18:04:25.649Z",
+  "generatedAt": "2026-12-07T00:20:49.475Z",
   "items": [
     {
       "id": "eKDd4unR8Yg",
@@ -1930,6 +1930,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "oU4fjpp-eO0",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC0Ot7eQNd3zxUew21wMtF-g",
+      "channelName": "【陸玥.六月】ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【遊戲台】level devil 來看看到最後會掛多少次",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T23:57:29.044Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T23:57:29.044Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0Ot7eQNd3zxUew21wMtF-g",
+          "name": "【陸玥.六月】ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-27T23:15:29.995Z",
+      "updatedAt": "2026-12-06T23:57:29.044Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315760897007",
       "platform": "twitch",
       "url": "https://twitch.tv/jelena_delune",
@@ -1950,9 +1997,9 @@
       "publishedAt": "2026-12-06T14:20:37Z",
       "scheduledStart": "2026-12-06T14:20:37Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T23:57:35.900Z",
+      "duration": 34618,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1972,7 +2019,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T17:41:28.307Z",
-      "updatedAt": "2026-12-06T17:41:28.307Z",
+      "updatedAt": "2026-12-06T23:57:35.900Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7869,53 +7916,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "oU4fjpp-eO0",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC0Ot7eQNd3zxUew21wMtF-g",
-      "channelName": "【陸玥.六月】ch.",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "unknown",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【遊戲台】level devil 來看看到最後會掛多少次",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC0Ot7eQNd3zxUew21wMtF-g",
-          "name": "【陸玥.六月】ch.",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-27T23:15:29.995Z",
-      "updatedAt": "2026-11-28T04:54:08.052Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "pBGNi7ocaVE",
       "platform": "youtube",
       "type": "live",
@@ -8193,7 +8193,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
-      "updatedAt": "2026-12-06T17:41:21.275Z",
+      "updatedAt": "2026-12-06T23:57:21.730Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

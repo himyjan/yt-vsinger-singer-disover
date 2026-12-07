@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T18:04:25.649Z",
+  "generatedAt": "2026-12-07T00:20:49.475Z",
   "items": [
     {
       "id": "GQXY3pEIiBM",
@@ -1762,9 +1762,9 @@
       "publishedAt": "2026-12-06T14:38:02Z",
       "scheduledStart": "2026-12-06T14:38:02Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T23:57:26.532Z",
+      "duration": 33564,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1784,7 +1784,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T17:41:18.772Z",
-      "updatedAt": "2026-12-06T17:41:18.772Z",
+      "updatedAt": "2026-12-06T23:57:26.532Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6516,7 +6516,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-06T17:41:18.840Z",
+      "updatedAt": "2026-12-06T23:57:34.887Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7131,6 +7131,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
       "updatedAt": "2026-11-02T11:59:34.145Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "WqFokJB-VXY",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCDfnjOIzoV5rOx-L_kODzDg",
+      "channelName": "澪月Zeromoon[HKVTuber]",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[重大告知] 邊玩Forza6邊講,唔睇後悔阿～～～ [澪月Zeromoon HKVtuber]",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCDfnjOIzoV5rOx-L_kODzDg",
+          "name": "澪月Zeromoon[HKVTuber]",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T23:57:21.730Z",
+      "updatedAt": "2026-12-06T23:57:21.730Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

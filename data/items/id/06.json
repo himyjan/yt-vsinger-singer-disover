@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T18:04:25.649Z",
+  "generatedAt": "2026-12-07T00:20:49.475Z",
   "items": [
     {
       "id": "UQ3D66snG9g",
@@ -187,6 +187,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
       "updatedAt": "2026-12-05T09:34:33.139Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "gZDpgcLu73U",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCIqwiV5rcVnkW1-kEQxHT-A",
+      "channelName": "Avnore Daryush",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【Hogwarts Legacy】 Menjadi murid di Hogwarts!",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T23:57:34.887Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T23:57:34.887Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCIqwiV5rcVnkW1-kEQxHT-A",
+          "name": "Avnore Daryush",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:20.592Z",
+      "updatedAt": "2026-12-06T23:57:34.887Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1316,53 +1363,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "gZDpgcLu73U",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCIqwiV5rcVnkW1-kEQxHT-A",
-      "channelName": "Avnore Daryush",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "male",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "【Hogwarts Legacy】 Menjadi murid di Hogwarts!",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCIqwiV5rcVnkW1-kEQxHT-A",
-          "name": "Avnore Daryush",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-02T14:05:20.592Z",
-      "updatedAt": "2026-12-02T14:05:20.592Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "LF8LQsCYlxI",
       "platform": "youtube",
       "type": "live",
@@ -1405,7 +1405,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:18.326Z",
-      "updatedAt": "2026-12-06T17:41:28.307Z",
+      "updatedAt": "2026-12-06T23:57:35.900Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

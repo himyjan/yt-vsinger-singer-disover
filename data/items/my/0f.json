@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T18:04:25.649Z",
+  "generatedAt": "2026-12-07T00:20:49.475Z",
   "items": [
     {
       "id": "bjD8PyX8Yf4",
@@ -70,9 +70,9 @@
       "publishedAt": "2026-12-06T15:45:14Z",
       "scheduledStart": "2026-12-06T15:45:14Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T23:57:26.532Z",
+      "duration": 29532,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -92,7 +92,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T17:41:18.772Z",
-      "updatedAt": "2026-12-06T17:41:18.772Z",
+      "updatedAt": "2026-12-06T23:57:26.532Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -117,9 +117,9 @@
       "publishedAt": "2026-12-06T13:01:23Z",
       "scheduledStart": "2026-12-06T13:01:23Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T23:57:26.532Z",
+      "duration": 39363,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +139,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T17:41:18.772Z",
-      "updatedAt": "2026-12-06T17:41:18.772Z",
+      "updatedAt": "2026-12-06T23:57:26.532Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -572,6 +572,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "aHsawvWf1WQ",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC8AaKLUBnaRuPzRI9pzFrrA",
+      "channelName": "Yutiply Ch. MY",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Weekly Warframe Stuffs | ETA &amp; EDA | Icebind | 07.12.2026",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC8AaKLUBnaRuPzRI9pzFrrA",
+          "name": "Yutiply Ch. MY",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T23:57:34.887Z",
+      "updatedAt": "2026-12-06T23:57:34.887Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "ALdcsnlbBjw",
       "platform": "youtube",
       "type": "live",
@@ -614,7 +661,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:21.384Z",
-      "updatedAt": "2026-12-06T17:41:21.275Z",
+      "updatedAt": "2026-12-06T23:57:21.730Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

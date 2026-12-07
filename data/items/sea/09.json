@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T18:04:25.649Z",
+  "generatedAt": "2026-12-07T00:20:49.475Z",
   "items": [
     {
       "id": "RTqKXFHJEPE",
@@ -191,6 +191,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316420434025",
+      "platform": "twitch",
+      "url": "https://twitch.tv/6lu6st6",
+      "type": "live",
+      "channelId": "UCVoMcmM8YnGdVXALB5X31Ig",
+      "channelName": "6lu6st6 Gaming Archive",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Digimon Digital Card Battle PS1 | 6lu6st6",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_6lu6st6-640x360.jpg",
+      "publishedAt": "2026-12-06T23:49:16Z",
+      "scheduledStart": "2026-12-06T23:49:16Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCVoMcmM8YnGdVXALB5X31Ig",
+          "name": "6lu6st6 Gaming Archive",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T23:57:29.044Z",
+      "updatedAt": "2026-12-06T23:57:29.044Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316390854120",
       "platform": "twitch",
       "url": "https://twitch.tv/divikyuu",
@@ -211,9 +258,9 @@
       "publishedAt": "2026-12-06T16:35:16Z",
       "scheduledStart": "2026-12-06T16:35:16Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T23:57:29.044Z",
+      "duration": 26533,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -233,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T17:41:21.883Z",
-      "updatedAt": "2026-12-06T17:41:21.883Z",
+      "updatedAt": "2026-12-06T23:57:29.044Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -258,9 +305,9 @@
       "publishedAt": "2026-12-06T15:34:07Z",
       "scheduledStart": "2026-12-06T15:34:07Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T23:57:34.887Z",
+      "duration": 30207,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -280,7 +327,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T17:41:18.840Z",
-      "updatedAt": "2026-12-06T17:41:18.840Z",
+      "updatedAt": "2026-12-06T23:57:34.887Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2972,7 +3019,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:23.574Z",
-      "updatedAt": "2026-12-06T17:41:28.307Z",
+      "updatedAt": "2026-12-06T23:57:35.900Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3160,7 +3207,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-30T11:07:45.354Z",
-      "updatedAt": "2026-12-06T17:41:21.275Z",
+      "updatedAt": "2026-12-06T23:57:21.730Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

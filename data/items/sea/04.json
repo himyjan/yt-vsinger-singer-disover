@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T18:04:25.649Z",
+  "generatedAt": "2026-12-07T00:20:49.475Z",
   "items": [
     {
       "id": "DMt6mRxKxn0",
@@ -328,6 +328,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
       "updatedAt": "2026-12-05T09:34:33.139Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "_KV0jlylH1Q",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCx-794HAMtHCZBnV_GSdduA",
+      "channelName": "Renncia",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【Live】แล้วมา | Renncia",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T23:57:33.869Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T23:57:33.869Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCx-794HAMtHCZBnV_GSdduA",
+          "name": "Renncia",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:21.087Z",
+      "updatedAt": "2026-12-06T23:57:33.869Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316420371433",
+      "platform": "twitch",
+      "url": "https://twitch.tv/xlazyyui",
+      "type": "live",
+      "channelId": "UCAcKZH9I7Rf1B3gMykELUdA",
+      "channelName": "Y u i ち ゃ ん ね る",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "good morning ~ ! ! ☆*: .｡. o(≧▽≦)o .｡.:*☆",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xlazyyui-640x360.jpg",
+      "publishedAt": "2026-12-06T23:13:42Z",
+      "scheduledStart": "2026-12-06T23:13:42Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCAcKZH9I7Rf1B3gMykELUdA",
+          "name": "Y u i ち ゃ ん ね る",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 23,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T23:57:29.044Z",
+      "updatedAt": "2026-12-06T23:57:29.044Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3590,53 +3684,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "_KV0jlylH1Q",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCx-794HAMtHCZBnV_GSdduA",
-      "channelName": "Renncia",
-      "channelKind": "virtual",
-      "region": "sea",
-      "gender": "unknown",
-      "languages": [
-        "en"
-      ],
-      "isAi": false,
-      "variant": "unknown",
-      "title": "【Live】แล้วมา | Renncia",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCx-794HAMtHCZBnV_GSdduA",
-          "name": "Renncia",
-          "kind": "virtual",
-          "region": "sea"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-06T17:41:21.087Z",
-      "updatedAt": "2026-12-06T17:41:21.087Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "0luc0JQ8QBY",
       "platform": "youtube",
       "type": "live",
@@ -3679,7 +3726,54 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
-      "updatedAt": "2026-12-06T17:41:28.554Z",
+      "updatedAt": "2026-12-06T23:57:48.113Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "kHd3oCBo5ZY",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCL2geAXXebwlFLe-dokNCkw",
+      "channelName": "Phelita ch. Euphora • [On Hold]",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【Topic】ชื่อสตรีม【Phelita 💎🩸| Euphora】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCL2geAXXebwlFLe-dokNCkw",
+          "name": "Phelita ch. Euphora • [On Hold]",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T23:57:21.730Z",
+      "updatedAt": "2026-12-06T23:57:21.730Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3726,7 +3820,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T17:41:18.840Z",
-      "updatedAt": "2026-12-06T17:41:18.840Z",
+      "updatedAt": "2026-12-06T23:57:34.887Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

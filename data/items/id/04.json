@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T18:04:25.649Z",
+  "generatedAt": "2026-12-07T00:20:49.475Z",
   "items": [
     {
       "id": "mSsBjeEXJsc",
@@ -234,6 +234,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
       "updatedAt": "2026-12-05T09:34:33.139Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "oRcxUVZf8OQ",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCo8TRw1BCoaf6-z8_LgaYjA",
+      "channelName": "Purin Kokoa",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "Bakal Addicted atau Nggak? Kita Coba! 【Petit Planet】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-06T23:57:34.887Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-06T23:57:34.887Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCo8TRw1BCoaf6-z8_LgaYjA",
+          "name": "Purin Kokoa",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:18.840Z",
+      "updatedAt": "2026-12-06T23:57:34.887Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1359,7 +1406,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-01T16:29:39.236Z",
-      "updatedAt": "2026-12-03T17:05:11.815Z",
+      "updatedAt": "2026-12-06T23:57:20.186Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1454,53 +1501,6 @@
       "source": "api",
       "addedAt": "2026-12-01T16:29:39.821Z",
       "updatedAt": "2026-12-06T17:41:28.307Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "oRcxUVZf8OQ",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCo8TRw1BCoaf6-z8_LgaYjA",
-      "channelName": "Purin Kokoa",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "female",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "Bakal Addicted atau Nggak? Kita Coba! 【Petit Planet】",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCo8TRw1BCoaf6-z8_LgaYjA",
-          "name": "Purin Kokoa",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-06T17:41:18.840Z",
-      "updatedAt": "2026-12-06T17:41:18.840Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

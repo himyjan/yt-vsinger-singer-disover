@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T18:04:25.649Z",
+  "generatedAt": "2026-12-07T00:20:49.475Z",
   "items": [
     {
       "id": "_DETkWcliK0",
@@ -1695,6 +1695,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "315761640303",
+      "platform": "twitch",
+      "url": "https://twitch.tv/onifuji_zomy",
+      "type": "live",
+      "channelId": "UCuWDQapjuGEGjxP8nfbEuaA",
+      "channelName": "OniFuji Zomy",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[EN/CANTO] uhhhhhhhhhhh | @OniFuji_Zomy | D913",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_onifuji_zomy-640x360.jpg",
+      "publishedAt": "2026-12-06T20:14:58Z",
+      "scheduledStart": "2026-12-06T20:14:58Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCuWDQapjuGEGjxP8nfbEuaA",
+          "name": "OniFuji Zomy",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 9,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T23:57:34.887Z",
+      "updatedAt": "2026-12-06T23:57:34.887Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315749774190",
       "platform": "twitch",
       "url": "https://twitch.tv/musha0324",
@@ -1715,9 +1762,9 @@
       "publishedAt": "2026-12-06T15:01:33Z",
       "scheduledStart": "2026-12-06T15:01:33Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-06T23:57:26.532Z",
+      "duration": 32153,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1737,7 +1784,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T17:41:18.772Z",
-      "updatedAt": "2026-12-06T17:41:18.772Z",
+      "updatedAt": "2026-12-06T23:57:26.532Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6510,7 +6557,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-12-06T17:41:18.840Z",
+      "updatedAt": "2026-12-06T23:57:34.887Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7309,7 +7356,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-12-06T17:41:18.840Z",
+      "updatedAt": "2026-12-06T23:57:34.887Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7403,7 +7450,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-06T17:41:21.275Z",
+      "updatedAt": "2026-12-06T23:57:21.730Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
