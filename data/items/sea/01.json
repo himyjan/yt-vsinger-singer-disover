@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:20:49.475Z",
+  "generatedAt": "2026-12-07T07:07:44.839Z",
   "items": [
     {
       "id": "X4-YLkBo52Y",
@@ -191,6 +191,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316443656938",
+      "platform": "twitch",
+      "url": "https://twitch.tv/soursama_",
+      "type": "live",
+      "channelId": "UC4194MxDKFwBEFtaFbwwM7g",
+      "channelName": "Sour",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "ระหว่างรอคับ",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_soursama_-640x360.jpg",
+      "publishedAt": "2026-12-07T06:51:58Z",
+      "scheduledStart": "2026-12-07T06:51:58Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC4194MxDKFwBEFtaFbwwM7g",
+          "name": "Sour",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T06:43:23.146Z",
+      "updatedAt": "2026-12-07T06:43:23.146Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316443463914",
+      "platform": "twitch",
+      "url": "https://twitch.tv/starinightskies",
+      "type": "live",
+      "channelId": "UC1EApvMXccTVUcta5_GmZYQ",
+      "channelName": "Stari",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "idk what i should play so we just default to deadlock for now.",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_starinightskies-640x360.jpg",
+      "publishedAt": "2026-12-07T05:52:51Z",
+      "scheduledStart": "2026-12-07T05:52:51Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC1EApvMXccTVUcta5_GmZYQ",
+          "name": "Stari",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T06:43:36.229Z",
+      "updatedAt": "2026-12-07T06:43:36.229Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316420244969",
       "platform": "twitch",
       "url": "https://twitch.tv/atticfox",
@@ -211,9 +305,9 @@
       "publishedAt": "2026-12-06T22:05:51Z",
       "scheduledStart": "2026-12-06T22:05:51Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-07T06:43:13.373Z",
+      "duration": 31042,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -233,7 +327,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T23:57:35.900Z",
-      "updatedAt": "2026-12-06T23:57:35.900Z",
+      "updatedAt": "2026-12-07T06:43:13.373Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

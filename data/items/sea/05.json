@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:20:49.475Z",
+  "generatedAt": "2026-12-07T07:07:44.839Z",
   "items": [
     {
       "id": "s86l6qK45OY",
@@ -93,6 +93,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316420812393",
+      "platform": "twitch",
+      "url": "https://twitch.tv/angelbear__",
+      "type": "live",
+      "channelId": "UCdeGs3hjN28TxZpUEtvNpGA",
+      "channelName": "Angelbear",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "[EN/FIL] Petit Enjoyer progressing while working",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_angelbear__-640x360.jpg",
+      "publishedAt": "2026-12-07T02:24:05Z",
+      "scheduledStart": "2026-12-07T02:24:05Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCdeGs3hjN28TxZpUEtvNpGA",
+          "name": "Angelbear",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 16,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T06:43:38.353Z",
+      "updatedAt": "2026-12-07T06:43:38.353Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -228,12 +275,12 @@
       ],
       "isAcoustic": false,
       "tags": [],
-      "viewCount": 28,
+      "viewCount": 23,
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T08:34:49.667Z",
-      "updatedAt": "2026-12-06T23:57:26.532Z",
+      "updatedAt": "2026-12-07T06:43:38.353Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2833,6 +2880,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "D0eDYw5MW28",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCongbtOF4PDmJ-HOXx0jSIQ",
+      "channelName": "MyxNyx I VtuberTH",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【HBD MYXNYX 2026】สุขสันต์วันเกิด ตัวฉันเองงง ฮู้เร่ --- เปิดรับฟอร์มอวยพรด้วยน้าา จิ้มปักหมุดได้เลย",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCongbtOF4PDmJ-HOXx0jSIQ",
+          "name": "MyxNyx I VtuberTH",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T06:43:36.229Z",
+      "updatedAt": "2026-12-07T06:43:36.229Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "g-eg4BYnMOs",
       "platform": "youtube",
       "type": "live",
@@ -2922,7 +3016,54 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-06T23:57:21.730Z",
+      "updatedAt": "2026-12-07T06:43:23.146Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "RsGFswysR7I",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCx-794HAMtHCZBnV_GSdduA",
+      "channelName": "Renncia",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【Aion2】แล้วมา Ludra HM final round | Renncia",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCx-794HAMtHCZBnV_GSdduA",
+          "name": "Renncia",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T06:43:16.591Z",
+      "updatedAt": "2026-12-07T06:43:16.591Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

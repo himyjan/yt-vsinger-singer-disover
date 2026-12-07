@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:20:49.475Z",
+  "generatedAt": "2026-12-07T07:07:44.839Z",
   "items": [
     {
       "id": "vQlrWzFcfwE",
@@ -144,6 +144,59 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "322769928795",
+      "platform": "twitch",
+      "url": "https://twitch.tv/lnw_neuatong",
+      "type": "live",
+      "channelId": "UCaNQI1xcU1ZC4W0guaIMgTg",
+      "channelName": "ศาลเจ้ามังกรเนื้อทอง",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "female",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "โอ๊ยๆ! สมองบูดไปหมดแล้ว🎌  | Study With Me #14",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lnw_neuatong-640x360.jpg",
+      "publishedAt": "2026-12-07T06:01:45Z",
+      "scheduledStart": "2026-12-07T06:01:45Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCaNQI1xcU1ZC4W0guaIMgTg",
+          "name": "ศาลเจ้ามังกรเนื้อทอง",
+          "kind": "virtual",
+          "region": "sea"
+        },
+        {
+          "channelId": null,
+          "name": "Me #14",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 82,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T06:43:23.341Z",
+      "updatedAt": "2026-12-07T06:43:23.341Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316419039337",
       "platform": "twitch",
       "url": "https://twitch.tv/inukamigrimzzy",
@@ -211,9 +264,9 @@
       "publishedAt": "2026-12-06T14:22:23Z",
       "scheduledStart": "2026-12-06T14:22:23Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-07T06:43:23.341Z",
+      "duration": 58860,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -233,7 +286,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T17:41:28.554Z",
-      "updatedAt": "2026-12-06T23:57:48.113Z",
+      "updatedAt": "2026-12-07T06:43:23.341Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3345,7 +3398,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:18.900Z",
-      "updatedAt": "2026-12-06T23:57:20.186Z",
+      "updatedAt": "2026-12-07T06:43:15.731Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3392,7 +3445,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-12-06T23:57:34.887Z",
+      "updatedAt": "2026-12-07T06:43:21.532Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

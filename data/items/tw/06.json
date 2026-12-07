@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:20:49.475Z",
+  "generatedAt": "2026-12-07T07:07:44.839Z",
   "items": [
     {
       "id": "dwli_-WpTr4",
@@ -2020,6 +2020,53 @@
       "source": "api",
       "addedAt": "2026-10-25T11:22:49.894Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316392752744",
+      "platform": "twitch",
+      "url": "https://twitch.tv/lizzz0705",
+      "type": "live",
+      "channelId": "UCrbX8JXVe6aYNmh6tiR34GQ",
+      "channelName": "只是個栗子",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "寶貝們想我了嗎  - !斗內 !週邊",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lizzz0705-640x360.jpg",
+      "publishedAt": "2026-12-07T06:24:00Z",
+      "scheduledStart": "2026-12-07T06:24:00Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCrbX8JXVe6aYNmh6tiR34GQ",
+          "name": "只是個栗子",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 8,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T06:43:23.146Z",
+      "updatedAt": "2026-12-07T06:43:23.146Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6984,7 +7031,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-12-06T23:57:20.186Z",
+      "updatedAt": "2026-12-07T06:43:15.731Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

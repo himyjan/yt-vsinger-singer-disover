@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:20:49.475Z",
+  "generatedAt": "2026-12-07T07:07:44.839Z",
   "items": [
     {
       "id": "q1ls6HmTVwc",
@@ -1926,6 +1926,147 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "fm1qPHrvEos",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCB55pRcRNqH1c2ZqeFam8aA",
+      "channelName": "Ayana ch. 亞彌奈",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【單曲循環歌雜】每進來一個人跟我說早安即可獲得一首波仔之歌(?) ฅ^•ﻌ•^ฅ｜亞彌奈 Ayana #初見&amp;降落大歡迎",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-07T06:43:15.731Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-07T06:43:15.731Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCB55pRcRNqH1c2ZqeFam8aA",
+          "name": "Ayana ch. 亞彌奈",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T23:57:20.186Z",
+      "updatedAt": "2026-12-07T06:43:15.731Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316886590707",
+      "platform": "twitch",
+      "url": "https://twitch.tv/senyatsuzuki",
+      "type": "live",
+      "channelId": "UCbaJ23sx7adHYYk29VIYe0Q",
+      "channelName": "千夜津月 Tsuzuki Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【Splatoon 3♡觀眾參加型】活動！期待邂逅裝備能力的武器子盃♡【HKVTuber】",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_senyatsuzuki-640x360.jpg",
+      "publishedAt": "2026-12-07T06:00:47Z",
+      "scheduledStart": "2026-12-07T06:00:47Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCbaJ23sx7adHYYk29VIYe0Q",
+          "name": "千夜津月 Tsuzuki Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 3,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T06:43:23.341Z",
+      "updatedAt": "2026-12-07T06:43:23.341Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316392153320",
+      "platform": "twitch",
+      "url": "https://twitch.tv/belides_channel",
+      "type": "live",
+      "channelId": "UCzrXkz5GIkzln9aeNXWyj0g",
+      "channelName": "貝莉蒂絲_Belides",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "好想蛙蛙(๑ơ ₃ ơ)♥ 但要努力工作一下了_(:3 ⌒ﾞ)_｜健身環倒數  ★ 2844|| ★★ 13682 ||★★★ 480｜20261207",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_belides_channel-640x360.jpg",
+      "publishedAt": "2026-12-07T02:35:11Z",
+      "scheduledStart": "2026-12-07T02:35:11Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCzrXkz5GIkzln9aeNXWyj0g",
+          "name": "貝莉蒂絲_Belides",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 29,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T06:43:23.146Z",
+      "updatedAt": "2026-12-07T06:43:23.146Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7178,7 +7319,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
-      "updatedAt": "2026-12-06T23:57:34.887Z",
+      "updatedAt": "2026-12-07T06:43:21.532Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7559,11 +7700,11 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "fm1qPHrvEos",
+      "id": "kX9ns-Auzaw",
       "platform": "youtube",
       "type": "live",
-      "channelId": "UCB55pRcRNqH1c2ZqeFam8aA",
-      "channelName": "Ayana ch. 亞彌奈",
+      "channelId": "UCLtQucBsU-L1C3dRmjXIt0A",
+      "channelName": "彭奇Ponchiぽんち Ch.",
       "channelKind": "virtual",
       "region": "tw",
       "gender": "unknown",
@@ -7572,7 +7713,7 @@
       ],
       "isAi": false,
       "variant": "vtuber",
-      "title": "【單曲循環歌雜】每進來一個人跟我說早安即可獲得一首波仔之歌(?) ฅ^•ﻌ•^ฅ｜亞彌奈 Ayana #初見&amp;降落大歡迎",
+      "title": "【松鼠開台中】簡單玩玩 #台V #初見歡迎",
       "description": null,
       "thumbnail": null,
       "publishedAt": null,
@@ -7588,8 +7729,8 @@
       "isCollab": false,
       "collaborators": [
         {
-          "channelId": "UCB55pRcRNqH1c2ZqeFam8aA",
-          "name": "Ayana ch. 亞彌奈",
+          "channelId": "UCLtQucBsU-L1C3dRmjXIt0A",
+          "name": "彭奇Ponchiぽんち Ch.",
           "kind": "virtual",
           "region": "tw"
         }
@@ -7600,8 +7741,8 @@
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
-      "addedAt": "2026-12-06T23:57:20.186Z",
-      "updatedAt": "2026-12-06T23:57:20.186Z",
+      "addedAt": "2026-12-07T06:43:38.353Z",
+      "updatedAt": "2026-12-07T06:43:38.353Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

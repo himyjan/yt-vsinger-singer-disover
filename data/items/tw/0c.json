@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:20:49.475Z",
+  "generatedAt": "2026-12-07T07:07:44.839Z",
   "items": [
     {
       "id": "0nuhXoHXm64",
@@ -1789,6 +1789,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316823357298",
+      "platform": "twitch",
+      "url": "https://twitch.tv/nidnid07",
+      "type": "live",
+      "channelId": "UC-zb5x9qibhXiwlBOYhjvwA",
+      "channelName": "Nid",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "快要去別的遊戲的基礎練習 | 雙平台直播   | 目標明年也要參加水餃盃   |  請幫我按個追隨謝謝 | @NIDNID07",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nidnid07-640x360.jpg",
+      "publishedAt": "2026-12-07T03:03:11Z",
+      "scheduledStart": "2026-12-07T03:03:11Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-zb5x9qibhXiwlBOYhjvwA",
+          "name": "Nid",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 8,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T06:43:13.373Z",
+      "updatedAt": "2026-12-07T06:43:13.373Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316811927793",
       "platform": "twitch",
       "url": "https://twitch.tv/yumi_mi030",
@@ -1809,9 +1856,9 @@
       "publishedAt": "2026-12-07T00:12:04Z",
       "scheduledStart": "2026-12-07T00:12:04Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-07T06:43:23.341Z",
+      "duration": 23479,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1831,7 +1878,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T23:57:48.113Z",
-      "updatedAt": "2026-12-06T23:57:48.113Z",
+      "updatedAt": "2026-12-07T06:43:23.341Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6608,7 +6655,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:12.127Z",
-      "updatedAt": "2026-12-06T23:57:20.186Z",
+      "updatedAt": "2026-12-07T06:43:15.731Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6937,7 +6984,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-12-06T23:57:29.044Z",
+      "updatedAt": "2026-12-07T06:43:36.229Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6984,7 +7031,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-12-06T23:57:34.887Z",
+      "updatedAt": "2026-12-07T06:43:21.532Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7230,6 +7277,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "TaJ6Uab3-20",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCyj8fnQ9v2Kd8YF2fhZx3dg",
+      "channelName": "楓月 蝕 𝓜𝓪𝓹𝓵𝓮 𝓶𝓸𝓸𝓷",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "《Probably Stolen：深空當鋪》這東西看起來超像贓物...但我決定收了！EP.1｜楓月蝕｜",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCyj8fnQ9v2Kd8YF2fhZx3dg",
+          "name": "楓月 蝕 𝓜𝓪𝓹𝓵𝓮 𝓶𝓸𝓸𝓷",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T06:43:36.229Z",
+      "updatedAt": "2026-12-07T06:43:36.229Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "Vk_0sRnEmp0",
       "platform": "youtube",
       "type": "live",
@@ -7272,7 +7366,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-06T23:57:34.887Z",
+      "updatedAt": "2026-12-07T06:43:21.532Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

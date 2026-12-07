@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:20:49.475Z",
+  "generatedAt": "2026-12-07T07:07:44.839Z",
   "items": [
     {
       "id": "Fx_yVdv-4F8",
@@ -234,6 +234,59 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316392667112",
+      "platform": "twitch",
+      "url": "https://twitch.tv/cazzidygaming",
+      "type": "live",
+      "channelId": "UCd6YGF86809wm80WqYEHsAw",
+      "channelName": "CazzidyGaming",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "HUNGER GAMES ON FORTNITE INFINITE with @slushy_space @mistyangeltv | $400 = DONO GOAL FACE CAM FOR BILLS AND DEBTS | #vtuber #fortnite",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cazzidygaming-640x360.jpg",
+      "publishedAt": "2026-12-07T05:57:47Z",
+      "scheduledStart": "2026-12-07T05:57:47Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCd6YGF86809wm80WqYEHsAw",
+          "name": "CazzidyGaming",
+          "kind": "virtual",
+          "region": "sea"
+        },
+        {
+          "channelId": null,
+          "name": "@slushy_space @mistyangeltv",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 41,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T06:43:23.341Z",
+      "updatedAt": "2026-12-07T06:43:23.341Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

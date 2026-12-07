@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:20:49.475Z",
+  "generatedAt": "2026-12-07T07:07:44.839Z",
   "items": [
     {
       "id": "o9ofLtRN4FU",
@@ -187,6 +187,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "LTtcKkef5jM",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCnS5IYNyGKOti9cFlK5SefQ",
+      "channelName": "Michi Mochievee",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "Zedd - Clarity || Michi Mochievee Cover",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-07T06:43:15.731Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-07T06:43:15.731Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": "Zedd",
+      "originalArtist": "Clarity || Michi Mochievee Cover",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCnS5IYNyGKOti9cFlK5SefQ",
+          "name": "Michi Mochievee",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-03T17:05:11.815Z",
+      "updatedAt": "2026-12-07T06:43:15.731Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1509,53 +1556,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "LTtcKkef5jM",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCnS5IYNyGKOti9cFlK5SefQ",
-      "channelName": "Michi Mochievee",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "female",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "Zedd - Clarity || Michi Mochievee Cover",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": "Zedd",
-      "originalArtist": "Clarity || Michi Mochievee Cover",
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCnS5IYNyGKOti9cFlK5SefQ",
-          "name": "Michi Mochievee",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-03T17:05:11.815Z",
-      "updatedAt": "2026-12-06T23:57:20.186Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "rmywxDviUNE",
       "platform": "youtube",
       "type": "live",
@@ -1645,7 +1645,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T18:17:23.382Z",
-      "updatedAt": "2026-12-06T23:57:21.730Z",
+      "updatedAt": "2026-12-07T06:43:23.146Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

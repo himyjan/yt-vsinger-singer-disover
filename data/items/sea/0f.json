@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:20:49.475Z",
+  "generatedAt": "2026-12-07T07:07:44.839Z",
   "items": [
     {
       "id": "LUJdS4IMDd4",
@@ -332,6 +332,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316443556458",
+      "platform": "twitch",
+      "url": "https://twitch.tv/ecotone_tv",
+      "type": "live",
+      "channelId": "UCyrKzudicN18bbUmYt0qqPg",
+      "channelName": "Ecotone ch. | VtuberSisters",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "female",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "on the road again",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ecotone_tv-640x360.jpg",
+      "publishedAt": "2026-12-07T06:21:12Z",
+      "scheduledStart": "2026-12-07T06:21:12Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCyrKzudicN18bbUmYt0qqPg",
+          "name": "Ecotone ch. | VtuberSisters",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 46,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T06:43:15.731Z",
+      "updatedAt": "2026-12-07T06:43:15.731Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316421422313",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kobayashilabelle",
+      "type": "live",
+      "channelId": "UCr1U5veoLwUeMkRzgmUrdiA",
+      "channelName": "LaBelle",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "ออกกำลังกายต้นสัปดาห์",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kobayashilabelle-640x360.jpg",
+      "publishedAt": "2026-12-07T06:02:38Z",
+      "scheduledStart": "2026-12-07T06:02:38Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCr1U5veoLwUeMkRzgmUrdiA",
+          "name": "LaBelle",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 15,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T06:43:21.532Z",
+      "updatedAt": "2026-12-07T06:43:21.532Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "GAwwi8vM7bo",
       "platform": "youtube",
       "type": "live",
@@ -446,9 +540,9 @@
       "publishedAt": "2026-12-06T14:59:57Z",
       "scheduledStart": "2026-12-06T14:59:57Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-07T06:43:21.532Z",
+      "duration": 56604,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -468,7 +562,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T17:41:18.840Z",
-      "updatedAt": "2026-12-06T23:57:34.887Z",
+      "updatedAt": "2026-12-07T06:43:21.532Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3638,7 +3732,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T23:57:33.869Z",
-      "updatedAt": "2026-12-06T23:57:33.869Z",
+      "updatedAt": "2026-12-07T06:43:16.591Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3779,7 +3873,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T23:57:33.869Z",
-      "updatedAt": "2026-12-06T23:57:33.869Z",
+      "updatedAt": "2026-12-07T06:43:16.591Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
