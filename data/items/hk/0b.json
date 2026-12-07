@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:07:44.839Z",
+  "generatedAt": "2026-12-07T20:56:37.471Z",
   "items": [
     {
       "id": "YUoMGTOHolM",
@@ -328,6 +328,53 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "SnKMTYZTu78",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCFL6LIO2r5SM3-jT8nUgrlw",
+      "channelName": "Nao ch. 伊織なお【HKVTuber】",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【作業台】作業！【伊織奈櫻】【香港VTuber】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-07T20:32:34.833Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-07T20:32:34.833Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCFL6LIO2r5SM3-jT8nUgrlw",
+          "name": "Nao ch. 伊織なお【HKVTuber】",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T06:43:16.591Z",
+      "updatedAt": "2026-12-07T20:32:34.833Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1218,53 +1265,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
       "updatedAt": "2026-10-31T18:28:48.263Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "SnKMTYZTu78",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCFL6LIO2r5SM3-jT8nUgrlw",
-      "channelName": "Nao ch. 伊織なお【HKVTuber】",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【作業台】作業！【伊織奈櫻】【香港VTuber】",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCFL6LIO2r5SM3-jT8nUgrlw",
-          "name": "Nao ch. 伊織なお【HKVTuber】",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-07T06:43:16.591Z",
-      "updatedAt": "2026-12-07T06:43:16.591Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:07:44.839Z",
+  "generatedAt": "2026-12-07T20:56:37.471Z",
   "items": [
     {
       "id": "VwQXd3pe9Mo",
@@ -1037,6 +1037,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "Cn3dRdcrrv0",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC3aSBAF7ZpUyORXMzmZZC5g",
+      "channelName": "哀別·骼雷夫 - Aibelz Grave - Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "10/26 ～ 11/01  周表",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/Cn3dRdcrrv0/hq720.jpg",
+      "publishedAt": "2027-06-29T16:05:00.000Z",
+      "scheduledStart": "2027-06-29T16:05:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-07T20:32:31.878Z",
+      "duration": -17609549,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC3aSBAF7ZpUyORXMzmZZC5g",
+          "name": "哀別·骼雷夫 - Aibelz Grave - Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:17.489Z",
+      "updatedAt": "2026-12-07T20:32:31.878Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "a_vKg8R1BZ0",
       "platform": "youtube",
       "type": "live",
@@ -1621,9 +1668,9 @@
       "publishedAt": "2026-12-07T04:25:46Z",
       "scheduledStart": "2026-12-07T04:25:46Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-07T20:32:54.739Z",
+      "duration": 58028,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1643,7 +1690,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-07T06:43:13.373Z",
-      "updatedAt": "2026-12-07T06:43:13.373Z",
+      "updatedAt": "2026-12-07T20:32:54.739Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6987,53 +7034,6 @@
       "source": "api",
       "addedAt": "2026-12-04T18:17:25.570Z",
       "updatedAt": "2026-12-04T18:17:25.570Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "Cn3dRdcrrv0",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC3aSBAF7ZpUyORXMzmZZC5g",
-      "channelName": "哀別·骼雷夫 - Aibelz Grave - Ch.",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "unknown",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "10/26 ～ 11/01  周表",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/Cn3dRdcrrv0/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-06-29T16:05:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC3aSBAF7ZpUyORXMzmZZC5g",
-          "name": "哀別·骼雷夫 - Aibelz Grave - Ch.",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:17.489Z",
-      "updatedAt": "2026-12-04T09:08:21.593Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

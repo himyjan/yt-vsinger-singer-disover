@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:07:44.839Z",
+  "generatedAt": "2026-12-07T20:56:37.471Z",
   "items": [
     {
       "id": "_DETkWcliK0",
@@ -1131,6 +1131,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "5oG4vXOsy0A",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC-ucXnBzNxoONjgZVvyRfAA",
+      "channelName": "⟢ neruねる ⟣",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "⊹₊ 爺爺小內留言板 ₊⊹【週表】",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/5oG4vXOsy0A/hq720.jpg",
+      "publishedAt": "2027-05-01T12:00:00.000Z",
+      "scheduledStart": "2027-05-01T12:00:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-07T20:32:31.878Z",
+      "duration": -12497249,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-ucXnBzNxoONjgZVvyRfAA",
+          "name": "⟢ neruねる ⟣",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:23.042Z",
+      "updatedAt": "2026-12-07T20:32:31.878Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "OFikSgRV_ds",
       "platform": "youtube",
       "type": "live",
@@ -1695,6 +1742,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "318808782680",
+      "platform": "twitch",
+      "url": "https://twitch.tv/taiga_hikari",
+      "type": "live",
+      "channelId": "UCjwXUspRmu25f_JXyE5-8qQ",
+      "channelName": "虎芽光",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🐯重慶森林 // Follow Youtube @taiga_hikari",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_taiga_hikari-640x360.jpg",
+      "publishedAt": "2026-12-07T15:25:52Z",
+      "scheduledStart": "2026-12-07T15:25:52Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCjwXUspRmu25f_JXyE5-8qQ",
+          "name": "虎芽光",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 78,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T20:32:54.739Z",
+      "updatedAt": "2026-12-07T20:32:54.739Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315761640303",
       "platform": "twitch",
       "url": "https://twitch.tv/onifuji_zomy",
@@ -1715,9 +1809,9 @@
       "publishedAt": "2026-12-06T20:14:58Z",
       "scheduledStart": "2026-12-06T20:14:58Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-07T20:32:42.389Z",
+      "duration": 87464,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1737,7 +1831,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T23:57:34.887Z",
-      "updatedAt": "2026-12-07T06:43:21.532Z",
+      "updatedAt": "2026-12-07T20:32:42.389Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6750,53 +6844,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "5oG4vXOsy0A",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC-ucXnBzNxoONjgZVvyRfAA",
-      "channelName": "⟢ neruねる ⟣",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "unknown",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "⊹₊ 爺爺小內留言板 ₊⊹【週表】",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/5oG4vXOsy0A/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-05-01T12:00:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC-ucXnBzNxoONjgZVvyRfAA",
-          "name": "⟢ neruねる ⟣",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-11-30T01:53:07.041Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "6HlRRY7HLFc",
       "platform": "youtube",
       "type": "live",
@@ -6839,7 +6886,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-06T00:48:06.330Z",
+      "updatedAt": "2026-12-07T20:32:42.389Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6934,6 +6981,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
       "updatedAt": "2026-12-05T09:34:40.825Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "cw1ffskuxPA",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC7ME7-uenp2t1oU-F2T1nww",
+      "channelName": "阿迦列斯.凱薩 Arckerres.Kaiser ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "初見!! 變成革命軍的好夥伴了!?｜Probably Stolen 深空當鋪 #4｜阿迦列斯．凱薩",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC7ME7-uenp2t1oU-F2T1nww",
+          "name": "阿迦列斯.凱薩 Arckerres.Kaiser ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T20:32:22.878Z",
+      "updatedAt": "2026-12-07T20:32:22.878Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7309,7 +7403,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-04T09:08:17.280Z",
+      "updatedAt": "2026-12-07T20:32:42.389Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7356,7 +7450,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-12-07T06:43:21.532Z",
+      "updatedAt": "2026-12-07T20:32:42.389Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7408,6 +7502,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "TR4wlIf-NkM",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCQukyLt2W7dRaUw9r3vkHPA",
+      "channelName": "夏伊拉 / Shyla Channel",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【ASMR】生乳心音♡明天要放假了...來媽媽的懷裡撒嬌吧♡ 【睡眠導入/耳舐め/心音/耳かき/囁き | 3DIO FS XLR】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCQukyLt2W7dRaUw9r3vkHPA",
+          "name": "夏伊拉 / Shyla Channel",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T20:32:54.739Z",
+      "updatedAt": "2026-12-07T20:32:54.739Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "UdzjniL0Lm8",
       "platform": "youtube",
       "type": "live",
@@ -7450,7 +7591,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-06T23:57:21.730Z",
+      "updatedAt": "2026-12-07T20:32:42.906Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

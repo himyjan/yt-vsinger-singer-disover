@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:07:44.839Z",
+  "generatedAt": "2026-12-07T20:56:37.471Z",
   "items": [
     {
       "id": "mLVUT1sQ_Yw",
@@ -2091,9 +2091,9 @@
       "publishedAt": "2026-12-07T06:07:04Z",
       "scheduledStart": "2026-12-07T06:07:04Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-07T20:32:42.906Z",
+      "duration": 51938,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -2113,7 +2113,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-07T06:43:23.146Z",
-      "updatedAt": "2026-12-07T06:43:23.146Z",
+      "updatedAt": "2026-12-07T20:32:42.906Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6622,7 +6622,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-12-07T06:43:16.591Z",
+      "updatedAt": "2026-12-07T20:32:34.833Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6763,7 +6763,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-12-07T06:43:21.532Z",
+      "updatedAt": "2026-12-07T20:32:42.389Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6951,7 +6951,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-12-07T06:43:21.532Z",
+      "updatedAt": "2026-12-07T20:32:42.389Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6998,7 +6998,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:33.129Z",
-      "updatedAt": "2026-12-06T17:41:21.275Z",
+      "updatedAt": "2026-12-07T20:32:42.906Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7568,7 +7568,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-12-07T06:43:21.532Z",
+      "updatedAt": "2026-12-07T20:32:42.389Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7615,7 +7615,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-07T06:43:21.532Z",
+      "updatedAt": "2026-12-07T20:32:42.389Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7662,7 +7662,54 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T23:57:34.887Z",
-      "updatedAt": "2026-12-07T06:43:21.532Z",
+      "updatedAt": "2026-12-07T20:32:42.389Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "zEvIHqw980o",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC_5TmFX-OvvH9oxls68CLzw",
+      "channelName": "稻禾 KomeSaku Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🌾LIVE  12.13  —【 稻禾 ✧ 台灣霹靂火 】米粒精靈 VTuber｜台灣霹靂火正式上線啦！有新角色欸！！玩過就知稻了啦！！！#reburnthebonfireoftaiwan #live",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_5TmFX-OvvH9oxls68CLzw",
+          "name": "稻禾 KomeSaku Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T20:32:50.589Z",
+      "updatedAt": "2026-12-07T20:32:50.589Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

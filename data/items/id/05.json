@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:07:44.839Z",
+  "generatedAt": "2026-12-07T20:56:37.471Z",
   "items": [
     {
       "id": "BEbAnvu_4kw",
@@ -187,6 +187,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
       "updatedAt": "2026-12-05T09:34:33.139Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "0arwZHhogko",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC9ik6MJGi3esadK15ioS6FA",
+      "channelName": "Aqua Naira Ch.",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "WORLD OF WARSHIPS - SYAAAAAPPP (+INFO GIVEAWAY MERCH)",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-07T20:32:22.878Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-07T20:32:22.878Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": "WORLD OF WARSHIPS",
+      "originalArtist": "SYAAAAAPPP (+INFO GIVEAWAY MERCH)",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC9ik6MJGi3esadK15ioS6FA",
+          "name": "Aqua Naira Ch.",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:21.883Z",
+      "updatedAt": "2026-12-07T20:32:22.878Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1222,53 +1269,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "0arwZHhogko",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC9ik6MJGi3esadK15ioS6FA",
-      "channelName": "Aqua Naira Ch.",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "female",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "WORLD OF WARSHIPS - SYAAAAAPPP (+INFO GIVEAWAY MERCH)",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": "WORLD OF WARSHIPS",
-      "originalArtist": "SYAAAAAPPP (+INFO GIVEAWAY MERCH)",
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC9ik6MJGi3esadK15ioS6FA",
-          "name": "Aqua Naira Ch.",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-06T17:41:21.883Z",
-      "updatedAt": "2026-12-06T17:41:21.883Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "4uTRXJjPy5Y",
       "platform": "youtube",
       "type": "live",
@@ -1405,7 +1405,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-07T06:43:23.146Z",
+      "updatedAt": "2026-12-07T20:32:42.906Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

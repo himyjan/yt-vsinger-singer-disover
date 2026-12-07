@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:20:49.475Z",
+  "generatedAt": "2026-12-07T20:56:37.471Z",
   "items": [
     {
       "id": "QlHyUuqiIPY",
@@ -93,6 +93,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "O4FtQpWRAB8",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC25e5qEqvVaG_VKrkTmJBmw",
+      "channelName": "Lucene Ch.",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【WEEKLY SCHEDULE】19/10/2024 - 25/10/2025 | LUCENE 🌜",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/O4FtQpWRAB8/hq720.jpg",
+      "publishedAt": "2027-05-30T17:00:00.000Z",
+      "scheduledStart": "2027-05-30T17:00:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-12-07T20:32:31.878Z",
+      "duration": -15020849,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": "【WEEKLY SCHEDULE】19/10/2024",
+      "originalArtist": "25/10/2025 | LUCENE 🌜",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC25e5qEqvVaG_VKrkTmJBmw",
+          "name": "Lucene Ch.",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:25.311Z",
+      "updatedAt": "2026-12-07T20:32:31.878Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316445727210",
+      "platform": "twitch",
+      "url": "https://twitch.tv/charmenza_",
+      "type": "live",
+      "channelId": "UCjmadIPDPK-9pUWm0mFTuog",
+      "channelName": "Charmenza",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "female",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "#ChooseWiselyShowcase Festival 2026 Co-Stream💬✨Watch Party🍵🎄✨ -- Come & JOIN the chat! Follow @charmenza_ ✨🐱!pp !throne !tip !exitlag",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_charmenza_-640x360.jpg",
+      "publishedAt": "2026-12-07T17:12:28Z",
+      "scheduledStart": "2026-12-07T17:12:28Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCjmadIPDPK-9pUWm0mFTuog",
+          "name": "Charmenza",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 17,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T20:32:42.389Z",
+      "updatedAt": "2026-12-07T20:32:42.389Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2671,53 +2765,6 @@
       "source": "api",
       "addedAt": "2026-12-04T18:17:23.383Z",
       "updatedAt": "2026-12-04T18:17:23.383Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "O4FtQpWRAB8",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC25e5qEqvVaG_VKrkTmJBmw",
-      "channelName": "Lucene Ch.",
-      "channelKind": "virtual",
-      "region": "sea",
-      "gender": "unknown",
-      "languages": [
-        "en"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【WEEKLY SCHEDULE】19/10/2024 - 25/10/2025 | LUCENE 🌜",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/O4FtQpWRAB8/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-05-30T17:00:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": "【WEEKLY SCHEDULE】19/10/2024",
-      "originalArtist": "25/10/2025 | LUCENE 🌜",
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC25e5qEqvVaG_VKrkTmJBmw",
-          "name": "Lucene Ch.",
-          "kind": "virtual",
-          "region": "sea"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:25.311Z",
-      "updatedAt": "2026-11-02T11:59:29.225Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

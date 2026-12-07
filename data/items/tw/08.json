@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T16:17:57.295Z",
+  "generatedAt": "2026-12-07T20:56:37.471Z",
   "items": [
     {
       "id": "s_-QdRMXHeM",
@@ -1319,6 +1319,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "Ipceiohumss",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCcXogpVnU_WPK7a66nFM01Q",
+      "channelName": "可樂月月 ColaMoon Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【星布谷地】12/7 這不是教堂旅遊，這是移民星球沒轉生繼續當社畜 | 可樂月月 ColaMoon",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-07T20:32:41.322Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-07T20:32:41.322Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCcXogpVnU_WPK7a66nFM01Q",
+          "name": "可樂月月 ColaMoon Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T06:43:38.353Z",
+      "updatedAt": "2026-12-07T20:32:41.322Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315763523183",
+      "platform": "twitch",
+      "url": "https://twitch.tv/flowrain777",
+      "type": "live",
+      "channelId": "UC2vQb_MyqKYf7Vvz2G6a9uw",
+      "channelName": "流雨 りゅうう",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【流雨】醒了!!螢幕拉近更強 |12/07|水哥|技術|聊天|!簽到|!愛水水|!rank| @flowrain777",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_flowrain777-640x360.jpg",
+      "publishedAt": "2026-12-07T11:10:08Z",
+      "scheduledStart": "2026-12-07T11:10:08Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC2vQb_MyqKYf7Vvz2G6a9uw",
+          "name": "流雨 りゅうう",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 5,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T20:32:22.878Z",
+      "updatedAt": "2026-12-07T20:32:22.878Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315751024494",
       "platform": "twitch",
       "url": "https://twitch.tv/mibao1013",
@@ -1339,9 +1433,9 @@
       "publishedAt": "2026-12-07T01:13:17Z",
       "scheduledStart": "2026-12-07T01:13:17Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-07T20:32:22.878Z",
+      "duration": 69545,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1361,7 +1455,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-07T06:43:36.229Z",
-      "updatedAt": "2026-12-07T06:43:36.229Z",
+      "updatedAt": "2026-12-07T20:32:22.878Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6427,7 +6521,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T17:41:18.772Z",
-      "updatedAt": "2026-12-06T17:41:18.772Z",
+      "updatedAt": "2026-12-07T20:32:41.322Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6615,54 +6709,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-04T09:08:17.280Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "Ipceiohumss",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCcXogpVnU_WPK7a66nFM01Q",
-      "channelName": "可樂月月 ColaMoon Ch.",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "female",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【星布谷地】12/7 這不是教堂旅遊，這是移民星球沒轉生繼續當社畜 | 可樂月月 ColaMoon",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCcXogpVnU_WPK7a66nFM01Q",
-          "name": "可樂月月 ColaMoon Ch.",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-07T06:43:38.353Z",
-      "updatedAt": "2026-12-07T06:43:38.353Z",
+      "updatedAt": "2026-12-07T20:32:42.389Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6756,7 +6803,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-01T13:12:46.975Z",
-      "updatedAt": "2026-12-06T23:57:34.887Z",
+      "updatedAt": "2026-12-07T20:32:42.389Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6803,7 +6850,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-12-07T06:43:21.532Z",
+      "updatedAt": "2026-12-07T20:32:42.389Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6991,7 +7038,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-12-07T06:43:21.532Z",
+      "updatedAt": "2026-12-07T20:32:42.389Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7038,7 +7085,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
-      "updatedAt": "2026-12-07T06:43:38.353Z",
+      "updatedAt": "2026-12-07T20:32:41.322Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

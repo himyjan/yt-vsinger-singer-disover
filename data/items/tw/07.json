@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:07:44.839Z",
+  "generatedAt": "2026-12-07T20:56:37.471Z",
   "items": [
     {
       "id": "GQXY3pEIiBM",
@@ -1738,6 +1738,53 @@
       "source": "api",
       "addedAt": "2026-10-25T11:22:49.894Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "kz8W-MfXxt0",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC39mro1O_sEXYa8Zfg1lr7g",
+      "channelName": "一二三未羽希",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "初配信待機室",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-07T20:32:31.878Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-07T20:32:31.878Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC39mro1O_sEXYa8Zfg1lr7g",
+          "name": "一二三未羽希",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-03T17:05:30.116Z",
+      "updatedAt": "2026-12-07T20:32:31.878Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6239,6 +6286,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "-FUV327fJn4",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCHGtbjPexa0or55SJ0o40pA",
+      "channelName": "戀旅行",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【戀旅行】PC - 新楓之谷MapleStory",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": "【戀旅行】PC",
+      "originalArtist": "新楓之谷MapleStory",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCHGtbjPexa0or55SJ0o40pA",
+          "name": "戀旅行",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T20:32:34.833Z",
+      "updatedAt": "2026-12-07T20:32:34.833Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315757336943",
       "platform": "twitch",
       "type": "live",
@@ -6516,7 +6610,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-07T06:43:21.532Z",
+      "updatedAt": "2026-12-07T20:32:42.389Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6658,53 +6752,6 @@
       "source": "api",
       "addedAt": "2026-11-28T13:55:12.316Z",
       "updatedAt": "2026-11-28T13:55:12.316Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "kz8W-MfXxt0",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC39mro1O_sEXYa8Zfg1lr7g",
-      "channelName": "一二三未羽希",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "unknown",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "初配信待機室",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC39mro1O_sEXYa8Zfg1lr7g",
-          "name": "一二三未羽希",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-03T17:05:30.116Z",
-      "updatedAt": "2026-12-03T17:05:30.116Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

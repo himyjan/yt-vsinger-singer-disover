@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:07:44.839Z",
+  "generatedAt": "2026-12-07T20:56:37.471Z",
   "items": [
     {
       "id": "3TxNKzCYIDU",
@@ -1180,6 +1180,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "lO_18y1j5Mo",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCesfzmfykN25pNuPTve3fgg",
+      "channelName": "Chelly McBunny",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "aku pulang.",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCesfzmfykN25pNuPTve3fgg",
+          "name": "Chelly McBunny",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T20:32:22.878Z",
+      "updatedAt": "2026-12-07T20:32:22.878Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "VaYzI6j2NjA",
       "platform": "youtube",
       "type": "live",
@@ -1222,7 +1269,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T17:41:21.275Z",
-      "updatedAt": "2026-12-07T06:43:23.146Z",
+      "updatedAt": "2026-12-07T20:32:42.906Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

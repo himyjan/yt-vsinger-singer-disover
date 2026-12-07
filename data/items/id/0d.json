@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:07:44.839Z",
+  "generatedAt": "2026-12-07T20:56:37.471Z",
   "items": [
     {
       "id": "Yj5-0M7ifn4",
@@ -187,6 +187,53 @@
       "source": "api",
       "addedAt": "2026-10-28T05:38:36.215Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "318593180132",
+      "platform": "twitch",
+      "url": "https://twitch.tv/fionn",
+      "type": "live",
+      "channelId": "UCbTxh5WItfl6Kyim9ma32Kg",
+      "channelName": "Fionn【VIMECO】",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Monday madness w/ @krinxshow @astarriapple @rikisnotaferret @ritchie",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fionn-640x360.jpg",
+      "publishedAt": "2026-12-07T18:00:22Z",
+      "scheduledStart": "2026-12-07T18:00:22Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCbTxh5WItfl6Kyim9ma32Kg",
+          "name": "Fionn【VIMECO】",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 39,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T20:32:31.878Z",
+      "updatedAt": "2026-12-07T20:32:31.878Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1223,7 +1270,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
-      "updatedAt": "2026-12-07T06:43:15.731Z",
+      "updatedAt": "2026-12-07T20:32:50.589Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }
