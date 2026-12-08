@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:56:37.471Z",
+  "generatedAt": "2026-12-08T07:25:21.407Z",
   "items": [
     {
       "id": "VwQXd3pe9Mo",
@@ -1644,6 +1644,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
       "updatedAt": "2026-11-30T11:07:45.603Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315765832175",
+      "platform": "twitch",
+      "url": "https://twitch.tv/onifuji_zomy",
+      "type": "live",
+      "channelId": "UCuWDQapjuGEGjxP8nfbEuaA",
+      "channelName": "OniFuji Zomy",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[EN/CANTO] so much to do | @OniFuji_Zomy | D914",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_onifuji_zomy-640x360.jpg",
+      "publishedAt": "2026-12-08T04:50:04Z",
+      "scheduledStart": "2026-12-08T04:50:04Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCuWDQapjuGEGjxP8nfbEuaA",
+          "name": "OniFuji Zomy",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 2,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:01:06.673Z",
+      "updatedAt": "2026-12-08T07:01:06.673Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

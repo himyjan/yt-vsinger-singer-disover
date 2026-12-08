@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:56:37.471Z",
+  "generatedAt": "2026-12-08T07:25:21.407Z",
   "items": [
     {
       "id": "QlHyUuqiIPY",
@@ -144,6 +144,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316447508842",
+      "platform": "twitch",
+      "url": "https://twitch.tv/martinicapyni",
+      "type": "live",
+      "channelId": "UCAh6wRJjHmjONBgsoXxqhjg",
+      "channelName": "Martini Capyni",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "How Heavy Is The Rain?【Heavy Rain | #1 | ENG/FIL】",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_martinicapyni-640x360.jpg",
+      "publishedAt": "2026-12-08T05:35:49Z",
+      "scheduledStart": "2026-12-08T05:35:49Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCAh6wRJjHmjONBgsoXxqhjg",
+          "name": "Martini Capyni",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 10,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:00:44.588Z",
+      "updatedAt": "2026-12-08T07:00:44.588Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316445727210",
       "platform": "twitch",
       "url": "https://twitch.tv/charmenza_",
@@ -164,9 +211,9 @@
       "publishedAt": "2026-12-07T17:12:28Z",
       "scheduledStart": "2026-12-07T17:12:28Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-08T07:01:06.673Z",
+      "duration": 49718,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-07T20:32:42.389Z",
-      "updatedAt": "2026-12-07T20:32:42.389Z",
+      "updatedAt": "2026-12-08T07:01:06.673Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

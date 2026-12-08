@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:56:37.471Z",
+  "generatedAt": "2026-12-08T07:25:21.407Z",
   "items": [
     {
       "id": "LUJdS4IMDd4",
@@ -328,6 +328,53 @@
       "source": "api",
       "addedAt": "2026-10-27T17:58:40.188Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "742XQv2YDTk",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCUH2P2QP0-0wbHJkOQbK5WQ",
+      "channelName": "Seiko Vtuber",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【🔴Slap 'em UP】อะ ได้เวลาตบไพ่เลยเว้ยยยย",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-08T07:01:05.135Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-08T07:01:05.135Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCUH2P2QP0-0wbHJkOQbK5WQ",
+          "name": "Seiko Vtuber",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-03T17:05:07.781Z",
+      "updatedAt": "2026-12-08T07:01:05.135Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3643,53 +3690,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "742XQv2YDTk",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCUH2P2QP0-0wbHJkOQbK5WQ",
-      "channelName": "Seiko Vtuber",
-      "channelKind": "virtual",
-      "region": "sea",
-      "gender": "unknown",
-      "languages": [
-        "en"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【🔴Slap 'em UP】อะ ได้เวลาตบไพ่เลยเว้ยยยย",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCUH2P2QP0-0wbHJkOQbK5WQ",
-          "name": "Seiko Vtuber",
-          "kind": "virtual",
-          "region": "sea"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-03T17:05:07.781Z",
-      "updatedAt": "2026-12-05T18:39:18.587Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "B7UeTZb_jaU",
       "platform": "youtube",
       "type": "live",
@@ -3732,7 +3732,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-12-06T23:57:20.186Z",
+      "updatedAt": "2026-12-08T07:00:58.019Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

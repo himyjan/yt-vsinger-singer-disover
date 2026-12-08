@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:56:37.471Z",
+  "generatedAt": "2026-12-08T07:25:21.407Z",
   "items": [
     {
       "id": "uV_cVFVpQx8",
@@ -1695,6 +1695,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "315754673902",
+      "platform": "twitch",
+      "url": "https://twitch.tv/meteoritemusic",
+      "type": "live",
+      "channelId": "UCdYyygH40Je_V8UU18IGLoA",
+      "channelName": "阿隕",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【阿隕】｜應該算是溫度計版脈流，一起打地獄【為歌姬獻上喝采】｜歡迎聊天｜ YT圖奇雙開",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_meteoritemusic-640x360.jpg",
+      "publishedAt": "2026-12-08T04:54:26Z",
+      "scheduledStart": "2026-12-08T04:54:26Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCdYyygH40Je_V8UU18IGLoA",
+          "name": "阿隕",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 3,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:00:43.025Z",
+      "updatedAt": "2026-12-08T07:00:43.025Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316424989673",
+      "platform": "twitch",
+      "url": "https://twitch.tv/belides_channel",
+      "type": "live",
+      "channelId": "UCzrXkz5GIkzln9aeNXWyj0g",
+      "channelName": "貝莉蒂絲_Belides",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "打滾打滾~~~_(:3 ⌒ﾞ)_｜健身環倒數  ★ 2844|| ★★ 13682 ||★★★ 480｜20261208",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_belides_channel-640x360.jpg",
+      "publishedAt": "2026-12-08T04:21:14Z",
+      "scheduledStart": "2026-12-08T04:21:14Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCzrXkz5GIkzln9aeNXWyj0g",
+          "name": "貝莉蒂絲_Belides",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 30,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:00:44.588Z",
+      "updatedAt": "2026-12-08T07:00:44.588Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "4mM3zfuR8kk",
       "platform": "youtube",
       "type": "live",
@@ -1762,9 +1856,9 @@
       "publishedAt": "2026-12-07T12:56:54Z",
       "scheduledStart": "2026-12-07T12:56:54Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-08T07:00:43.383Z",
+      "duration": 65029,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1784,7 +1878,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-07T20:32:41.322Z",
-      "updatedAt": "2026-12-07T20:32:41.322Z",
+      "updatedAt": "2026-12-08T07:00:43.383Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6390,7 +6484,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
-      "updatedAt": "2026-12-04T18:17:30.010Z",
+      "updatedAt": "2026-12-08T07:01:06.673Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6578,7 +6672,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.693Z",
-      "updatedAt": "2026-12-07T20:32:42.389Z",
+      "updatedAt": "2026-12-08T07:01:06.673Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6766,7 +6860,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-12-07T20:32:50.589Z",
+      "updatedAt": "2026-12-08T07:00:58.019Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7236,7 +7330,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-07T20:32:42.906Z",
-      "updatedAt": "2026-12-07T20:32:42.906Z",
+      "updatedAt": "2026-12-08T07:00:44.588Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

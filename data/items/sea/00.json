@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:20:49.475Z",
+  "generatedAt": "2026-12-08T07:25:21.407Z",
   "items": [
     {
       "id": "J2mKuieTglU",
@@ -328,6 +328,59 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316396046056",
+      "platform": "twitch",
+      "url": "https://twitch.tv/cazzidygaming",
+      "type": "live",
+      "channelId": "UCd6YGF86809wm80WqYEHsAw",
+      "channelName": "CazzidyGaming",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "HUNGER GAMES ON FORTNITE INFINITE with FRIENDS | $400 = DONO GOAL FACE CAM FOR BILLS AND DEBTS | #vtuber #fortnite",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cazzidygaming-640x360.jpg",
+      "publishedAt": "2026-12-08T02:34:46Z",
+      "scheduledStart": "2026-12-08T02:34:46Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCd6YGF86809wm80WqYEHsAw",
+          "name": "CazzidyGaming",
+          "kind": "virtual",
+          "region": "sea"
+        },
+        {
+          "channelId": null,
+          "name": "FRIENDS",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 43,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:01:08.388Z",
+      "updatedAt": "2026-12-08T07:01:08.388Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

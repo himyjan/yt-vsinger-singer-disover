@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:20:49.475Z",
+  "generatedAt": "2026-12-08T07:25:21.407Z",
   "items": [
     {
       "id": "nsacy97jgsg",
@@ -328,6 +328,100 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-28T04:53:59.935Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316676704364",
+      "platform": "twitch",
+      "url": "https://twitch.tv/whiteyevt",
+      "type": "live",
+      "channelId": "UCJ3B0p5NY9rI2TEIZ6-Bybg",
+      "channelName": "WhitEyE",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "˙⋆✮⋆˚ Let's Petit Planet!!  | Followers Goal:404/410 | !discord !lurk !clip !ko-fi",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_whiteyevt-640x360.jpg",
+      "publishedAt": "2026-12-08T07:08:20Z",
+      "scheduledStart": "2026-12-08T07:08:20Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCJ3B0p5NY9rI2TEIZ6-Bybg",
+          "name": "WhitEyE",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 8,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:01:06.673Z",
+      "updatedAt": "2026-12-08T07:01:06.673Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316396614376",
+      "platform": "twitch",
+      "url": "https://twitch.tv/sabertoothstaz",
+      "type": "live",
+      "channelId": "UCJMNG53d-_UizA0H23n8NLQ",
+      "channelName": "SabertoothStaz",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "🦷 NEW PC STREAM -  New PC who dis? LET THE NEW ERA BEGIN! Also Yaps and Announcements.",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sabertoothstaz-640x360.jpg",
+      "publishedAt": "2026-12-08T05:38:46Z",
+      "scheduledStart": "2026-12-08T05:38:46Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCJMNG53d-_UizA0H23n8NLQ",
+          "name": "SabertoothStaz",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 7,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:00:43.383Z",
+      "updatedAt": "2026-12-08T07:00:43.383Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

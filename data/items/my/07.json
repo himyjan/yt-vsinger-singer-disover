@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:56:37.471Z",
+  "generatedAt": "2026-12-08T07:25:21.407Z",
   "items": [
+    {
+      "id": "ncRfRIIGZ5k",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCNOUPqkKo4_M9N0RCxJtbLg",
+      "channelName": "Cunomon Ch. Currynoodle Art",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "電吉他初學者報到！邊練琴邊雜談，挑戰遊戲 BGM 歡迎來聽我翻車【Cunomon 馬來西亞Vtuber】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-08T07:00:43.025Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-08T07:00:43.025Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCNOUPqkKo4_M9N0RCxJtbLg",
+          "name": "Cunomon Ch. Currynoodle Art",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:21.883Z",
+      "updatedAt": "2026-12-08T07:00:43.025Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "9FkcIn1200A",
       "platform": "youtube",
@@ -70,9 +117,9 @@
       "publishedAt": "2026-12-07T19:00:24Z",
       "scheduledStart": "2026-12-07T19:00:24Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-08T07:00:43.383Z",
+      "duration": 43219,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -92,7 +139,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-07T20:32:41.322Z",
-      "updatedAt": "2026-12-07T20:32:41.322Z",
+      "updatedAt": "2026-12-08T07:00:43.383Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -938,54 +985,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-07T20:32:54.739Z",
-      "updatedAt": "2026-12-07T20:32:54.739Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "ncRfRIIGZ5k",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCNOUPqkKo4_M9N0RCxJtbLg",
-      "channelName": "Cunomon Ch. Currynoodle Art",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "male",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "電吉他初學者報到！邊練琴邊雜談，挑戰遊戲 BGM 歡迎來聽我翻車【Cunomon 馬來西亞Vtuber】",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCNOUPqkKo4_M9N0RCxJtbLg",
-          "name": "Cunomon Ch. Currynoodle Art",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-06T17:41:21.883Z",
-      "updatedAt": "2026-12-06T17:41:21.883Z",
+      "updatedAt": "2026-12-08T07:01:05.135Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

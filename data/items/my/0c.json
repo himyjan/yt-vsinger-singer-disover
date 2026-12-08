@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:12:39.417Z",
+  "generatedAt": "2026-12-08T07:25:21.407Z",
   "items": [
     {
       "id": "fkAey7fsBk0",
@@ -46,6 +46,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316396735464",
+      "platform": "twitch",
+      "url": "https://twitch.tv/mifflueazuna",
+      "type": "live",
+      "channelId": "UCfJ2jtvboVl9s3LItgcMjPQ",
+      "channelName": "Mifflue Azuna 🍡【Project Orbit】",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "How's life? 【ART STREAM】",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mifflueazuna-640x360.jpg",
+      "publishedAt": "2026-12-08T06:11:35Z",
+      "scheduledStart": "2026-12-08T06:11:35Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCfJ2jtvboVl9s3LItgcMjPQ",
+          "name": "Mifflue Azuna 🍡【Project Orbit】",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 22,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:01:04.846Z",
+      "updatedAt": "2026-12-08T07:01:04.846Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1217,6 +1264,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
       "updatedAt": "2026-10-31T10:12:57.779Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "DiMkZ1zrj8I",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UClXpRoM9_HgUkJGRRsFBH5w",
+      "channelName": "Elthea Notes 【VGakuenLIVE】",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Elthea Plays Silksong (Part.23) - Last Dive",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": "Elthea Plays Silksong (Part.23)",
+      "originalArtist": "Last Dive",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UClXpRoM9_HgUkJGRRsFBH5w",
+          "name": "Elthea Notes 【VGakuenLIVE】",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:01:04.846Z",
+      "updatedAt": "2026-12-08T07:01:04.846Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

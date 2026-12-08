@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:56:37.471Z",
+  "generatedAt": "2026-12-08T07:25:21.407Z",
   "items": [
     {
       "id": "UQ3D66snG9g",
@@ -1264,7 +1264,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-04T18:17:23.382Z",
+      "updatedAt": "2026-12-08T07:00:44.588Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1452,7 +1452,54 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:18.326Z",
-      "updatedAt": "2026-12-07T20:32:54.739Z",
+      "updatedAt": "2026-12-08T07:01:05.135Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "Pvl0hL0wZ3c",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCfyUswq0lDOvbnM419OapTg",
+      "channelName": "Eirynn Zephyrion Ch.",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【 PETIT PLANET 】MAU BEBERES PLANET 💚",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCfyUswq0lDOvbnM419OapTg",
+          "name": "Eirynn Zephyrion Ch.",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:01:08.388Z",
+      "updatedAt": "2026-12-08T07:01:08.388Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:56:37.471Z",
+  "generatedAt": "2026-12-08T07:25:21.407Z",
   "items": [
     {
       "id": "yrDpdpt60fY",
@@ -2302,6 +2302,106 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315754919662",
+      "platform": "twitch",
+      "url": "https://twitch.tv/ouni_0729",
+      "type": "live",
+      "channelId": "UCzQGBXjGHA7HaOr-CYFD6pQ",
+      "channelName": "樂樂小姐",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "12/8【 樂樂小姐 】傳說DAY   !ˇ訂閱 !VIP !RX !隊友 !飛雪 !DC",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ouni_0729-640x360.jpg",
+      "publishedAt": "2026-12-08T06:47:53Z",
+      "scheduledStart": "2026-12-08T06:47:53Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCzQGBXjGHA7HaOr-CYFD6pQ",
+          "name": "樂樂小姐",
+          "kind": "virtual",
+          "region": "tw"
+        },
+        {
+          "channelId": null,
+          "name": "!隊友 !飛雪 !DC",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 41,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:01:05.135Z",
+      "updatedAt": "2026-12-08T07:01:05.135Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315788793328",
+      "platform": "twitch",
+      "url": "https://twitch.tv/nekotsuki_kuri",
+      "type": "live",
+      "channelId": "UCCCG7ohVMu1B8XYB5aCA1Wg",
+      "channelName": "栗子",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【🌰遊戲雜談🌙】阿啊啊啊啊我以為兩點半開啊抱歉",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nekotsuki_kuri-640x360.jpg",
+      "publishedAt": "2026-12-08T06:08:28Z",
+      "scheduledStart": "2026-12-08T06:08:28Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCCCG7ohVMu1B8XYB5aCA1Wg",
+          "name": "栗子",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:01:08.388Z",
+      "updatedAt": "2026-12-08T07:01:08.388Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7844,7 +7944,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.117Z",
-      "updatedAt": "2026-12-07T20:32:42.906Z",
+      "updatedAt": "2026-12-08T07:00:44.588Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7891,7 +7991,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-07T20:32:42.389Z",
+      "updatedAt": "2026-12-08T07:01:06.673Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -8173,7 +8273,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-12-07T20:32:42.906Z",
+      "updatedAt": "2026-12-08T07:00:44.588Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

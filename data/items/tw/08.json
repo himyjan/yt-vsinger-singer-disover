@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:56:37.471Z",
+  "generatedAt": "2026-12-08T07:25:21.407Z",
   "items": [
     {
       "id": "s_-QdRMXHeM",
@@ -1319,6 +1319,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316890462451",
+      "platform": "twitch",
+      "url": "https://twitch.tv/hayabi_zr",
+      "type": "live",
+      "channelId": "UCBOUJ-Y7WPzMA6jmRGhTXCA",
+      "channelName": "早日_Hayabi",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "真的是離不開床欸 怎麼會這樣【 工作日 】| 2026有沒有機會800追 Nichiko 日杲設計所 | 20261208 | @Hayabi_zr |",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hayabi_zr-640x360.jpg",
+      "publishedAt": "2026-12-08T02:42:31Z",
+      "scheduledStart": "2026-12-08T02:42:31Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCBOUJ-Y7WPzMA6jmRGhTXCA",
+          "name": "早日_Hayabi",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 36,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:01:08.388Z",
+      "updatedAt": "2026-12-08T07:01:08.388Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "Ipceiohumss",
       "platform": "youtube",
       "type": "live",
@@ -1386,9 +1433,9 @@
       "publishedAt": "2026-12-07T11:10:08Z",
       "scheduledStart": "2026-12-07T11:10:08Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-08T07:00:43.025Z",
+      "duration": 71435,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1408,7 +1455,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-07T20:32:22.878Z",
-      "updatedAt": "2026-12-07T20:32:22.878Z",
+      "updatedAt": "2026-12-08T07:00:43.025Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6709,7 +6756,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-07T20:32:42.389Z",
+      "updatedAt": "2026-12-08T07:01:06.673Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6803,7 +6850,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-01T13:12:46.975Z",
-      "updatedAt": "2026-12-07T20:32:42.389Z",
+      "updatedAt": "2026-12-08T07:01:06.673Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7038,7 +7085,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
-      "updatedAt": "2026-12-07T20:32:42.389Z",
+      "updatedAt": "2026-12-08T07:01:06.673Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:56:37.471Z",
+  "generatedAt": "2026-12-08T07:25:21.407Z",
   "items": [
     {
       "id": "qJHJes0xNAM",
@@ -1507,6 +1507,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316828002162",
+      "platform": "twitch",
+      "url": "https://twitch.tv/fangsean",
+      "type": "live",
+      "channelId": "UCOvFgja2ZrQkKOoun4zamVw",
+      "channelName": "鋼赤木方也",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【枋阿】@fangsean 12/8 把漏斗礦車做成儲物箱礦車得知沒有辦法分解後而崩潰下線的我 / 與@hugesmile__ 開了minecraft伺服器",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fangsean-640x360.jpg",
+      "publishedAt": "2026-12-08T05:01:35Z",
+      "scheduledStart": "2026-12-08T05:01:35Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCOvFgja2ZrQkKOoun4zamVw",
+          "name": "鋼赤木方也",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 9,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:00:44.588Z",
+      "updatedAt": "2026-12-08T07:00:44.588Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "aFga59bLbEw",
       "platform": "youtube",
       "type": "live",
@@ -1715,9 +1762,9 @@
       "publishedAt": "2026-12-07T13:19:10Z",
       "scheduledStart": "2026-12-07T13:19:10Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-08T07:00:43.383Z",
+      "duration": 63693,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1737,7 +1784,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-07T20:32:41.322Z",
-      "updatedAt": "2026-12-07T20:32:41.322Z",
+      "updatedAt": "2026-12-08T07:00:43.383Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6670,7 +6717,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-12-07T20:32:42.389Z",
+      "updatedAt": "2026-12-08T07:01:06.673Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7004,6 +7051,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "JowIt-xtHTE",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC_BSmkNF9H2yssITHA3_0Eg",
+      "channelName": "剎那 SETSUNA Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "〖 粿粿談 〗初見一人唱一首🎤來跟我分享最近都在忙些甚麼？🤩｜降落歡迎｜初見歡迎｜#雜談 #初見歡迎 #降落歡迎",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_BSmkNF9H2yssITHA3_0Eg",
+          "name": "剎那 SETSUNA Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:00:44.588Z",
+      "updatedAt": "2026-12-08T07:00:44.588Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "Kd0XCTMetrM",
       "platform": "youtube",
       "type": "live",
@@ -7046,7 +7140,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T18:17:25.570Z",
-      "updatedAt": "2026-12-07T20:32:54.739Z",
+      "updatedAt": "2026-12-08T07:01:05.135Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7520,6 +7614,53 @@
       "source": "api",
       "addedAt": "2026-12-07T06:43:36.229Z",
       "updatedAt": "2026-12-07T06:43:36.229Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "ypeXvEXS0dQ",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCZqDO5WfqnXbmClWs_BbC5Q",
+      "channelName": "雞吉向上🐔NaiG ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "奶雞🐔異病偵探《第三章》",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCZqDO5WfqnXbmClWs_BbC5Q",
+          "name": "雞吉向上🐔NaiG ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:01:08.388Z",
+      "updatedAt": "2026-12-08T07:01:08.388Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

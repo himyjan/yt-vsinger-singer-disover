@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:56:37.471Z",
+  "generatedAt": "2026-12-08T07:25:21.407Z",
   "items": [
     {
       "id": "eKDd4unR8Yg",
@@ -1977,6 +1977,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "315765500399",
+      "platform": "twitch",
+      "url": "https://twitch.tv/brilio",
+      "type": "live",
+      "channelId": "UCF9ImK6a6iqIHiH-egUKnRg",
+      "channelName": "黑毛貓諾諾",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【諾諾】1208  你的早安貓貓已上線 | 2.0準備中 |!通販 !布丁 !愛基",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_brilio-640x360.jpg",
+      "publishedAt": "2026-12-08T02:12:57Z",
+      "scheduledStart": "2026-12-08T02:12:57Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCF9ImK6a6iqIHiH-egUKnRg",
+          "name": "黑毛貓諾諾",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 22,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:01:08.388Z",
+      "updatedAt": "2026-12-08T07:01:08.388Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315787006192",
       "platform": "twitch",
       "url": "https://twitch.tv/q20781",
@@ -1997,9 +2044,9 @@
       "publishedAt": "2026-12-07T15:41:28Z",
       "scheduledStart": "2026-12-07T15:41:28Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-08T07:00:43.025Z",
+      "duration": 55155,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -2019,7 +2066,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-07T20:32:22.878Z",
-      "updatedAt": "2026-12-07T20:32:22.878Z",
+      "updatedAt": "2026-12-08T07:00:43.025Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7791,7 +7838,7 @@
       "publishedAt": null,
       "scheduledStart": "2028-05-31T15:45:00.000Z",
       "actualStart": null,
-      "isMember": false,
+      "isMember": null,
       "actualEnd": null,
       "duration": null,
       "status": "upcoming",
@@ -7814,7 +7861,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-11-02T11:59:34.145Z",
+      "updatedAt": "2026-12-08T07:00:44.588Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:56:37.471Z",
+  "generatedAt": "2026-12-08T07:25:21.407Z",
   "items": [
     {
       "id": "q_-fkpWvbps",
@@ -92,6 +92,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
       "updatedAt": "2026-10-31T18:28:52.210Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316425141353",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kingberzerks",
+      "type": "live",
+      "channelId": "UC0sDtaX-f7oMl-70GtAnszQ",
+      "channelName": "King BerZerks",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "🔴LIVE [DROP BDO ] @KingBerZerks ไปเรื่อย",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kingberzerks-640x360.jpg",
+      "publishedAt": "2026-12-08T05:05:27Z",
+      "scheduledStart": "2026-12-08T05:05:27Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0sDtaX-f7oMl-70GtAnszQ",
+          "name": "King BerZerks",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 15,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:00:43.025Z",
+      "updatedAt": "2026-12-08T07:00:43.025Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316447243754",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kaneiara",
+      "type": "live",
+      "channelId": "UC77XDZKaHXrRCgGng4lM0Ow",
+      "channelName": "Kaneiara",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "{ SG/EN VT } New season to climb ! ! !fish",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaneiara-640x360.jpg",
+      "publishedAt": "2026-12-08T03:55:21Z",
+      "scheduledStart": "2026-12-08T03:55:21Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC77XDZKaHXrRCgGng4lM0Ow",
+          "name": "Kaneiara",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:01:06.673Z",
+      "updatedAt": "2026-12-08T07:01:06.673Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
