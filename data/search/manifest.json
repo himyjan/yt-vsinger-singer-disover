@@ -1,90 +1,90 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T16:06:31.496Z",
+  "generatedAt": "2026-12-08T16:59:05.475Z",
   "regions": [
     {
       "code": "jp",
       "shard": 0,
-      "entries": 8019,
-      "bytes": 4536389
+      "entries": 8020,
+      "bytes": 4555364
     },
     {
       "code": "jp",
       "shard": 1,
-      "entries": 8019,
-      "bytes": 6466362
+      "entries": 8020,
+      "bytes": 6488925
     },
     {
       "code": "jp",
       "shard": 2,
-      "entries": 8018,
-      "bytes": 8175060
+      "entries": 8020,
+      "bytes": 8178273
     },
     {
       "code": "cn",
       "shard": 0,
-      "entries": 8857,
-      "bytes": 4161326
+      "entries": 8853,
+      "bytes": 4159810
     },
     {
       "code": "tw",
       "shard": 0,
-      "entries": 7016,
-      "bytes": 5250990
+      "entries": 7018,
+      "bytes": 5274963
     },
     {
       "code": "hk",
       "shard": 0,
-      "entries": 1133,
-      "bytes": 914130
+      "entries": 1134,
+      "bytes": 914846
     },
     {
       "code": "kr",
       "shard": 0,
-      "entries": 533,
-      "bytes": 335756
+      "entries": 534,
+      "bytes": 336544
     },
     {
       "code": "en",
       "shard": 0,
-      "entries": 10746,
-      "bytes": 4677727
+      "entries": 10747,
+      "bytes": 4678281
     },
     {
       "code": "en",
       "shard": 1,
-      "entries": 10746,
-      "bytes": 4670584
+      "entries": 10747,
+      "bytes": 4671502
     },
     {
       "code": "en",
       "shard": 2,
-      "entries": 10746,
-      "bytes": 4686024
+      "entries": 10747,
+      "bytes": 4687398
     },
     {
       "code": "en",
       "shard": 3,
-      "entries": 10746,
-      "bytes": 5952565
+      "entries": 10747,
+      "bytes": 5953152
     },
     {
       "code": "en",
       "shard": 4,
-      "entries": 10746,
-      "bytes": 7886929
+      "entries": 10747,
+      "bytes": 7888469
     },
     {
       "code": "id",
       "shard": 0,
       "entries": 1620,
-      "bytes": 937961
+      "bytes": 937959
     },
     {
       "code": "my",
       "shard": 0,
       "entries": 965,
-      "bytes": 630402
+      "bytes": 630454
     },
     {
       "code": "sea",
@@ -95,14 +95,14 @@
     {
       "code": "unknown",
       "shard": 0,
-      "entries": 6522,
-      "bytes": 2864776
+      "entries": 6517,
+      "bytes": 2860845
     },
     {
       "code": "unknown",
       "shard": 1,
-      "entries": 6521,
-      "bytes": 4856632
+      "entries": 6517,
+      "bytes": 4855206
     }
   ],
   "total": 114199
