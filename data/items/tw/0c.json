@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T15:58:03.564Z",
+  "generatedAt": "2026-12-08T19:53:11.818Z",
   "items": [
     {
       "id": "0nuhXoHXm64",
@@ -1785,6 +1785,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
       "updatedAt": "2026-11-27T23:15:34.053Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "321581723100",
+      "platform": "twitch",
+      "url": "https://twitch.tv/ruqivt",
+      "type": "live",
+      "channelId": "UC_jNJdRDyxiFvOW8TNoPP5w",
+      "channelName": "Ruqi",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "TIME TO MAKE A COMFY PLANET | !socials !discord",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ruqivt-640x360.jpg",
+      "publishedAt": "2026-12-08T17:43:33Z",
+      "scheduledStart": "2026-12-08T17:43:33Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_jNJdRDyxiFvOW8TNoPP5w",
+          "name": "Ruqi",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 30,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T19:28:27.263Z",
+      "updatedAt": "2026-12-08T19:28:27.263Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6796,7 +6843,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-02T14:05:12.127Z",
-      "updatedAt": "2026-12-07T20:32:50.589Z",
+      "updatedAt": "2026-12-08T19:28:23.979Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6867,7 +6914,7 @@
       "publishedAt": null,
       "scheduledStart": "2027-08-30T20:15:00.000Z",
       "actualStart": null,
-      "isMember": false,
+      "isMember": null,
       "actualEnd": null,
       "duration": null,
       "status": "upcoming",
@@ -6890,7 +6937,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
-      "updatedAt": "2026-11-02T11:59:42.334Z",
+      "updatedAt": "2026-12-08T19:28:23.979Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7172,7 +7219,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-12-08T07:01:06.673Z",
+      "updatedAt": "2026-12-08T19:28:12.731Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7219,7 +7266,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-29T19:58:56.053Z",
-      "updatedAt": "2026-12-01T16:29:32.760Z",
+      "updatedAt": "2026-12-08T19:28:34.378Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

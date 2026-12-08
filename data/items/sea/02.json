@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:25:21.407Z",
+  "generatedAt": "2026-12-08T19:53:11.818Z",
   "items": [
     {
       "id": "tWdfSobAXFQ",
@@ -144,6 +144,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316449575658",
+      "platform": "twitch",
+      "url": "https://twitch.tv/ser4phime",
+      "type": "live",
+      "channelId": "UCDWHtCClZzNdM1s0ETZKa6g",
+      "channelName": "Seraphime Ch.",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "ดูแลไซเรนตลอดไป",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ser4phime-640x360.jpg",
+      "publishedAt": "2026-12-08T15:11:16Z",
+      "scheduledStart": "2026-12-08T15:11:16Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCDWHtCClZzNdM1s0ETZKa6g",
+          "name": "Seraphime Ch.",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 6,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T19:28:34.378Z",
+      "updatedAt": "2026-12-08T19:28:34.378Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316396769768",
       "platform": "twitch",
       "url": "https://twitch.tv/imakureitto",
@@ -164,9 +211,9 @@
       "publishedAt": "2026-12-08T06:22:27Z",
       "scheduledStart": "2026-12-08T06:22:27Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-08T19:28:14.282Z",
+      "duration": 47147,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T07:00:43.025Z",
-      "updatedAt": "2026-12-08T07:00:43.025Z",
+      "updatedAt": "2026-12-08T19:28:14.282Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -211,9 +258,9 @@
       "publishedAt": "2026-12-08T05:18:26Z",
       "scheduledStart": "2026-12-08T05:18:26Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-08T19:28:27.263Z",
+      "duration": 51001,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -233,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T07:00:43.383Z",
-      "updatedAt": "2026-12-08T07:00:43.383Z",
+      "updatedAt": "2026-12-08T19:28:27.263Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -258,9 +305,9 @@
       "publishedAt": "2026-12-08T03:11:28Z",
       "scheduledStart": "2026-12-08T03:11:28Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-08T19:28:15.797Z",
+      "duration": 58607,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -280,7 +327,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T07:01:05.135Z",
-      "updatedAt": "2026-12-08T07:01:05.135Z",
+      "updatedAt": "2026-12-08T19:28:15.797Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3917,7 +3964,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-08T07:00:44.588Z",
+      "updatedAt": "2026-12-08T19:28:34.378Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3964,7 +4011,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-01T00:16:25.854Z",
-      "updatedAt": "2026-12-08T07:00:44.588Z",
+      "updatedAt": "2026-12-08T19:28:34.378Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

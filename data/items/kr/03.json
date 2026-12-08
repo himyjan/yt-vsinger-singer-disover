@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:56:37.471Z",
+  "generatedAt": "2026-12-08T19:53:11.818Z",
   "items": [
     {
       "id": "ocDrKrmH69M",
@@ -479,6 +479,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
       "updatedAt": "2026-10-31T18:28:42.047Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "cIIQ9ZyGzI4",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCYKy_jufl5TrV-MQymvyxQA",
+      "channelName": "BikuDana",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "unknown",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🔴Kulve, we are coming for you! | Open Lobby",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCYKy_jufl5TrV-MQymvyxQA",
+          "name": "BikuDana",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T19:28:14.282Z",
+      "updatedAt": "2026-12-08T19:28:14.282Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

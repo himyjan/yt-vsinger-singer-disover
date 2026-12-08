@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T15:58:03.564Z",
+  "generatedAt": "2026-12-08T19:53:11.818Z",
   "items": [
     {
       "id": "G-0nfX2yXdo",
@@ -2020,6 +2020,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.693Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315767564655",
+      "platform": "twitch",
+      "url": "https://twitch.tv/bigfeiovo",
+      "type": "live",
+      "channelId": "UCGYFRVAPXouzbqRNLKAp4DQ",
+      "channelName": "大菲BigFei",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "ฅ^•ﻌ•^ฅ【超越手錶🍊】贏不了只能鬼轉 |  🍊",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bigfeiovo-640x360.jpg",
+      "publishedAt": "2026-12-08T15:31:55Z",
+      "scheduledStart": "2026-12-08T15:31:55Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCGYFRVAPXouzbqRNLKAp4DQ",
+          "name": "大菲BigFei",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 23,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T19:28:27.263Z",
+      "updatedAt": "2026-12-08T19:28:27.263Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6332,6 +6379,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "0RaYXP41rjM",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCL9GgFD1qRcY1TxdoKMRaFA",
+      "channelName": "Ayara Ch.綾蘿",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【空洞騎士：絲綢之歌】DLC&quot;Sea of​​​​ Sorrow 悲慟之海&quot;來了!!!! ㄌㄌ要第一個玩到💕 #HollowKnight #Silksong #Seaof​​​​Sorrow",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCL9GgFD1qRcY1TxdoKMRaFA",
+          "name": "Ayara Ch.綾蘿",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T19:28:14.282Z",
+      "updatedAt": "2026-12-08T19:28:14.282Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "1Qnil-Kkqjs",
       "platform": "youtube",
       "type": "live",
@@ -6374,7 +6468,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-12-08T07:00:44.588Z",
+      "updatedAt": "2026-12-08T19:28:34.378Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6891,7 +6985,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-12-08T07:01:06.673Z",
+      "updatedAt": "2026-12-08T19:28:12.731Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

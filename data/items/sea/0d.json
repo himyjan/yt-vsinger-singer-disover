@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:25:21.407Z",
+  "generatedAt": "2026-12-08T19:53:11.818Z",
   "items": [
     {
       "id": "QlHyUuqiIPY",
@@ -144,6 +144,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "kcqGPv5Pgmw",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC6Q4UI5mEjeZOIRoTtRoFJA",
+      "channelName": "Midnight Ch.【ARP】",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "Everything Goes On - Porter Robinson 【Cover by Midnight】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-08T19:28:27.263Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-08T19:28:27.263Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": "Everything Goes On",
+      "originalArtist": "Porter Robinson 【Cover by Midnight】",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC6Q4UI5mEjeZOIRoTtRoFJA",
+          "name": "Midnight Ch.【ARP】",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T18:17:23.383Z",
+      "updatedAt": "2026-12-08T19:28:27.263Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316448936426",
+      "platform": "twitch",
+      "url": "https://twitch.tv/hao12i",
+      "type": "live",
+      "channelId": "UCxcmm1lpyL1Z3o7SgPAM1nw",
+      "channelName": "Haori Circinus Ch.",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "เรามาไลฟ์สัก 3 วันกันดีกว่า : Day 1",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hao12i-640x360.jpg",
+      "publishedAt": "2026-12-08T12:19:48Z",
+      "scheduledStart": "2026-12-08T12:19:48Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCxcmm1lpyL1Z3o7SgPAM1nw",
+          "name": "Haori Circinus Ch.",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T19:28:24.140Z",
+      "updatedAt": "2026-12-08T19:28:24.140Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316447508842",
       "platform": "twitch",
       "url": "https://twitch.tv/martinicapyni",
@@ -164,9 +258,9 @@
       "publishedAt": "2026-12-08T05:35:49Z",
       "scheduledStart": "2026-12-08T05:35:49Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-08T19:28:34.378Z",
+      "duration": 49965,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T07:00:44.588Z",
-      "updatedAt": "2026-12-08T07:00:44.588Z",
+      "updatedAt": "2026-12-08T19:28:34.378Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2769,11 +2863,11 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "kcqGPv5Pgmw",
+      "id": "7kon66d6Hdc",
       "platform": "youtube",
       "type": "live",
-      "channelId": "UC6Q4UI5mEjeZOIRoTtRoFJA",
-      "channelName": "Midnight Ch.【ARP】",
+      "channelId": "UClp3XIcQX2XLzWjRjiG5pwg",
+      "channelName": "Shiraga",
       "channelKind": "virtual",
       "region": "sea",
       "gender": "unknown",
@@ -2782,7 +2876,7 @@
       ],
       "isAi": false,
       "variant": "vtuber",
-      "title": "Everything Goes On - Porter Robinson 【Cover by Midnight】",
+      "title": "[Guardians of Azuma] Astral Shrines and Relationship Building 4 [Shiraga]",
       "description": null,
       "thumbnail": null,
       "publishedAt": null,
@@ -2793,13 +2887,13 @@
       "duration": null,
       "status": "upcoming",
       "category": "premiere",
-      "songTitle": "Everything Goes On",
-      "originalArtist": "Porter Robinson 【Cover by Midnight】",
+      "songTitle": null,
+      "originalArtist": null,
       "isCollab": false,
       "collaborators": [
         {
-          "channelId": "UC6Q4UI5mEjeZOIRoTtRoFJA",
-          "name": "Midnight Ch.【ARP】",
+          "channelId": "UClp3XIcQX2XLzWjRjiG5pwg",
+          "name": "Shiraga",
           "kind": "virtual",
           "region": "sea"
         }
@@ -2810,8 +2904,8 @@
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
-      "addedAt": "2026-12-04T18:17:23.383Z",
-      "updatedAt": "2026-12-04T18:17:23.383Z",
+      "addedAt": "2026-12-08T19:28:23.979Z",
+      "updatedAt": "2026-12-08T19:28:23.979Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

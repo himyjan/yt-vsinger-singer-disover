@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:25:21.407Z",
+  "generatedAt": "2026-12-08T19:53:11.818Z",
   "items": [
     {
       "id": "FQEtgsxd39w",
@@ -96,6 +96,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "G257VXqvO3o",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCIOyuO_9Sl0aioj-zosrZrQ",
+      "channelName": "Aion Kaname ch",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【KARAOKE】letting the inner voice out【Aion Kaname アイオン叶夢】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-08T19:28:27.263Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-08T19:28:27.263Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCIOyuO_9Sl0aioj-zosrZrQ",
+          "name": "Aion Kaname ch",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:00:43.383Z",
+      "updatedAt": "2026-12-08T19:28:27.263Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316425557481",
       "platform": "twitch",
       "url": "https://twitch.tv/akmalyoutubersz",
@@ -116,9 +163,9 @@
       "publishedAt": "2026-12-08T06:52:53Z",
       "scheduledStart": "2026-12-08T06:52:53Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-08T19:28:27.263Z",
+      "duration": 45334,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -138,7 +185,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T07:00:43.383Z",
-      "updatedAt": "2026-12-08T07:00:43.383Z",
+      "updatedAt": "2026-12-08T19:28:27.263Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1135,53 +1182,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
       "updatedAt": "2026-10-31T10:12:53.267Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "G257VXqvO3o",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCIOyuO_9Sl0aioj-zosrZrQ",
-      "channelName": "Aion Kaname ch",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "male",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "unknown",
-      "title": "【KARAOKE】letting the inner voice out【Aion Kaname アイオン叶夢】",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCIOyuO_9Sl0aioj-zosrZrQ",
-          "name": "Aion Kaname ch",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-08T07:00:43.383Z",
-      "updatedAt": "2026-12-08T07:00:43.383Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:25:21.407Z",
+  "generatedAt": "2026-12-08T19:53:11.818Z",
   "items": [
     {
       "id": "LUJdS4IMDd4",
@@ -328,6 +328,59 @@
       "source": "api",
       "addedAt": "2026-10-27T17:58:40.188Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316450018666",
+      "platform": "twitch",
+      "url": "https://twitch.tv/yuuandkoichi",
+      "type": "live",
+      "channelId": "UCA0PzG9p5PXksu93B1ITaGw",
+      "channelName": "Yuu Enoshima & Koichi Tenshiro",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "Taking over the city with @lucis_custos | Saints Row 2 [Yuu]",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuuandkoichi-640x360.jpg",
+      "publishedAt": "2026-12-08T17:45:37Z",
+      "scheduledStart": "2026-12-08T17:45:37Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCA0PzG9p5PXksu93B1ITaGw",
+          "name": "Yuu Enoshima & Koichi Tenshiro",
+          "kind": "virtual",
+          "region": "sea"
+        },
+        {
+          "channelId": null,
+          "name": "@lucis_custos",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T19:28:27.263Z",
+      "updatedAt": "2026-12-08T19:28:27.263Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3732,7 +3785,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-12-08T07:00:58.019Z",
+      "updatedAt": "2026-12-08T19:28:23.979Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

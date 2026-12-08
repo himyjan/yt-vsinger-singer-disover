@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:25:21.407Z",
+  "generatedAt": "2026-12-08T19:53:11.818Z",
   "items": [
     {
       "id": "J2mKuieTglU",
@@ -332,6 +332,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316398645480",
+      "platform": "twitch",
+      "url": "https://twitch.tv/hanabityan",
+      "type": "live",
+      "channelId": "UCmr61ItOD73MAFD7G9TMXQA",
+      "channelName": "hanabityan",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "彼氏できるまで諦めない♡ °⋆❆.ೃ࿔*: 🎄  @hanabityan",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hanabityan-640x360.jpg",
+      "publishedAt": "2026-12-08T13:40:21Z",
+      "scheduledStart": "2026-12-08T13:40:21Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCmr61ItOD73MAFD7G9TMXQA",
+          "name": "hanabityan",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 18,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T19:28:24.140Z",
+      "updatedAt": "2026-12-08T19:28:24.140Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316396046056",
       "platform": "twitch",
       "url": "https://twitch.tv/cazzidygaming",
@@ -352,9 +399,9 @@
       "publishedAt": "2026-12-08T02:34:46Z",
       "scheduledStart": "2026-12-08T02:34:46Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-08T19:28:24.140Z",
+      "duration": 60818,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -380,7 +427,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T07:01:08.388Z",
-      "updatedAt": "2026-12-08T07:01:08.388Z",
+      "updatedAt": "2026-12-08T19:28:24.140Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2926,6 +2973,53 @@
       "source": "api",
       "addedAt": "2026-10-27T17:58:40.188Z",
       "updatedAt": "2026-10-31T03:16:33.129Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "_WYVStM8NEc",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCbE22G3pUiL9j0mY0-XAl7w",
+      "channelName": "Mixzy Ch. 【21PM】",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[🔴กองโจร] มอนฮัน + เดดล๊อค เมื่อชีวิตมันสงบสุขเกินไป",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCbE22G3pUiL9j0mY0-XAl7w",
+          "name": "Mixzy Ch. 【21PM】",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T19:28:23.979Z",
+      "updatedAt": "2026-12-08T19:28:23.979Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

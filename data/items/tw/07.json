@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T15:58:03.564Z",
+  "generatedAt": "2026-12-08T19:53:11.818Z",
   "items": [
     {
       "id": "GQXY3pEIiBM",
@@ -943,6 +943,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "EZkkV3_14N4",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC2ZWggon1NOT2TGaVUMzY7A",
+      "channelName": "庫洛姆•Kuromu",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【合作服飾】庫洛姆 X Loiare 合作外套跟毛巾還有短T上通販了喔！ #台灣Vtuber #庫洛姆",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/EZkkV3_14N4/hq720.jpg",
+      "publishedAt": "2027-08-01T10:00:00.000Z",
+      "scheduledStart": "2027-08-01T10:00:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-12-08T19:28:27.263Z",
+      "duration": -20356293,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UC2ZWggon1NOT2TGaVUMzY7A",
+          "name": "庫洛姆•Kuromu",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:20.283Z",
+      "updatedAt": "2026-12-08T19:28:27.263Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "Zsuf5BnX0XY",
       "platform": "youtube",
       "type": "live",
@@ -1809,9 +1856,9 @@
       "publishedAt": "2026-12-08T01:50:49Z",
       "scheduledStart": "2026-12-08T01:50:49Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-08T19:28:12.731Z",
+      "duration": 63443,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1831,7 +1878,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T07:01:06.673Z",
-      "updatedAt": "2026-12-08T07:01:06.673Z",
+      "updatedAt": "2026-12-08T19:28:12.731Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6798,7 +6845,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-08T07:01:06.673Z",
+      "updatedAt": "2026-12-08T19:28:12.731Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6846,53 +6893,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
       "updatedAt": "2026-11-02T11:59:34.145Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "EZkkV3_14N4",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC2ZWggon1NOT2TGaVUMzY7A",
-      "channelName": "庫洛姆•Kuromu",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "female",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "【合作服飾】庫洛姆 X Loiare 合作外套跟毛巾還有短T上通販了喔！ #台灣Vtuber #庫洛姆",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/EZkkV3_14N4/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-08-01T10:00:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": true,
-      "collaborators": [
-        {
-          "channelId": "UC2ZWggon1NOT2TGaVUMzY7A",
-          "name": "庫洛姆•Kuromu",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-11-02T11:59:27.253Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

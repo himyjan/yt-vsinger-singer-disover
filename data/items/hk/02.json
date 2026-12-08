@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:25:21.407Z",
+  "generatedAt": "2026-12-08T19:53:11.818Z",
   "items": [
     {
       "id": "cqVcci7PQN4",
@@ -234,6 +234,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "VHbv1VhfeHU",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC0Oc0ZKZutGHDt0cO3_VJDw",
+      "channelName": "TiMu蒂姆🔫┆Vtuber",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "2026直播時間不定 盡量每周直播一次｜Timu蒂姆",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/VHbv1VhfeHU/hq720.jpg",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "scheduledStart": "2026-12-31T12:00:00.000Z",
+      "actualStart": null,
+      "isMember": false,
+      "actualEnd": "2026-12-08T19:28:27.263Z",
+      "duration": -1960293,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0Oc0ZKZutGHDt0cO3_VJDw",
+          "name": "TiMu蒂姆🔫┆Vtuber",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:23.567Z",
+      "updatedAt": "2026-12-08T19:28:27.263Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1265,7 +1312,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-12-08T07:00:44.588Z",
+      "updatedAt": "2026-12-08T19:28:34.378Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1359,54 +1406,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.693Z",
-      "updatedAt": "2026-12-08T07:00:43.025Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "VHbv1VhfeHU",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC0Oc0ZKZutGHDt0cO3_VJDw",
-      "channelName": "TiMu蒂姆🔫┆Vtuber",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "2026直播時間不定 盡量每周直播一次｜Timu蒂姆",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/VHbv1VhfeHU/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2026-12-31T12:00:00.000Z",
-      "actualStart": null,
-      "isMember": false,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC0Oc0ZKZutGHDt0cO3_VJDw",
-          "name": "TiMu蒂姆🔫┆Vtuber",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-11-02T11:59:39.129Z",
+      "updatedAt": "2026-12-08T19:28:14.282Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

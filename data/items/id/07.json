@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:25:21.407Z",
+  "generatedAt": "2026-12-08T19:53:11.818Z",
   "items": [
     {
       "id": "3TxNKzCYIDU",
@@ -97,6 +97,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316398736488",
+      "platform": "twitch",
+      "url": "https://twitch.tv/hejosaurus",
+      "type": "live",
+      "channelId": "UCHTswNdz3JqYCAj44DJkhJg",
+      "channelName": "Hejosaurus ch.",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【Raccoin】Akulah yang selalu nge sabotase semua mesin drop koin di Timzone!!!",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hejosaurus-640x360.jpg",
+      "publishedAt": "2026-12-08T14:00:31Z",
+      "scheduledStart": "2026-12-08T14:00:31Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCHTswNdz3JqYCAj44DJkhJg",
+          "name": "Hejosaurus ch.",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T19:28:27.263Z",
+      "updatedAt": "2026-12-08T19:28:27.263Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316396845416",
       "platform": "twitch",
       "url": "https://twitch.tv/raddtrap",
@@ -117,9 +164,9 @@
       "publishedAt": "2026-12-08T06:42:54Z",
       "scheduledStart": "2026-12-08T06:42:54Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-08T19:28:39.236Z",
+      "duration": 45945,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T07:01:04.846Z",
-      "updatedAt": "2026-12-08T07:01:04.846Z",
+      "updatedAt": "2026-12-08T19:28:39.236Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1316,7 +1363,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T17:41:21.275Z",
-      "updatedAt": "2026-12-08T07:00:44.588Z",
+      "updatedAt": "2026-12-08T19:28:34.378Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

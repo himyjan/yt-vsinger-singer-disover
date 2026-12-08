@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:25:21.407Z",
+  "generatedAt": "2026-12-08T19:53:11.818Z",
   "items": [
     {
       "id": "qJHJes0xNAM",
@@ -1527,9 +1527,9 @@
       "publishedAt": "2026-12-08T05:01:35Z",
       "scheduledStart": "2026-12-08T05:01:35Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-08T19:28:34.378Z",
+      "duration": 52019,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1549,7 +1549,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T07:00:44.588Z",
-      "updatedAt": "2026-12-08T07:00:44.588Z",
+      "updatedAt": "2026-12-08T19:28:34.378Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6717,7 +6717,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-12-08T07:01:06.673Z",
+      "updatedAt": "2026-12-08T19:28:12.731Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6816,6 +6816,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "7gPmVSw8A6k",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCLIaG97_ujtKnQUShVn0XpQ",
+      "channelName": "芥川組 Akutagawa",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【芥川組 Akutagawa 】⛩︎ ASMR | 雙主題同步預約中 ⛩︎",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCLIaG97_ujtKnQUShVn0XpQ",
+          "name": "芥川組 Akutagawa",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T19:28:34.378Z",
+      "updatedAt": "2026-12-08T19:28:34.378Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "8DaVrGTsA4Q",
       "platform": "youtube",
       "type": "live",
@@ -6858,7 +6905,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-07T20:32:42.389Z",
+      "updatedAt": "2026-12-08T19:28:12.731Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7140,7 +7187,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T18:17:25.570Z",
-      "updatedAt": "2026-12-08T07:01:05.135Z",
+      "updatedAt": "2026-12-08T19:28:15.797Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
