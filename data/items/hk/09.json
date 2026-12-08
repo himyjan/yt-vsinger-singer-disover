@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:25:21.407Z",
+  "generatedAt": "2026-12-08T15:58:03.564Z",
   "items": [
     {
       "id": "oERy0tCz9Ts",
@@ -938,6 +938,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
       "updatedAt": "2026-10-31T18:28:48.849Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315789975536",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC09mAbVFHcq950SfN_growA",
+      "channelName": "奶茶 • 米爾珂Ch.",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【紫勾勾努力中】 || @mirutea_vtuber || 中文台",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC09mAbVFHcq950SfN_growA",
+          "name": "奶茶 • 米爾珂Ch.",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 15,
+      "source": "api",
+      "addedAt": "2026-12-08T15:58:03.564Z",
+      "updatedAt": "2026-12-08T15:58:03.564Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

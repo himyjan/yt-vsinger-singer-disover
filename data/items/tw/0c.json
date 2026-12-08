@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:25:21.407Z",
+  "generatedAt": "2026-12-08T15:58:03.564Z",
   "items": [
     {
       "id": "0nuhXoHXm64",
@@ -6519,6 +6519,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "315790217712",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC0bTSw4wwW4lHZXOgVB1xTA",
+      "channelName": "ꜱᴀᴍᴏᴀɢᴏ ᴄʜ. 狗狗",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "⧉˖· 12/07 最喜歡的節日是聖誕節 .ᐟ.ᐟ | !通販 !貼圖 !DC   @samoago",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0bTSw4wwW4lHZXOgVB1xTA",
+          "name": "ꜱᴀᴍᴏᴀɢᴏ ᴄʜ. 狗狗",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 1286,
+      "source": "api",
+      "addedAt": "2026-12-08T15:58:03.564Z",
+      "updatedAt": "2026-12-08T15:58:03.564Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316412798314",
       "platform": "twitch",
       "type": "live",
@@ -6656,6 +6703,53 @@
       "source": "api",
       "addedAt": "2026-11-29T13:46:08.301Z",
       "updatedAt": "2026-11-29T13:46:08.301Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316893053427",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC_KEI-aB1kt0qHnVC2xuX8g",
+      "channelName": "Gokusai Amae Ch. 極彩天繪",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【酒雜】睡前的微醺暢聊  你有興趣嗎?【極彩天繪】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_KEI-aB1kt0qHnVC2xuX8g",
+          "name": "Gokusai Amae Ch. 極彩天繪",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 11,
+      "source": "api",
+      "addedAt": "2026-12-08T15:58:03.564Z",
+      "updatedAt": "2026-12-08T15:58:03.564Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

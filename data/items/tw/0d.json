@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:25:21.407Z",
+  "generatedAt": "2026-12-08T15:58:03.564Z",
   "items": [
     {
       "id": "yrDpdpt60fY",
@@ -7526,6 +7526,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316427306985",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC177ZmZ6JQcpZvgqMexw-wQ",
+      "channelName": "夜凕 Small yae Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🔴【Vtuber-夜凕Small Yae Ch】(台灣vtuber) @yt_smallyae 有問題歡迎問~",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC177ZmZ6JQcpZvgqMexw-wQ",
+          "name": "夜凕 Small yae Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 5,
+      "source": "api",
+      "addedAt": "2026-12-08T15:58:03.564Z",
+      "updatedAt": "2026-12-08T15:58:03.564Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316777635441",
       "platform": "twitch",
       "type": "live",
@@ -7616,6 +7663,53 @@
       "source": "api",
       "addedAt": "2026-12-05T13:45:06.388Z",
       "updatedAt": "2026-12-05T13:45:06.388Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316818637041",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC_Py7Vm5J6G8p9SPnFSjaqw",
+      "channelName": "紅葉谷いつき♦♦Momijiya Itsuki",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【A】認真練習!【紅葉谷いつき/紅葉谷幾月】 !DC",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_Py7Vm5J6G8p9SPnFSjaqw",
+          "name": "紅葉谷いつき♦♦Momijiya Itsuki",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 22,
+      "source": "api",
+      "addedAt": "2026-12-08T15:58:03.564Z",
+      "updatedAt": "2026-12-08T15:58:03.564Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

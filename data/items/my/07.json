@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:25:21.407Z",
+  "generatedAt": "2026-12-08T15:58:03.564Z",
   "items": [
     {
       "id": "ncRfRIIGZ5k",
@@ -986,6 +986,53 @@
       "source": "api",
       "addedAt": "2026-12-07T20:32:54.739Z",
       "updatedAt": "2026-12-08T07:01:05.135Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316449269994",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC_b8jZp1pX7Bxm2L40IkPzg",
+      "channelName": "Amayuki Shiina Ch. 天雪夕納",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【GTARP】TImeCity | 做事 | 高天豪视角 | Day 6 | 08122026 | 天雪夕纳",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_b8jZp1pX7Bxm2L40IkPzg",
+          "name": "Amayuki Shiina Ch. 天雪夕納",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 3,
+      "source": "api",
+      "addedAt": "2026-12-08T15:58:03.564Z",
+      "updatedAt": "2026-12-08T15:58:03.564Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

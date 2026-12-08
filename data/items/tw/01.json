@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:25:21.407Z",
+  "generatedAt": "2026-12-08T15:58:03.564Z",
   "items": [
     {
       "id": "G-0nfX2yXdo",
@@ -6657,6 +6657,53 @@
       "source": "api",
       "addedAt": "2026-11-29T13:46:08.301Z",
       "updatedAt": "2026-11-29T13:46:08.301Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316819253873",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC_udjsqUvIDIeBZHaY3vA7A",
+      "channelName": "明子Akiko Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "聊 .ᐟ 好幾天不見耶嘿｜初見歡迎請隨意入座 ,,Ծ‸Ծ,, | !DC !YT",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_udjsqUvIDIeBZHaY3vA7A",
+          "name": "明子Akiko Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 36,
+      "source": "api",
+      "addedAt": "2026-12-08T15:58:03.564Z",
+      "updatedAt": "2026-12-08T15:58:03.564Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

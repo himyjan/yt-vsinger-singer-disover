@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:25:21.407Z",
+  "generatedAt": "2026-12-08T15:58:03.564Z",
   "items": [
     {
       "id": "fBmKQilFYt4",
@@ -937,6 +937,53 @@
       "source": "api",
       "addedAt": "2026-12-06T13:56:37.858Z",
       "updatedAt": "2026-12-06T13:56:37.858Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316427660905",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC0Oc0ZKZutGHDt0cO3_VJDw",
+      "channelName": "TiMu蒂姆🔫┆Gamer",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "快閃】Twitch 的 2026 年度回顧｜🔫歡迎初見/掛台/揪團",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0Oc0ZKZutGHDt0cO3_VJDw",
+          "name": "TiMu蒂姆🔫┆Gamer",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 9,
+      "source": "api",
+      "addedAt": "2026-12-08T15:58:03.564Z",
+      "updatedAt": "2026-12-08T15:58:03.564Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
