@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:44:26.014Z",
+  "generatedAt": "2026-12-09T18:42:40.759Z",
   "items": [
     {
       "id": "X4-YLkBo52Y",
@@ -238,6 +238,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316431402985",
+      "platform": "twitch",
+      "url": "https://twitch.tv/sibylaria",
+      "type": "live",
+      "channelId": "UCw1cnwRFsP2iaOb47pdSnlg",
+      "channelName": "R'Eia'e E'quieta「シア Seir」",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Chillin' and just playin' games uwu",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sibylaria-640x360.jpg",
+      "publishedAt": "2026-12-09T14:43:51Z",
+      "scheduledStart": "2026-12-09T14:43:51Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCw1cnwRFsP2iaOb47pdSnlg",
+          "name": "R'Eia'e E'quieta「シア Seir」",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 8,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:30.822Z",
+      "updatedAt": "2026-12-09T18:17:30.822Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316401838440",
+      "platform": "twitch",
+      "url": "https://twitch.tv/catbakeneko",
+      "type": "live",
+      "channelId": "UCFmMaVGYGEu5mEKYrp5wXZg",
+      "channelName": "Cat Bakeneko",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[Solo Comping] Detective Hudson interrogate me UwU put the cuffs on too ⋆🐾⋆ !discord !kofi !pp | 18+ vtuber @catbakeneko #keymailer",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_catbakeneko-640x360.jpg",
+      "publishedAt": "2026-12-09T08:47:30Z",
+      "scheduledStart": "2026-12-09T08:47:30Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCFmMaVGYGEu5mEKYrp5wXZg",
+          "name": "Cat Bakeneko",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 21,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:44.286Z",
+      "updatedAt": "2026-12-09T18:17:44.286Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316450913770",
       "platform": "twitch",
       "url": "https://twitch.tv/jellydoughnut",
@@ -258,9 +352,9 @@
       "publishedAt": "2026-12-09T01:01:20Z",
       "scheduledStart": "2026-12-09T01:01:20Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-09T18:17:24.976Z",
+      "duration": 62164,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -280,7 +374,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T04:18:30.756Z",
-      "updatedAt": "2026-12-09T04:18:30.756Z",
+      "updatedAt": "2026-12-09T18:17:24.976Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

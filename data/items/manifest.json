@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:44:26.014Z",
+  "generatedAt": "2026-12-09T18:42:40.759Z",
   "regions": [
     {
       "code": "jp",
@@ -24,7 +24,7 @@
         "0e",
         "0f"
       ],
-      "items": 12269
+      "items": 12406
     },
     {
       "code": "cn",
@@ -72,7 +72,7 @@
         "0e",
         "0f"
       ],
-      "items": 2696
+      "items": 2728
     },
     {
       "code": "hk",
@@ -96,7 +96,7 @@
         "0e",
         "0f"
       ],
-      "items": 428
+      "items": 432
     },
     {
       "code": "kr",
@@ -120,7 +120,7 @@
         "0e",
         "0f"
       ],
-      "items": 127
+      "items": 128
     },
     {
       "code": "en",
@@ -144,7 +144,7 @@
         "0e",
         "0f"
       ],
-      "items": 15748
+      "items": 16247
     },
     {
       "code": "id",
@@ -168,7 +168,7 @@
         "0e",
         "0f"
       ],
-      "items": 502
+      "items": 507
     },
     {
       "code": "my",
@@ -192,7 +192,7 @@
         "0e",
         "0f"
       ],
-      "items": 355
+      "items": 357
     },
     {
       "code": "sea",
@@ -216,7 +216,7 @@
         "0e",
         "0f"
       ],
-      "items": 1240
+      "items": 1278
     },
     {
       "code": "unknown",
@@ -240,13 +240,13 @@
         "0e",
         "0f"
       ],
-      "items": 6869
+      "items": 7201
     }
   ],
   "counts": {
-    "total": 40332,
-    "live": 1352,
-    "upcoming": 1453
+    "total": 41382,
+    "live": 1397,
+    "upcoming": 1498
   },
   "liveParts": [
     "live.json"

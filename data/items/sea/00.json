@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:44:26.014Z",
+  "generatedAt": "2026-12-09T18:42:40.759Z",
   "items": [
     {
       "id": "J2mKuieTglU",
@@ -328,6 +328,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316453557482",
+      "platform": "twitch",
+      "url": "https://twitch.tv/angelbear__",
+      "type": "live",
+      "channelId": "UCdeGs3hjN28TxZpUEtvNpGA",
+      "channelName": "Angelbear",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "[EN/FIL] I swear I'm not addicted, I just want cozy games",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_angelbear__-640x360.jpg",
+      "publishedAt": "2026-12-09T13:48:01Z",
+      "scheduledStart": "2026-12-09T13:48:01Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCdeGs3hjN28TxZpUEtvNpGA",
+          "name": "Angelbear",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 8,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:30.822Z",
+      "updatedAt": "2026-12-09T18:17:30.822Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3020,6 +3067,53 @@
       "source": "api",
       "addedAt": "2026-12-08T19:28:23.979Z",
       "updatedAt": "2026-12-08T19:28:23.979Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "Q8ziM0dtsJM",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCBQi4hldyh7jrIU07hL_EbQ",
+      "channelName": "MaewBaew",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[🔴Live] น้องนุ้ยนิหนอยน้อยนะ | MaewBaew Vtuber |",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCBQi4hldyh7jrIU07hL_EbQ",
+          "name": "MaewBaew",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:40.624Z",
+      "updatedAt": "2026-12-09T18:17:40.624Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

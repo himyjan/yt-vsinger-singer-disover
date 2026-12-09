@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:44:26.014Z",
+  "generatedAt": "2026-12-09T18:42:40.759Z",
   "items": [
     {
       "id": "LUJdS4IMDd4",
@@ -328,6 +328,100 @@
       "source": "api",
       "addedAt": "2026-10-27T17:58:40.188Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316454138090",
+      "platform": "twitch",
+      "url": "https://twitch.tv/kaxliaxiv",
+      "type": "live",
+      "channelId": "UCF6v3NjwF2SaLv5nVtN_x9A",
+      "channelName": "Kaxlia XIV",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "มาเก็บ Event ซักแปปนึง....",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kaxliaxiv-640x360.jpg",
+      "publishedAt": "2026-12-09T17:02:04Z",
+      "scheduledStart": "2026-12-09T17:02:04Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCF6v3NjwF2SaLv5nVtN_x9A",
+          "name": "Kaxlia XIV",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 3,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:40.624Z",
+      "updatedAt": "2026-12-09T18:17:40.624Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316431466729",
+      "platform": "twitch",
+      "url": "https://twitch.tv/illumiprism",
+      "type": "live",
+      "channelId": "UC1bEFr4tLTLIPZNq9ZbGq7Q",
+      "channelName": "Prism",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "i guess we're using monster // !discord !lurk",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_illumiprism-640x360.jpg",
+      "publishedAt": "2026-12-09T14:59:56Z",
+      "scheduledStart": "2026-12-09T14:59:56Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC1bEFr4tLTLIPZNq9ZbGq7Q",
+          "name": "Prism",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 11,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:29.756Z",
+      "updatedAt": "2026-12-09T18:17:29.756Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3879,7 +3973,54 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T04:18:30.756Z",
-      "updatedAt": "2026-12-09T04:18:30.756Z",
+      "updatedAt": "2026-12-09T18:17:24.976Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "j4IHaCuVWi0",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCNEjPeYZ1R9xQEjHFU__Nhw",
+      "channelName": "012CQ Ch. Ruka Inochizuna",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【เดินใหญ่Simulator】เดินเยอะเมื่อยเท้าเดินต่อดีกว่า #3【Inochizuna Ruka🌊】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCNEjPeYZ1R9xQEjHFU__Nhw",
+          "name": "012CQ Ch. Ruka Inochizuna",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:24.098Z",
+      "updatedAt": "2026-12-09T18:17:24.098Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3973,7 +4114,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T23:57:33.869Z",
-      "updatedAt": "2026-12-07T20:32:34.833Z",
+      "updatedAt": "2026-12-09T18:17:32.867Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

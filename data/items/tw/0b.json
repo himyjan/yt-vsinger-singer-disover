@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:44:26.014Z",
+  "generatedAt": "2026-12-09T18:42:40.759Z",
   "items": [
     {
       "id": "mLVUT1sQ_Yw",
@@ -2114,6 +2114,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.228Z",
       "updatedAt": "2026-12-02T14:05:15.366Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315758892910",
+      "platform": "twitch",
+      "url": "https://twitch.tv/dogiee0521",
+      "type": "live",
+      "channelId": "UCLBjrGieP1Wid9kSTW6LR1A",
+      "channelName": "兜狗Dogiee",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "ꕤ 兜狗 ²⁰²⁶1209 ꕤ ❰❰ 星谷 ❱❱ 每日還沒做完~ ‖ !愛狗 !女裝狗 ‖ 掛台記得留5%聲音~ ‖ 感揪: @yichih_ @kaimusic0914",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dogiee0521-640x360.jpg",
+      "publishedAt": "2026-12-09T12:09:54Z",
+      "scheduledStart": "2026-12-09T12:09:54Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCLBjrGieP1Wid9kSTW6LR1A",
+          "name": "兜狗Dogiee",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 16,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:32.867Z",
+      "updatedAt": "2026-12-09T18:17:32.867Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7191,6 +7238,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "G-IpWFaCwds",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCyxJwFjs3pDojkcztzEQAdA",
+      "channelName": "Anda Ch. 安妲‧菈帝絲",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【特別企劃】本公司概不負責！你敢問，我就敢亂解！人生疑難雜症交給我，出事不負責！｜不負責任事務所｜安妲‧菈帝絲 Anda_Ratis",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCyxJwFjs3pDojkcztzEQAdA",
+          "name": "Anda Ch. 安妲‧菈帝絲",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:24.976Z",
+      "updatedAt": "2026-12-09T18:17:24.976Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "Hn-ATu3o0tU",
       "platform": "youtube",
       "type": "live",
@@ -8038,7 +8132,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-07T20:32:50.589Z",
-      "updatedAt": "2026-12-09T04:19:14.542Z",
+      "updatedAt": "2026-12-09T18:17:24.098Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

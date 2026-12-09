@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:44:26.014Z",
+  "generatedAt": "2026-12-09T18:42:40.759Z",
   "items": [
     {
       "id": "lWRcrK0CkT4",
@@ -234,6 +234,53 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "FSMYUXgzEHk",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCnpxGM8miaU2lr9uG0Vymwg",
+      "channelName": "Udi 【LVP】",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Arknights ini dan itu",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-09T18:17:40.624Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-09T18:17:40.624Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCnpxGM8miaU2lr9uG0Vymwg",
+          "name": "Udi 【LVP】",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T04:18:17.934Z",
+      "updatedAt": "2026-12-09T18:17:40.624Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1361,53 +1408,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "FSMYUXgzEHk",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCnpxGM8miaU2lr9uG0Vymwg",
-      "channelName": "Udi 【LVP】",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "male",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "Arknights ini dan itu",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCnpxGM8miaU2lr9uG0Vymwg",
-          "name": "Udi 【LVP】",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-09T04:18:17.934Z",
-      "updatedAt": "2026-12-09T04:18:17.934Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "j7t8Gh7TBcw",
       "platform": "youtube",
       "type": "live",
@@ -1451,6 +1451,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
       "updatedAt": "2026-11-30T01:53:11.621Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "YAjgL63GnWM",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC2RgIksd0mSFrjnIXCuV2vA",
+      "channelName": "Teaqillla Ch. 【MIQELA】",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "Last stream until we meet again~",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC2RgIksd0mSFrjnIXCuV2vA",
+          "name": "Teaqillla Ch. 【MIQELA】",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:40.624Z",
+      "updatedAt": "2026-12-09T18:17:40.624Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:44:26.014Z",
+  "generatedAt": "2026-12-09T18:42:40.759Z",
   "items": [
     {
       "id": "VBwlT0hvXxY",
@@ -1129,6 +1129,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "0Wm66IKmX98",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCg3NUikFBut0zH8ZpRXU-yg",
+      "channelName": "Taishi Ch. 神代大使",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "male",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "[BOMBANANA!] 🙈🙉🙊 vs. BOMB!",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCg3NUikFBut0zH8ZpRXU-yg",
+          "name": "Taishi Ch. 神代大使",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:40.624Z",
+      "updatedAt": "2026-12-09T18:17:40.624Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "AyYXTYAjw_E",
       "platform": "youtube",
       "type": "live",
@@ -1171,7 +1218,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-07T06:43:21.532Z",
+      "updatedAt": "2026-12-09T18:17:44.286Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

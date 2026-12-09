@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:44:26.014Z",
+  "generatedAt": "2026-12-09T18:42:40.759Z",
   "items": [
     {
       "id": "yrDpdpt60fY",
@@ -2306,6 +2306,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "5CKc-liSDzg",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCw3t_9HJ1tDjXAK8YKz7OWA",
+      "channelName": "音羽織 Siki Otowa Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【雜談】關於這裡痛那裏痛｜音羽織SikiOtowa #台灣Vtuber #台v #雜談",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-09T18:17:24.976Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-09T18:17:24.976Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCw3t_9HJ1tDjXAK8YKz7OWA",
+          "name": "音羽織 Siki Otowa Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-11-30T11:07:45.354Z",
+      "updatedAt": "2026-12-09T18:17:24.976Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "LB3GMJX1VkM",
       "platform": "youtube",
       "type": "live",
@@ -2328,7 +2375,7 @@
       "isMember": null,
       "actualEnd": "2026-12-09T04:18:25.897Z",
       "duration": 0,
-      "status": "past",
+      "status": "upcoming",
       "category": "premiere",
       "songTitle": null,
       "originalArtist": null,
@@ -2348,7 +2395,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T19:28:14.282Z",
-      "updatedAt": "2026-12-09T04:18:25.897Z",
+      "updatedAt": "2026-12-09T18:17:29.756Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2395,7 +2442,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T04:18:20.212Z",
-      "updatedAt": "2026-12-09T04:18:20.212Z",
+      "updatedAt": "2026-12-09T18:17:30.822Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -2420,9 +2467,9 @@
       "publishedAt": "2026-12-09T01:31:12Z",
       "scheduledStart": "2026-12-09T01:31:12Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-09T18:17:24.098Z",
+      "duration": 60372,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -2442,7 +2489,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T04:19:14.542Z",
-      "updatedAt": "2026-12-09T04:19:14.542Z",
+      "updatedAt": "2026-12-09T18:17:24.098Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7709,7 +7756,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-07T20:32:50.589Z",
-      "updatedAt": "2026-12-09T04:19:14.542Z",
+      "updatedAt": "2026-12-09T18:17:24.098Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -8043,53 +8090,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "5CKc-liSDzg",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCw3t_9HJ1tDjXAK8YKz7OWA",
-      "channelName": "音羽織 Siki Otowa Ch.",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "unknown",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【雜談】關於這裡痛那裏痛｜音羽織SikiOtowa #台灣Vtuber #台v #雜談",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCw3t_9HJ1tDjXAK8YKz7OWA",
-          "name": "音羽織 Siki Otowa Ch.",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-11-30T11:07:45.354Z",
-      "updatedAt": "2026-11-30T11:07:45.354Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "Aep5sGpXT_4",
       "platform": "youtube",
       "type": "live",
@@ -8231,6 +8231,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "FRYHs5EfF7k",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCTul1u8Hb7gS1-T1uKD8nZw",
+      "channelName": "希瑞莎・克拉克 Ceresa・Clark Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【雜談】工作+聊天!｜希瑞莎・克拉克Ceresa．Clark #瑞莎懺悔室",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCTul1u8Hb7gS1-T1uKD8nZw",
+          "name": "希瑞莎・克拉克 Ceresa・Clark Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:40.624Z",
+      "updatedAt": "2026-12-09T18:17:40.624Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "Gnkzzxcf3-U",
       "platform": "youtube",
       "type": "live",
@@ -8320,7 +8367,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-09T04:19:00.599Z",
+      "updatedAt": "2026-12-09T18:17:44.286Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -8367,7 +8414,54 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-27T23:15:31.721Z",
-      "updatedAt": "2026-12-04T18:17:30.010Z",
+      "updatedAt": "2026-12-09T18:17:44.286Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "MJw4uOWF2PE",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCaLl5PjVvFBAqzn5WsfWsDA",
+      "channelName": "茉門 Mormo Ch. 活動休止中。",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "「茉門 Mormo Ch.」直播",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCaLl5PjVvFBAqzn5WsfWsDA",
+          "name": "茉門 Mormo Ch. 活動休止中。",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:32.867Z",
+      "updatedAt": "2026-12-09T18:17:32.867Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -8602,7 +8696,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-12-09T04:18:30.756Z",
+      "updatedAt": "2026-12-09T18:17:24.976Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

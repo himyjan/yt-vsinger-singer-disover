@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:44:26.014Z",
+  "generatedAt": "2026-12-09T18:42:40.759Z",
   "items": [
     {
       "id": "3TxNKzCYIDU",
@@ -97,6 +97,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "318613000035",
+      "platform": "twitch",
+      "url": "https://twitch.tv/fionn",
+      "type": "live",
+      "channelId": "UCbTxh5WItfl6Kyim9ma32Kg",
+      "channelName": "Fionn【VIMECO】",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Wild Wednesday as a good Citizen!",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fionn-640x360.jpg",
+      "publishedAt": "2026-12-09T18:00:52Z",
+      "scheduledStart": "2026-12-09T18:00:52Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCbTxh5WItfl6Kyim9ma32Kg",
+          "name": "Fionn【VIMECO】",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 36,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:40.624Z",
+      "updatedAt": "2026-12-09T18:17:40.624Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316453702890",
+      "platform": "twitch",
+      "url": "https://twitch.tv/hisetaphinia",
+      "type": "live",
+      "channelId": "UCN84ypKX4Sf2JGoV6rnjiuA",
+      "channelName": "Phinia ch.",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Lanjut event",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hisetaphinia-640x360.jpg",
+      "publishedAt": "2026-12-09T14:28:58Z",
+      "scheduledStart": "2026-12-09T14:28:58Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCN84ypKX4Sf2JGoV6rnjiuA",
+          "name": "Phinia ch.",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 2,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:32.867Z",
+      "updatedAt": "2026-12-09T18:17:32.867Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "lO_18y1j5Mo",
       "platform": "youtube",
       "type": "live",
@@ -164,9 +258,9 @@
       "publishedAt": "2026-12-09T03:05:39Z",
       "scheduledStart": "2026-12-09T03:05:39Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-09T18:17:30.822Z",
+      "duration": 54711,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T04:18:20.212Z",
-      "updatedAt": "2026-12-09T04:18:20.212Z",
+      "updatedAt": "2026-12-09T18:17:30.822Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1410,7 +1504,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T17:41:21.275Z",
-      "updatedAt": "2026-12-09T04:18:30.756Z",
+      "updatedAt": "2026-12-09T18:17:24.976Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

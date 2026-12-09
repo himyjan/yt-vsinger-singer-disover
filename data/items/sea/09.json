@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:44:26.014Z",
+  "generatedAt": "2026-12-09T18:42:40.759Z",
   "items": [
     {
       "id": "RTqKXFHJEPE",
@@ -191,6 +191,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316430746985",
+      "platform": "twitch",
+      "url": "https://twitch.tv/ser4phime",
+      "type": "live",
+      "channelId": "UCDWHtCClZzNdM1s0ETZKa6g",
+      "channelName": "Seraphime Ch.",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "วันนี้บลูมูน แต่แวะดาวก่อน",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ser4phime-640x360.jpg",
+      "publishedAt": "2026-12-09T11:58:35Z",
+      "scheduledStart": "2026-12-09T11:58:35Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCDWHtCClZzNdM1s0ETZKa6g",
+          "name": "Seraphime Ch.",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 6,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:24.976Z",
+      "updatedAt": "2026-12-09T18:17:24.976Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316451139818",
       "platform": "twitch",
       "url": "https://twitch.tv/bellinea_",
@@ -211,9 +258,9 @@
       "publishedAt": "2026-12-09T02:36:56Z",
       "scheduledStart": "2026-12-09T02:36:56Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-09T18:17:29.622Z",
+      "duration": 56433,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -233,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T04:18:39.799Z",
-      "updatedAt": "2026-12-09T04:18:39.799Z",
+      "updatedAt": "2026-12-09T18:17:29.622Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -258,9 +305,9 @@
       "publishedAt": "2026-12-08T23:58:20Z",
       "scheduledStart": "2026-12-08T23:58:20Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-09T18:17:44.286Z",
+      "duration": 65964,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -286,7 +333,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T04:19:00.599Z",
-      "updatedAt": "2026-12-09T04:19:00.599Z",
+      "updatedAt": "2026-12-09T18:17:44.286Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3924,7 +3971,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:23.574Z",
-      "updatedAt": "2026-12-07T06:43:13.373Z",
+      "updatedAt": "2026-12-09T18:17:29.622Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4023,6 +4070,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "jaYnpiJea8c",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCDW4hY3TmdsFIQ8PO0E4iLQ",
+      "channelName": "SERENYA",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "UNCHARTED 4",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCDW4hY3TmdsFIQ8PO0E4iLQ",
+          "name": "SERENYA",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:44.286Z",
+      "updatedAt": "2026-12-09T18:17:44.286Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "lmzR4iUx17w",
       "platform": "youtube",
       "type": "live",
@@ -4065,7 +4159,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-30T11:07:45.354Z",
-      "updatedAt": "2026-12-09T04:18:30.756Z",
+      "updatedAt": "2026-12-09T18:17:24.976Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:44:26.014Z",
+  "generatedAt": "2026-12-09T18:42:40.759Z",
   "items": [
     {
       "id": "hhZd6blwW7I",
@@ -234,6 +234,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
       "updatedAt": "2026-12-02T14:05:15.366Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "315770674415",
+      "platform": "twitch",
+      "url": "https://twitch.tv/hatori_karin",
+      "type": "live",
+      "channelId": "UCYsrn7Ygy4jgJd4muJ85MbQ",
+      "channelName": "羽鳥楓鈴 Karin Ch. [HKVtuber]",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "同大家傾吓計食個晚飯先至食大茶飯",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hatori_karin-640x360.jpg",
+      "publishedAt": "2026-12-09T15:01:52Z",
+      "scheduledStart": "2026-12-09T15:01:52Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCYsrn7Ygy4jgJd4muJ85MbQ",
+          "name": "羽鳥楓鈴 Karin Ch. [HKVtuber]",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 77,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:29.622Z",
+      "updatedAt": "2026-12-09T18:17:29.622Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1197,8 +1244,8 @@
       "isMember": null,
       "actualEnd": null,
       "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
+      "status": "live",
+      "category": "live",
       "songTitle": null,
       "originalArtist": null,
       "isCollab": false,
@@ -1217,7 +1264,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-07T20:32:42.389Z",
-      "updatedAt": "2026-12-09T04:19:00.599Z",
+      "updatedAt": "2026-12-09T18:17:44.286Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

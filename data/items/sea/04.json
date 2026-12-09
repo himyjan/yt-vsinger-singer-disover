@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:44:26.014Z",
+  "generatedAt": "2026-12-09T18:42:40.759Z",
   "items": [
     {
       "id": "0luc0JQ8QBY",
@@ -399,9 +399,9 @@
       "publishedAt": "2026-12-09T02:24:14Z",
       "scheduledStart": "2026-12-09T02:24:14Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-09T18:17:40.624Z",
+      "duration": 57206,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -421,7 +421,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T04:18:17.934Z",
-      "updatedAt": "2026-12-09T04:18:17.934Z",
+      "updatedAt": "2026-12-09T18:17:40.624Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -446,9 +446,9 @@
       "publishedAt": "2026-12-09T02:10:33Z",
       "scheduledStart": "2026-12-09T02:10:33Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-09T18:17:44.286Z",
+      "duration": 58031,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -468,7 +468,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T04:19:00.599Z",
-      "updatedAt": "2026-12-09T04:19:00.599Z",
+      "updatedAt": "2026-12-09T18:17:44.286Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4113,6 +4113,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "9b4VWUUgd7I",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC2ARBFXBM6_GIKJ66zd14Cg",
+      "channelName": "LaroTayoGaming 🎮",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "The Game Awards 2026 Official Co-Stream Watch Party!",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC2ARBFXBM6_GIKJ66zd14Cg",
+          "name": "LaroTayoGaming 🎮",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:24.098Z",
+      "updatedAt": "2026-12-09T18:17:24.098Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "kHd3oCBo5ZY",
       "platform": "youtube",
       "type": "live",
@@ -4155,7 +4202,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T23:57:21.730Z",
-      "updatedAt": "2026-12-09T04:18:30.756Z",
+      "updatedAt": "2026-12-09T18:17:24.976Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4203,6 +4250,53 @@
       "source": "api",
       "addedAt": "2026-12-09T04:18:17.934Z",
       "updatedAt": "2026-12-09T04:18:17.934Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "OAyJOQnsRa0",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCzyUybcviqNk9YXKuMhCXqQ",
+      "channelName": "Green TH นายเขียว",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[🔴LIVE] เมื่อนักพากย์มารีแอค P.2 | METAL GEAR SOLID Δ: SNAKE EATER [พากย์ไทย]",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCzyUybcviqNk9YXKuMhCXqQ",
+          "name": "Green TH นายเขียว",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:29.622Z",
+      "updatedAt": "2026-12-09T18:17:29.622Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:44:26.014Z",
+  "generatedAt": "2026-12-09T18:42:40.759Z",
   "items": [
     {
       "id": "s86l6qK45OY",
@@ -97,6 +97,153 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316454319082",
+      "platform": "twitch",
+      "url": "https://twitch.tv/alicexiv",
+      "type": "live",
+      "channelId": "UC7tQXKPzGjRUuHrTNP_KgLQ",
+      "channelName": "Alice",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "🔇 [1.47] Playing through Rock Mixtape 2 | Steam Frame",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alicexiv-640x360.jpg",
+      "publishedAt": "2026-12-09T18:28:53Z",
+      "scheduledStart": "2026-12-09T18:28:53Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC7tQXKPzGjRUuHrTNP_KgLQ",
+          "name": "Alice",
+          "kind": "virtual",
+          "region": "sea"
+        },
+        {
+          "channelId": null,
+          "name": "tape 2",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 16,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:29.756Z",
+      "updatedAt": "2026-12-09T18:17:29.756Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316403171176",
+      "platform": "twitch",
+      "url": "https://twitch.tv/chisukethur",
+      "type": "live",
+      "channelId": "UCRHMaoJlsH5NbLypszPnNBQ",
+      "channelName": "chisuke",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "💥BOOTCAMP GRIND💥I CANT GET ZIGGS FOR SOME REASON💥REROLL MAN 💥playing as much as I can | !discord !lurk !boxboxbootcamp",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chisukethur-640x360.jpg",
+      "publishedAt": "2026-12-09T14:51:57Z",
+      "scheduledStart": "2026-12-09T14:51:57Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCRHMaoJlsH5NbLypszPnNBQ",
+          "name": "chisuke",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 10,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:29.622Z",
+      "updatedAt": "2026-12-09T18:17:29.622Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316431368553",
+      "platform": "twitch",
+      "url": "https://twitch.tv/rularalan",
+      "type": "live",
+      "channelId": "UCsQphFL62QU4XfvjN4B0kAQ",
+      "channelName": "RuLaRaLan",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🔴มาแบบป่วยๆ แค่กๆ",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rularalan-640x360.jpg",
+      "publishedAt": "2026-12-09T14:35:33Z",
+      "scheduledStart": "2026-12-09T14:35:33Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCsQphFL62QU4XfvjN4B0kAQ",
+          "name": "RuLaRaLan",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 2,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:29.756Z",
+      "updatedAt": "2026-12-09T18:17:29.756Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "D0eDYw5MW28",
       "platform": "youtube",
       "type": "live",
@@ -164,9 +311,9 @@
       "publishedAt": "2026-12-09T04:04:21Z",
       "scheduledStart": "2026-12-09T04:04:21Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-09T18:17:29.756Z",
+      "duration": 51188,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -192,7 +339,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T04:18:25.897Z",
-      "updatedAt": "2026-12-09T04:18:25.897Z",
+      "updatedAt": "2026-12-09T18:17:29.756Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3304,7 +3451,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-09T04:18:30.756Z",
+      "updatedAt": "2026-12-09T18:17:24.976Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

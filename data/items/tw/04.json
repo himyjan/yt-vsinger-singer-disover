@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:44:26.014Z",
+  "generatedAt": "2026-12-09T18:42:40.759Z",
   "items": [
     {
       "id": "qJHJes0xNAM",
@@ -1507,6 +1507,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "oG-fVAD37A8",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCK2wsK0oXppootsaAV-MrkQ",
+      "channelName": "一貓Muse Ch. 遊戲雜談自由實況主",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【#生日快樂  】今天是我生日 #一番賞｜🎀【一貓Muse Ch. 】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-09T18:17:32.867Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-09T18:17:32.867Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCK2wsK0oXppootsaAV-MrkQ",
+          "name": "一貓Muse Ch. 遊戲雜談自由實況主",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-06T17:41:21.087Z",
+      "updatedAt": "2026-12-09T18:17:32.867Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "7gPmVSw8A6k",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCLIaG97_ujtKnQUShVn0XpQ",
+      "channelName": "芥川組 Akutagawa",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【芥川組 Akutagawa 】⛩︎ ASMR | 雙主題同步預約中 ⛩︎",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-09T18:17:24.976Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-09T18:17:24.976Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCLIaG97_ujtKnQUShVn0XpQ",
+          "name": "芥川組 Akutagawa",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T19:28:34.378Z",
+      "updatedAt": "2026-12-09T18:17:24.976Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "y3fKKsWAYNc",
       "platform": "youtube",
       "type": "live",
@@ -1574,9 +1668,9 @@
       "publishedAt": "2026-12-09T02:28:14Z",
       "scheduledStart": "2026-12-09T02:28:14Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-09T18:17:29.756Z",
+      "duration": 56955,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1596,7 +1690,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T04:18:25.897Z",
-      "updatedAt": "2026-12-09T04:18:25.897Z",
+      "updatedAt": "2026-12-09T18:17:29.756Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6811,7 +6905,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-12-09T04:19:00.599Z",
+      "updatedAt": "2026-12-09T18:17:44.286Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -6906,53 +7000,6 @@
       "source": "api",
       "addedAt": "2026-12-04T18:17:25.570Z",
       "updatedAt": "2026-12-04T18:17:25.570Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "7gPmVSw8A6k",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCLIaG97_ujtKnQUShVn0XpQ",
-      "channelName": "芥川組 Akutagawa",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "unknown",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【芥川組 Akutagawa 】⛩︎ ASMR | 雙主題同步預約中 ⛩︎",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCLIaG97_ujtKnQUShVn0XpQ",
-          "name": "芥川組 Akutagawa",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-08T19:28:34.378Z",
-      "updatedAt": "2026-12-09T04:18:30.756Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7187,7 +7234,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.693Z",
-      "updatedAt": "2026-12-06T08:34:25.937Z",
+      "updatedAt": "2026-12-09T18:17:44.286Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7281,7 +7328,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T18:17:25.570Z",
-      "updatedAt": "2026-12-09T04:18:39.799Z",
+      "updatedAt": "2026-12-09T18:17:29.622Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7376,53 +7423,6 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-12-05T18:39:31.755Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "oG-fVAD37A8",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCK2wsK0oXppootsaAV-MrkQ",
-      "channelName": "一貓Muse Ch. 遊戲雜談自由實況主",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "unknown",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【#生日快樂  】今天是我生日 #一番賞｜🎀【一貓Muse Ch. 】",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCK2wsK0oXppootsaAV-MrkQ",
-          "name": "一貓Muse Ch. 遊戲雜談自由實況主",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-06T17:41:21.087Z",
-      "updatedAt": "2026-12-07T06:43:16.591Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7566,7 +7566,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
-      "updatedAt": "2026-11-29T11:32:58.643Z",
+      "updatedAt": "2026-12-09T18:17:30.822Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7755,6 +7755,53 @@
       "source": "api",
       "addedAt": "2026-12-08T07:01:08.388Z",
       "updatedAt": "2026-12-08T07:01:08.388Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "yXEIdZmjDI0",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCUhYqNYFmyP6MWGIZX9gndA",
+      "channelName": "Meru Ch. 黒羊める",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【 酒鬼女神的酒詭 】※劇透注意 賭徒不一定天天輸 但酒鬼一定天天喝🍸｜黒羊める KuroyoMeru",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCUhYqNYFmyP6MWGIZX9gndA",
+          "name": "Meru Ch. 黒羊める",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:29.756Z",
+      "updatedAt": "2026-12-09T18:17:29.756Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }
