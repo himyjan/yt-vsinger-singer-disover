@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:42:40.759Z",
+  "generatedAt": "2026-12-09T18:47:07.663Z",
   "items": [
     {
       "id": "eKDd4unR8Yg",
@@ -7721,6 +7721,53 @@
       "source": "api",
       "addedAt": "2026-12-07T16:17:57.295Z",
       "updatedAt": "2026-12-07T16:17:57.295Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316833039346",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC-87EUfdUVfqc66L6_IXZ1Q",
+      "channelName": "頎海絲緹•睎婭𝑪𝒉𝒊𝒉𝒂𝒔𝒕𝒊 𝑪𝒚𝒂",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "12/9 騎士緹告一段落~來跨打打 [ @chi4ttt ] FT.",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-87EUfdUVfqc66L6_IXZ1Q",
+          "name": "頎海絲緹•睎婭𝑪𝒉𝒊𝒉𝒂𝒔𝒕𝒊 𝑪𝒚𝒂",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 12,
+      "source": "api",
+      "addedAt": "2026-12-09T18:47:07.663Z",
+      "updatedAt": "2026-12-09T18:47:07.663Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

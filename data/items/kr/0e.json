@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:42:40.759Z",
+  "generatedAt": "2026-12-09T18:47:07.663Z",
   "items": [
     {
       "id": "3QIDwnVt1d0",
@@ -140,6 +140,53 @@
       "source": "api",
       "addedAt": "2026-12-09T04:18:25.897Z",
       "updatedAt": "2026-12-09T18:17:29.756Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "qooqoo3110:299163723",
+      "platform": "soop",
+      "url": "https://play.sooplive.com/qooqoo3110/299163723",
+      "type": "live",
+      "channelId": "UC-o1iGuBayg7YzFuvMQc5aA",
+      "channelName": "Qoo Official",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "unknown",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[아이딜] 신작) 악마를 술로 이겨야 하는 게임",
+      "description": null,
+      "thumbnail": "https://liveimg.sooplive.com/m/299163723?502",
+      "publishedAt": "2026-12-08T08:00:18.000Z",
+      "scheduledStart": "2026-12-08T08:00:18.000Z",
+      "actualStart": null,
+      "actualEnd": "2026-12-09T04:18:25.897Z",
+      "duration": 73087,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-o1iGuBayg7YzFuvMQc5aA",
+          "name": "Qoo Official",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 203,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T19:28:14.282Z",
+      "updatedAt": "2026-12-09T04:18:25.897Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

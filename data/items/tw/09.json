@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:42:40.759Z",
+  "generatedAt": "2026-12-09T18:47:07.663Z",
   "items": [
     {
       "id": "tjOd8YJutS0",
@@ -7642,6 +7642,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316822708977",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC-BEqmEu9tMo2EfWyuiD6zA",
+      "channelName": "赤羽亞矢 Akahane Aya Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "female",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "♦ 2026.12.09 ♦ 魔法阿罵好可愛哦~｜ @ayaakahane ｜!軟性加班 !周邊【赤羽亞矢】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-BEqmEu9tMo2EfWyuiD6zA",
+          "name": "赤羽亞矢 Akahane Aya Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 258,
+      "source": "api",
+      "addedAt": "2026-12-09T18:47:07.663Z",
+      "updatedAt": "2026-12-09T18:47:07.663Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316847600627",
       "platform": "twitch",
       "type": "live",
@@ -7685,6 +7732,53 @@
       "source": "api",
       "addedAt": "2026-11-28T13:35:20.012Z",
       "updatedAt": "2026-11-28T13:35:20.012Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316896641907",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC0rXfqm9zSH-XcGiQNq1q0g",
+      "channelName": "帕芙亞",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "12/9【帕芙亞 】| AI帕帕亂說話 | 全職無性無聲 | 賽博乞丐",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC0rXfqm9zSH-XcGiQNq1q0g",
+          "name": "帕芙亞",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 55,
+      "source": "api",
+      "addedAt": "2026-12-09T18:47:07.663Z",
+      "updatedAt": "2026-12-09T18:47:07.663Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
