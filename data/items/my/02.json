@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:53:11.818Z",
+  "generatedAt": "2026-12-09T04:44:26.014Z",
   "items": [
     {
       "id": "GEw-ODKXVdA",
@@ -93,6 +93,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316451083754",
+      "platform": "twitch",
+      "url": "https://twitch.tv/badgeroomie",
+      "type": "live",
+      "channelId": "UCZYFuJdCJ8z3-duZwA3Wk7g",
+      "channelName": "Badgeroomie",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "First time playing",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_badgeroomie-640x360.jpg",
+      "publishedAt": "2026-12-09T02:15:19Z",
+      "scheduledStart": "2026-12-09T02:15:19Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCZYFuJdCJ8z3-duZwA3Wk7g",
+          "name": "Badgeroomie",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T04:18:25.744Z",
+      "updatedAt": "2026-12-09T04:18:25.744Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

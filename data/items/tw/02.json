@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:53:11.818Z",
+  "generatedAt": "2026-12-09T04:44:26.014Z",
   "items": [
     {
       "id": "laSJQjHKKl0",
@@ -1883,6 +1883,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "kZCFPhW-N2s",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCdYyygH40Je_V8UU18IGLoA",
+      "channelName": "阿隕",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "male",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【神魔之塔】應該算是溫度計版脈流，一起打地獄【為歌姬獻上喝采】【阿隕】YT圖奇雙開",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-09T04:18:25.897Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-09T04:18:25.897Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCdYyygH40Je_V8UU18IGLoA",
+          "name": "阿隕",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T07:00:43.025Z",
+      "updatedAt": "2026-12-09T04:18:25.897Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "315766851951",
       "platform": "twitch",
       "url": "https://twitch.tv/nolz_bb",
@@ -1903,9 +1950,9 @@
       "publishedAt": "2026-12-08T11:14:23Z",
       "scheduledStart": "2026-12-08T11:14:23Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-09T04:18:20.212Z",
+      "duration": 61437,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1925,7 +1972,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T19:28:27.263Z",
-      "updatedAt": "2026-12-08T19:28:27.263Z",
+      "updatedAt": "2026-12-09T04:18:20.212Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7036,7 +7083,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-08T19:28:12.731Z",
+      "updatedAt": "2026-12-09T04:19:00.599Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7083,7 +7130,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-08T19:28:12.731Z",
+      "updatedAt": "2026-12-09T04:19:00.599Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7483,7 +7530,7 @@
       "publishedAt": null,
       "scheduledStart": "2027-08-29T04:00:00.000Z",
       "actualStart": null,
-      "isMember": false,
+      "isMember": null,
       "actualEnd": null,
       "duration": null,
       "status": "upcoming",
@@ -7506,7 +7553,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
-      "updatedAt": "2026-11-02T11:59:29.225Z",
+      "updatedAt": "2026-12-09T04:19:00.599Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7553,7 +7600,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:16.423Z",
-      "updatedAt": "2026-12-08T19:28:34.378Z",
+      "updatedAt": "2026-12-09T04:18:30.756Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7600,7 +7647,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
-      "updatedAt": "2026-12-08T19:28:34.378Z",
+      "updatedAt": "2026-12-09T04:18:30.756Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7647,7 +7694,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-11-27T14:43:52.802Z",
-      "updatedAt": "2026-12-08T19:28:12.731Z",
+      "updatedAt": "2026-12-09T04:19:00.599Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7694,7 +7741,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:26.922Z",
-      "updatedAt": "2026-12-07T06:43:23.146Z",
+      "updatedAt": "2026-12-09T04:18:30.756Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7742,53 +7789,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:27.340Z",
       "updatedAt": "2026-12-08T07:01:06.673Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "kZCFPhW-N2s",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCdYyygH40Je_V8UU18IGLoA",
-      "channelName": "阿隕",
-      "channelKind": "virtual",
-      "region": "tw",
-      "gender": "male",
-      "languages": [
-        "zh-Hant"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "【神魔之塔】應該算是溫度計版脈流，一起打地獄【為歌姬獻上喝采】【阿隕】YT圖奇雙開",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCdYyygH40Je_V8UU18IGLoA",
-          "name": "阿隕",
-          "kind": "virtual",
-          "region": "tw"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-08T07:00:43.025Z",
-      "updatedAt": "2026-12-08T07:00:43.025Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

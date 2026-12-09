@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:53:11.818Z",
+  "generatedAt": "2026-12-09T04:44:26.014Z",
   "items": [
     {
       "id": "mSsBjeEXJsc",
@@ -1406,7 +1406,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-01T16:29:39.236Z",
-      "updatedAt": "2026-12-08T19:28:23.979Z",
+      "updatedAt": "2026-12-09T04:19:14.542Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1501,6 +1501,53 @@
       "source": "api",
       "addedAt": "2026-12-01T16:29:39.821Z",
       "updatedAt": "2026-12-06T17:41:28.307Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "yg8HKKrfFzs",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCG3bad66O-uoC4F5x3IzUZg",
+      "channelName": "Kyura Veronica Ch. 【ASPIRA Project】",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "Kyura Veronica Ch. 【ASPIRA Project】 Live Stream",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCG3bad66O-uoC4F5x3IzUZg",
+          "name": "Kyura Veronica Ch. 【ASPIRA Project】",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T04:18:20.212Z",
+      "updatedAt": "2026-12-09T04:18:20.212Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

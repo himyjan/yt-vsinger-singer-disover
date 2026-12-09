@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:53:11.818Z",
+  "generatedAt": "2026-12-09T04:44:26.014Z",
   "items": [
     {
       "id": "rAXC8-Qf83U",
@@ -379,6 +379,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "Fb57nuMVCzc",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCQpD-UhHdhFL1DTJxhJpuyA",
+      "channelName": "Silveryshore Ch.",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "【3rd Anniversary】kedip dikit tiba-tiba 3 tahun",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-09T04:18:25.897Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-09T04:18:25.897Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCQpD-UhHdhFL1DTJxhJpuyA",
+          "name": "Silveryshore Ch.",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-08T19:28:14.282Z",
+      "updatedAt": "2026-12-09T04:18:25.897Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "ZOjg7eI602M",
       "platform": "youtube",
       "type": "live",
@@ -446,9 +493,9 @@
       "publishedAt": "2026-12-08T13:48:07Z",
       "scheduledStart": "2026-12-08T13:48:07Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-09T04:18:30.756Z",
+      "duration": 52223,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -468,7 +515,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T19:28:34.378Z",
-      "updatedAt": "2026-12-08T19:28:34.378Z",
+      "updatedAt": "2026-12-09T04:18:30.756Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1554,53 +1601,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
       "updatedAt": "2026-11-26T23:49:54.532Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "Fb57nuMVCzc",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCQpD-UhHdhFL1DTJxhJpuyA",
-      "channelName": "Silveryshore Ch.",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "male",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "【3rd Anniversary】kedip dikit tiba-tiba 3 tahun",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCQpD-UhHdhFL1DTJxhJpuyA",
-          "name": "Silveryshore Ch.",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-08T19:28:14.282Z",
-      "updatedAt": "2026-12-08T19:28:14.282Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:53:11.818Z",
+  "generatedAt": "2026-12-09T04:44:26.014Z",
   "items": [
     {
       "id": "q_-fkpWvbps",
@@ -96,6 +96,153 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "_IKHNDmGGsw",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC1cXezTvoCq9k1VnTOXkQ7Q",
+      "channelName": "Morgan Ozpin",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Can I Make Games with CODE::BLOCKS? | Morgan Ozpin",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-09T04:18:25.897Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-09T04:18:25.897Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UC1cXezTvoCq9k1VnTOXkQ7Q",
+          "name": "Morgan Ozpin",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-01T16:29:38.558Z",
+      "updatedAt": "2026-12-09T04:18:25.897Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316451323242",
+      "platform": "twitch",
+      "url": "https://twitch.tv/angelbear__",
+      "type": "live",
+      "channelId": "UCdeGs3hjN28TxZpUEtvNpGA",
+      "channelName": "Angelbear",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Pull Exe soon #NTE #NTECreator",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_angelbear__-640x360.jpg",
+      "publishedAt": "2026-12-09T03:47:59Z",
+      "scheduledStart": "2026-12-09T03:47:59Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCdeGs3hjN28TxZpUEtvNpGA",
+          "name": "Angelbear",
+          "kind": "virtual",
+          "region": "sea"
+        },
+        {
+          "channelId": null,
+          "name": "e soon #NTE #NTECreator",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T04:18:20.212Z",
+      "updatedAt": "2026-12-09T04:18:20.212Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316400730600",
+      "platform": "twitch",
+      "url": "https://twitch.tv/chaoplathong",
+      "type": "live",
+      "channelId": "UCxfx5BudsoFOV-TLl0RdFNw",
+      "channelName": "ChaoPlaThong",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【 art 】ไม่รู้จะได้เล่นเกมไหมนะ | !dis !cms",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chaoplathong-640x360.jpg",
+      "publishedAt": "2026-12-09T03:04:48Z",
+      "scheduledStart": "2026-12-09T03:04:48Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCxfx5BudsoFOV-TLl0RdFNw",
+          "name": "ChaoPlaThong",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 31,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T04:18:39.799Z",
+      "updatedAt": "2026-12-09T04:18:39.799Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "FdRbKDmdbEU",
       "platform": "youtube",
       "type": "live",
@@ -163,9 +310,9 @@
       "publishedAt": "2026-12-08T16:13:59Z",
       "scheduledStart": "2026-12-08T16:13:59Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-09T04:19:00.599Z",
+      "duration": 43501,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -185,7 +332,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T19:28:12.731Z",
-      "updatedAt": "2026-12-08T19:28:12.731Z",
+      "updatedAt": "2026-12-09T04:19:00.599Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3651,11 +3798,11 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "_IKHNDmGGsw",
+      "id": "fk_0WHmyeKU",
       "platform": "youtube",
       "type": "live",
-      "channelId": "UC1cXezTvoCq9k1VnTOXkQ7Q",
-      "channelName": "Morgan Ozpin",
+      "channelId": "UCm0b6rM-6um9H8ZIiljKncg",
+      "channelName": "chloridefow",
       "channelKind": "virtual",
       "region": "sea",
       "gender": "unknown",
@@ -3663,8 +3810,8 @@
         "en"
       ],
       "isAi": false,
-      "variant": "unknown",
-      "title": "Can I Make Games with CODE::BLOCKS? | Morgan Ozpin",
+      "variant": "vtuber",
+      "title": "🔴LIVE 【FREETALK &amp; CHILL】พูดคุยชิลๆ ถ้าไหวก็เล่นเกมชิลๆ (?)",
       "description": null,
       "thumbnail": null,
       "publishedAt": null,
@@ -3677,11 +3824,11 @@
       "category": "premiere",
       "songTitle": null,
       "originalArtist": null,
-      "isCollab": true,
+      "isCollab": false,
       "collaborators": [
         {
-          "channelId": "UC1cXezTvoCq9k1VnTOXkQ7Q",
-          "name": "Morgan Ozpin",
+          "channelId": "UCm0b6rM-6um9H8ZIiljKncg",
+          "name": "chloridefow",
           "kind": "virtual",
           "region": "sea"
         }
@@ -3692,8 +3839,8 @@
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
-      "addedAt": "2026-12-01T16:29:38.558Z",
-      "updatedAt": "2026-12-01T16:29:38.558Z",
+      "addedAt": "2026-12-09T04:19:00.599Z",
+      "updatedAt": "2026-12-09T04:19:00.599Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

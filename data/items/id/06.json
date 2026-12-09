@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:53:11.818Z",
+  "generatedAt": "2026-12-09T04:44:26.014Z",
   "items": [
     {
       "id": "UQ3D66snG9g",
@@ -1311,7 +1311,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
-      "updatedAt": "2026-12-08T19:28:34.378Z",
+      "updatedAt": "2026-12-09T04:18:30.756Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1500,6 +1500,53 @@
       "source": "api",
       "addedAt": "2026-12-02T14:05:18.326Z",
       "updatedAt": "2026-12-08T07:01:05.135Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "Y8vI6FGEauU",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCQucoo7Rsk6R1V5X5ImXQ-Q",
+      "channelName": "Bu Wen",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "Cozy Game Befitting This Family-Friendly Channel",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCQucoo7Rsk6R1V5X5ImXQ-Q",
+          "name": "Bu Wen",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T04:18:20.212Z",
+      "updatedAt": "2026-12-09T04:18:20.212Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

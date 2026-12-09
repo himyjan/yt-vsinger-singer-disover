@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:53:11.818Z",
+  "generatedAt": "2026-12-09T04:44:26.014Z",
   "items": [
     {
       "id": "dDiG_ixrbgY",
@@ -164,9 +164,9 @@
       "publishedAt": "2026-12-08T11:48:47Z",
       "scheduledStart": "2026-12-08T11:48:47Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-09T04:18:25.897Z",
+      "duration": 59378,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T19:28:14.282Z",
-      "updatedAt": "2026-12-08T19:28:14.282Z",
+      "updatedAt": "2026-12-09T04:18:25.897Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3743,6 +3743,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "-qY-UiTrP5g",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCDY5EITL4z76s1TOZfPVuNw",
+      "channelName": "Sekinei Ch.",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【 MHWilds 】ถือก้างปลาไปเบ่งกล้าม",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCDY5EITL4z76s1TOZfPVuNw",
+          "name": "Sekinei Ch.",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T04:19:00.599Z",
+      "updatedAt": "2026-12-09T04:19:00.599Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "C6gWs0AGsVI",
       "platform": "youtube",
       "type": "live",
@@ -3832,7 +3879,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-04T09:08:21.384Z",
-      "updatedAt": "2026-12-08T19:28:34.378Z",
+      "updatedAt": "2026-12-09T04:18:30.756Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3879,7 +3926,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T19:28:24.140Z",
-      "updatedAt": "2026-12-08T19:28:24.140Z",
+      "updatedAt": "2026-12-09T04:18:17.934Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:53:11.818Z",
+  "generatedAt": "2026-12-09T04:44:26.014Z",
   "items": [
     {
       "id": "3TxNKzCYIDU",
@@ -97,6 +97,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "lO_18y1j5Mo",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCesfzmfykN25pNuPTve3fgg",
+      "channelName": "Chelly McBunny",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "aku pulang.",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-09T04:18:25.897Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-09T04:18:25.897Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCesfzmfykN25pNuPTve3fgg",
+          "name": "Chelly McBunny",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T20:32:22.878Z",
+      "updatedAt": "2026-12-09T04:18:25.897Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316451211370",
+      "platform": "twitch",
+      "url": "https://twitch.tv/dodosama_vt",
+      "type": "live",
+      "channelId": "UCNY5h8O5KVJLjO6_iHmuXjg",
+      "channelName": "Dodosama_VT",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "| [EN / ID] ~  armor where???",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dodosama_vt-640x360.jpg",
+      "publishedAt": "2026-12-09T03:05:39Z",
+      "scheduledStart": "2026-12-09T03:05:39Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCNY5h8O5KVJLjO6_iHmuXjg",
+          "name": "Dodosama_VT",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 5,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T04:18:20.212Z",
+      "updatedAt": "2026-12-09T04:18:20.212Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316398736488",
       "platform": "twitch",
       "url": "https://twitch.tv/hejosaurus",
@@ -117,9 +211,9 @@
       "publishedAt": "2026-12-08T14:00:31Z",
       "scheduledStart": "2026-12-08T14:00:31Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-09T04:18:20.212Z",
+      "duration": 51469,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T19:28:27.263Z",
-      "updatedAt": "2026-12-08T19:28:27.263Z",
+      "updatedAt": "2026-12-09T04:18:20.212Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1274,53 +1368,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "lO_18y1j5Mo",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCesfzmfykN25pNuPTve3fgg",
-      "channelName": "Chelly McBunny",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "male",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "unknown",
-      "title": "aku pulang.",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCesfzmfykN25pNuPTve3fgg",
-          "name": "Chelly McBunny",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-07T20:32:22.878Z",
-      "updatedAt": "2026-12-08T07:00:43.025Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "VaYzI6j2NjA",
       "platform": "youtube",
       "type": "live",
@@ -1363,7 +1410,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T17:41:21.275Z",
-      "updatedAt": "2026-12-08T19:28:34.378Z",
+      "updatedAt": "2026-12-09T04:18:30.756Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

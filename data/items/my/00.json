@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:53:11.818Z",
+  "generatedAt": "2026-12-09T04:44:26.014Z",
   "items": [
+    {
+      "id": "1mQjzXl603Q",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC-NG-fE8sr_IsS4qEC1r7Zg",
+      "channelName": "Fufuno諾兒 Ch.",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "(*∩´꒳`∩*)💜",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/1mQjzXl603Q/hq720.jpg",
+      "publishedAt": "2027-12-31T04:00:58.000Z",
+      "scheduledStart": "2027-12-31T04:00:58.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-09T04:18:25.897Z",
+      "duration": -33435753,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC-NG-fE8sr_IsS4qEC1r7Zg",
+          "name": "Fufuno諾兒 Ch.",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:21.011Z",
+      "updatedAt": "2026-12-09T04:18:25.897Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316447433066",
       "platform": "twitch",
@@ -756,53 +803,6 @@
       "source": "api",
       "addedAt": "2026-10-25T09:23:34.774Z",
       "updatedAt": "2026-10-25T16:14:08.234Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "1mQjzXl603Q",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC-NG-fE8sr_IsS4qEC1r7Zg",
-      "channelName": "Fufuno諾兒 Ch.",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "unknown",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "(*∩´꒳`∩*)💜",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/1mQjzXl603Q/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-12-31T04:00:58.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC-NG-fE8sr_IsS4qEC1r7Zg",
-          "name": "Fufuno諾兒 Ch.",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:21.011Z",
-      "updatedAt": "2026-12-06T17:41:21.883Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

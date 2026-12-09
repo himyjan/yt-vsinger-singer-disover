@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:20:49.475Z",
+  "generatedAt": "2026-12-09T04:44:26.014Z",
   "items": [
     {
       "id": "nDUrgLUVYUo",
@@ -1409,6 +1409,53 @@
       "source": "api",
       "addedAt": "2026-11-01T18:53:45.800Z",
       "updatedAt": "2026-11-02T11:59:27.253Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "wE_FHlgdxMY",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCK_f9EQBHo7JN0yeC9_raPA",
+      "channelName": "Reina Ch. 皇咲レイナ",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "female",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【#金V獎  ×  #傳火馬拉松】這麼熱血的時刻當然要唱熱血的歌曲!!【皇咲レイナ | HKVtuber】",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCK_f9EQBHo7JN0yeC9_raPA",
+          "name": "Reina Ch. 皇咲レイナ",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T04:19:14.542Z",
+      "updatedAt": "2026-12-09T04:19:14.542Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:56:37.471Z",
+  "generatedAt": "2026-12-09T04:44:26.014Z",
   "items": [
     {
       "id": "l0FrZeZCe0k",
@@ -234,6 +234,59 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
       "updatedAt": "2026-12-07T20:32:31.878Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316401043048",
+      "platform": "twitch",
+      "url": "https://twitch.tv/inerchiavtuber",
+      "type": "live",
+      "channelId": "UCdbHkKYIghwYkiJeDLJCpyA",
+      "channelName": "Inerchia",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🐺 karaoke experiment [EN/ID] ✦ Werewolf VTuber !socials !discord ✦ First: @Nithera_Rose",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_inerchiavtuber-640x360.jpg",
+      "publishedAt": "2026-12-09T04:31:50Z",
+      "scheduledStart": "2026-12-09T04:31:50Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCdbHkKYIghwYkiJeDLJCpyA",
+          "name": "Inerchia",
+          "kind": "virtual",
+          "region": "id"
+        },
+        {
+          "channelId": null,
+          "name": "periment EN",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 6,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T04:18:30.756Z",
+      "updatedAt": "2026-12-09T04:18:30.756Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1277,6 +1330,53 @@
       "source": "api",
       "addedAt": "2026-10-31T10:12:53.882Z",
       "updatedAt": "2026-10-31T18:28:58.720Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "eUNTjjO-gXw",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCHM6op46fdrjs1foLKPIFUA",
+      "channelName": "Matsui Julian",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【DEADLOCK】 cobain deadlock (ajarin boleh backseat jangan!)",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCHM6op46fdrjs1foLKPIFUA",
+          "name": "Matsui Julian",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T04:18:17.934Z",
+      "updatedAt": "2026-12-09T04:18:17.934Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

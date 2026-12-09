@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:53:11.818Z",
+  "generatedAt": "2026-12-09T04:44:26.014Z",
   "items": [
     {
       "id": "vQlrWzFcfwE",
@@ -144,6 +144,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "9nknCoLWkJg",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCFBj6s8uT6nphkbV7UMVGsQ",
+      "channelName": "CHUKOLIANG ch. 【FIXIX VT】",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "อยากได้กำลังจัยเยอะๆ",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-09T04:18:25.897Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-09T04:18:25.897Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCFBj6s8uT6nphkbV7UMVGsQ",
+          "name": "CHUKOLIANG ch. 【FIXIX VT】",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-07T20:32:22.878Z",
+      "updatedAt": "2026-12-09T04:18:25.897Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316427058793",
       "platform": "twitch",
       "url": "https://twitch.tv/moonypixl",
@@ -164,9 +211,9 @@
       "publishedAt": "2026-12-08T12:59:45Z",
       "scheduledStart": "2026-12-08T12:59:45Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-09T04:18:20.212Z",
+      "duration": 55115,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T19:28:27.263Z",
-      "updatedAt": "2026-12-08T19:28:27.263Z",
+      "updatedAt": "2026-12-09T04:18:20.212Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3399,53 +3446,6 @@
       "source": "api",
       "addedAt": "2026-10-30T04:35:35.383Z",
       "updatedAt": "2026-10-31T03:16:23.228Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "9nknCoLWkJg",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCFBj6s8uT6nphkbV7UMVGsQ",
-      "channelName": "CHUKOLIANG ch. 【FIXIX VT】",
-      "channelKind": "virtual",
-      "region": "sea",
-      "gender": "unknown",
-      "languages": [
-        "en"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "อยากได้กำลังจัยเยอะๆ",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCFBj6s8uT6nphkbV7UMVGsQ",
-          "name": "CHUKOLIANG ch. 【FIXIX VT】",
-          "kind": "virtual",
-          "region": "sea"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-07T20:32:22.878Z",
-      "updatedAt": "2026-12-08T19:28:14.282Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

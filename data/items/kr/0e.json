@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:03:54.089Z",
+  "generatedAt": "2026-12-09T04:44:26.014Z",
   "items": [
     {
       "id": "3QIDwnVt1d0",
@@ -46,6 +46,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
       "updatedAt": "2026-11-28T04:54:08.843Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "320202947031",
+      "platform": "twitch",
+      "url": "https://twitch.tv/areia_vt",
+      "type": "live",
+      "channelId": "UCXawjAxLEfDyPFdi7RB2tkg",
+      "channelName": "Areia",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "female",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "female_singer",
+      "title": "| AREIA DIGIMON STREAM ( •̀ ω •́ )✧ |   Community Digimon Jigsaw Puzzles! | !crest",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_areia_vt-640x360.jpg",
+      "publishedAt": "2026-12-09T03:19:46Z",
+      "scheduledStart": "2026-12-09T03:19:46Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCXawjAxLEfDyPFdi7RB2tkg",
+          "name": "Areia",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 36,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T04:18:39.799Z",
+      "updatedAt": "2026-12-09T04:18:39.799Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "320201955031",
+      "platform": "twitch",
+      "url": "https://twitch.tv/aaiza_project",
+      "type": "live",
+      "channelId": "UCX9R_iPPdVoMrt2D_NOgq1g",
+      "channelName": "아이자 프로젝트",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "male",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "DROPS💦OPEN Lobby | Fashion Hunter | New Hunters Welcome | Deep Soothing Voice ✨ |  !id !event [CC]",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aaiza_project-640x360.jpg",
+      "publishedAt": "2026-12-09T02:15:35Z",
+      "scheduledStart": "2026-12-09T02:15:35Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCX9R_iPPdVoMrt2D_NOgq1g",
+          "name": "아이자 프로젝트",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 40,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T04:18:25.897Z",
+      "updatedAt": "2026-12-09T04:18:25.897Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
