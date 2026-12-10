@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:19:23.592Z",
+  "generatedAt": "2026-12-10T20:11:27.204Z",
   "items": [
     {
       "id": "eKDd4unR8Yg",
@@ -7821,6 +7821,53 @@
       "source": "api",
       "addedAt": "2026-12-09T18:47:07.663Z",
       "updatedAt": "2026-12-09T18:47:07.663Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316839332850",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC_VrCOENTdGk0czz1Sy0TWg",
+      "channelName": "土司喵 Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【土司喵】想要真正的冬天|| Day414 @toast_meow !加班 !運動轉盤 !骰子",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_VrCOENTdGk0czz1Sy0TWg",
+          "name": "土司喵 Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 16,
+      "source": "api",
+      "addedAt": "2026-12-10T20:11:27.204Z",
+      "updatedAt": "2026-12-10T20:11:27.204Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
