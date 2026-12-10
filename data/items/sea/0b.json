@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:47:07.663Z",
+  "generatedAt": "2026-12-10T08:19:23.592Z",
   "items": [
     {
       "id": "q_-fkpWvbps",
@@ -96,6 +96,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "Z1IeyMF85_c",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCrrqk8wss_fXwLp2f4jZHOQ",
+      "channelName": "Dorimu Jamii 【WANDERER】",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "female",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "[ stardew valley ] mod pokemon cùng@HảiQuỳtheMagicalGirl @mystr.vtuber @KuroyamiRyu",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-10T07:51:39.095Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-10T07:51:39.095Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCrrqk8wss_fXwLp2f4jZHOQ",
+          "name": "Dorimu Jamii 【WANDERER】",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:18.326Z",
+      "updatedAt": "2026-12-10T07:51:39.095Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316431371113",
       "platform": "twitch",
       "url": "https://twitch.tv/akarin_vtuber",
@@ -116,9 +163,9 @@
       "publishedAt": "2026-12-09T14:36:29Z",
       "scheduledStart": "2026-12-09T14:36:29Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-10T07:51:12.386Z",
+      "duration": 62083,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -138,7 +185,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T18:17:32.867Z",
-      "updatedAt": "2026-12-09T18:17:32.867Z",
+      "updatedAt": "2026-12-10T07:51:12.386Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -163,9 +210,9 @@
       "publishedAt": "2026-12-09T12:40:46Z",
       "scheduledStart": "2026-12-09T12:40:46Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-10T07:51:53.443Z",
+      "duration": 69067,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -185,7 +232,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T18:17:29.756Z",
-      "updatedAt": "2026-12-09T18:17:29.756Z",
+      "updatedAt": "2026-12-10T07:51:53.443Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3892,6 +3939,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "5MiFh3KphnM",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCfSvuVrYSKM3RgdEjl7iVxQ",
+      "channelName": "Wornlity「 PRD 」",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "::ชิล:: เมืองพึ่งเปิด ต้องเกิดแล้วป่ะ",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCfSvuVrYSKM3RgdEjl7iVxQ",
+          "name": "Wornlity「 PRD 」",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-10T07:51:53.443Z",
+      "updatedAt": "2026-12-10T07:51:53.443Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "fk_0WHmyeKU",
       "platform": "youtube",
       "type": "live",
@@ -3935,53 +4029,6 @@
       "source": "api",
       "addedAt": "2026-12-09T04:19:00.599Z",
       "updatedAt": "2026-12-09T04:19:00.599Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "Z1IeyMF85_c",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCrrqk8wss_fXwLp2f4jZHOQ",
-      "channelName": "Dorimu Jamii 【WANDERER】",
-      "channelKind": "virtual",
-      "region": "sea",
-      "gender": "female",
-      "languages": [
-        "en"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "[ stardew valley ] mod pokemon cùng@HảiQuỳtheMagicalGirl @mystr.vtuber @KuroyamiRyu",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCrrqk8wss_fXwLp2f4jZHOQ",
-          "name": "Dorimu Jamii 【WANDERER】",
-          "kind": "virtual",
-          "region": "sea"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-02T14:05:18.326Z",
-      "updatedAt": "2026-12-02T14:05:18.326Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

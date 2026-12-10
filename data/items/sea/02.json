@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:47:07.663Z",
+  "generatedAt": "2026-12-10T08:19:23.592Z",
   "items": [
     {
       "id": "tWdfSobAXFQ",
@@ -144,6 +144,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "khEsj8X6fEQ",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCS2xtM_DkvYKVxBEQxIf2-g",
+      "channelName": "MuMind Ch.",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "『 big walk 』[3] หลงลืมหรือหลงทาง",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-10T07:51:53.443Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-10T07:51:53.443Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCS2xtM_DkvYKVxBEQxIf2-g",
+          "name": "MuMind Ch.",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:29.756Z",
+      "updatedAt": "2026-12-10T07:51:53.443Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316456186090",
+      "platform": "twitch",
+      "url": "https://twitch.tv/daddymikegaming",
+      "type": "live",
+      "channelId": "UC_-1j1R-_f2eDuLpj8FDXWw",
+      "channelName": "TotoyM Gaming TV",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[🔴Live Off Cam/Cam] Back to Wild Hunt😏! 🎮",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_daddymikegaming-640x360.jpg",
+      "publishedAt": "2026-12-10T07:33:59Z",
+      "scheduledStart": "2026-12-10T07:33:59Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC_-1j1R-_f2eDuLpj8FDXWw",
+          "name": "TotoyM Gaming TV",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 3,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-10T07:51:37.117Z",
+      "updatedAt": "2026-12-10T07:51:37.117Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316402551912",
       "platform": "twitch",
       "url": "https://twitch.tv/princesebastianbright",
@@ -164,9 +258,9 @@
       "publishedAt": "2026-12-09T12:09:29Z",
       "scheduledStart": "2026-12-09T12:09:29Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-10T07:51:53.443Z",
+      "duration": 70944,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T18:17:29.756Z",
-      "updatedAt": "2026-12-09T18:17:29.756Z",
+      "updatedAt": "2026-12-10T07:51:53.443Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4063,53 +4157,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "khEsj8X6fEQ",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCS2xtM_DkvYKVxBEQxIf2-g",
-      "channelName": "MuMind Ch.",
-      "channelKind": "virtual",
-      "region": "sea",
-      "gender": "unknown",
-      "languages": [
-        "en"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "『 big walk 』[3] หลงลืมหรือหลงทาง",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCS2xtM_DkvYKVxBEQxIf2-g",
-          "name": "MuMind Ch.",
-          "kind": "virtual",
-          "region": "sea"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-09T18:17:29.756Z",
-      "updatedAt": "2026-12-09T18:17:29.756Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "LW1at17AY-Q",
       "platform": "youtube",
       "type": "live",
@@ -4152,7 +4199,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-01T00:16:25.854Z",
-      "updatedAt": "2026-12-09T18:17:24.976Z",
+      "updatedAt": "2026-12-10T07:51:15.053Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

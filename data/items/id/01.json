@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:42:40.759Z",
+  "generatedAt": "2026-12-10T08:19:23.592Z",
   "items": [
     {
       "id": "o9ofLtRN4FU",
@@ -1645,7 +1645,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.283Z",
-      "updatedAt": "2026-12-09T18:17:44.286Z",
+      "updatedAt": "2026-12-10T07:52:09.829Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1693,6 +1693,53 @@
       "source": "api",
       "addedAt": "2026-12-04T18:17:23.382Z",
       "updatedAt": "2026-12-08T07:00:44.588Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "xTawFgo6loM",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCEVXJjgsBKjP8PS21mCDvQg",
+      "channelName": "Yuko27",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【SILVER PALACE】GAME YANG KU TUNGGU-TUNGGU!!!!",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCEVXJjgsBKjP8PS21mCDvQg",
+          "name": "Yuko27",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-10T07:51:53.443Z",
+      "updatedAt": "2026-12-10T07:51:53.443Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:47:07.663Z",
+  "generatedAt": "2026-12-10T08:19:23.592Z",
   "items": [
     {
       "id": "GQXY3pEIiBM",
@@ -1836,6 +1836,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "315794785520",
+      "platform": "twitch",
+      "url": "https://twitch.tv/q20781",
+      "type": "live",
+      "channelId": "UCN6BUpbIMvS1bvk1MKx2XFQ",
+      "channelName": "阿宏遊戲實況 hong's Game Channel",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "【 進擊的巨人３ 】 Attack on Titan 3  A.O.T. 3 vtuber 台v 台灣vtuber 【 2026/12/10 】",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_q20781-640x360.jpg",
+      "publishedAt": "2026-12-10T02:36:09Z",
+      "scheduledStart": "2026-12-10T02:36:09Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCN6BUpbIMvS1bvk1MKx2XFQ",
+          "name": "阿宏遊戲實況 hong's Game Channel",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 5,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-10T07:51:53.443Z",
+      "updatedAt": "2026-12-10T07:51:53.443Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "b5PdtGWFagY",
       "platform": "youtube",
       "type": "live",
@@ -1950,9 +1997,9 @@
       "publishedAt": "2026-12-09T17:25:39Z",
       "scheduledStart": "2026-12-09T17:25:39Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-10T07:51:22.317Z",
+      "duration": 51943,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -1972,7 +2019,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T18:17:40.624Z",
-      "updatedAt": "2026-12-09T18:17:40.624Z",
+      "updatedAt": "2026-12-10T07:51:22.317Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1997,9 +2044,9 @@
       "publishedAt": "2026-12-09T15:19:21Z",
       "scheduledStart": "2026-12-09T15:19:21Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-10T07:51:21.776Z",
+      "duration": 59520,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -2019,7 +2066,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T18:17:30.822Z",
-      "updatedAt": "2026-12-09T18:17:30.822Z",
+      "updatedAt": "2026-12-10T07:51:21.776Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -7695,6 +7742,53 @@
       "source": "api",
       "addedAt": "2026-12-06T17:41:18.840Z",
       "updatedAt": "2026-12-06T17:41:18.840Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "ZuyWNQkZJts",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCAVh0Elx_7eImXZ2pBMhz6A",
+      "channelName": "Haruya ch. 哈魯雅はるや",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【寶可夢 紫｜岩石屬性限定 #3】今天要打天星隊惡屬性基地跟深缽道館！有鋼有草，發瘋啦！【哈魯雅Haruya】 #降落歡迎 #初見歡迎",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCAVh0Elx_7eImXZ2pBMhz6A",
+          "name": "Haruya ch. 哈魯雅はるや",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-10T07:52:09.829Z",
+      "updatedAt": "2026-12-10T07:52:09.829Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

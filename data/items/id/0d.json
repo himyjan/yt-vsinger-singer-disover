@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:42:40.759Z",
+  "generatedAt": "2026-12-10T08:19:23.592Z",
   "items": [
     {
       "id": "Yj5-0M7ifn4",
@@ -187,6 +187,100 @@
       "source": "api",
       "addedAt": "2026-10-28T05:38:36.215Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "ocUUCNG6L9M",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCSOz2_4TyoXJuTGQKzC54wA",
+      "channelName": "Noctus Lane",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Noctus Lane Live Stream",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-10T07:51:39.095Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-10T07:51:39.095Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCSOz2_4TyoXJuTGQKzC54wA",
+          "name": "Noctus Lane",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T04:18:39.799Z",
+      "updatedAt": "2026-12-10T07:51:39.095Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316405131880",
+      "platform": "twitch",
+      "url": "https://twitch.tv/hisetaphinia",
+      "type": "live",
+      "channelId": "UCN84ypKX4Sf2JGoV6rnjiuA",
+      "channelName": "Phinia ch.",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Pabrik Pabrik Pabrik",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hisetaphinia-640x360.jpg",
+      "publishedAt": "2026-12-10T03:59:40Z",
+      "scheduledStart": "2026-12-10T03:59:40Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCN84ypKX4Sf2JGoV6rnjiuA",
+          "name": "Phinia ch.",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 5,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-10T07:51:12.386Z",
+      "updatedAt": "2026-12-10T07:51:12.386Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1271,53 +1365,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
       "updatedAt": "2026-12-08T19:28:23.979Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "ocUUCNG6L9M",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCSOz2_4TyoXJuTGQKzC54wA",
-      "channelName": "Noctus Lane",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "male",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "Noctus Lane Live Stream",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCSOz2_4TyoXJuTGQKzC54wA",
-          "name": "Noctus Lane",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-09T04:18:39.799Z",
-      "updatedAt": "2026-12-09T18:17:29.622Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

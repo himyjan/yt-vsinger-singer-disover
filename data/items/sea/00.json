@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:42:40.759Z",
+  "generatedAt": "2026-12-10T08:19:23.592Z",
   "items": [
     {
       "id": "J2mKuieTglU",
@@ -332,6 +332,153 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316406072424",
+      "platform": "twitch",
+      "url": "https://twitch.tv/shirogane_ryou",
+      "type": "live",
+      "channelId": "UC8gaMv4HL_esOBQ0FMPpvBg",
+      "channelName": "Shirogane Ryou",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Dungeons, royal arms, side quest & Bounty",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shirogane_ryou-640x360.jpg",
+      "publishedAt": "2026-12-10T08:14:46Z",
+      "scheduledStart": "2026-12-10T08:14:46Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC8gaMv4HL_esOBQ0FMPpvBg",
+          "name": "Shirogane Ryou",
+          "kind": "virtual",
+          "region": "sea"
+        },
+        {
+          "channelId": null,
+          "name": "Bounty",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 0,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-10T07:51:37.117Z",
+      "updatedAt": "2026-12-10T07:51:37.117Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316456271338",
+      "platform": "twitch",
+      "url": "https://twitch.tv/minimalaifu",
+      "type": "live",
+      "channelId": "UCPoGMfBMFhz1gQcXx_ocKSA",
+      "channelName": "MinimaLaifu",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Choose Wisely Demos~!! Thank you @DiorTh for debloating my pc ^-^",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_minimalaifu-640x360.jpg",
+      "publishedAt": "2026-12-10T08:01:02Z",
+      "scheduledStart": "2026-12-10T08:01:02Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCPoGMfBMFhz1gQcXx_ocKSA",
+          "name": "MinimaLaifu",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 18,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-10T07:51:21.776Z",
+      "updatedAt": "2026-12-10T07:51:21.776Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "Q8ziM0dtsJM",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCBQi4hldyh7jrIU07hL_EbQ",
+      "channelName": "MaewBaew",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "[🔴Live] น้องนุ้ยนิหนอยน้อยนะ | MaewBaew Vtuber |",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-10T07:51:22.317Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-10T07:51:22.317Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCBQi4hldyh7jrIU07hL_EbQ",
+          "name": "MaewBaew",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:40.624Z",
+      "updatedAt": "2026-12-10T07:51:22.317Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316453557482",
       "platform": "twitch",
       "url": "https://twitch.tv/angelbear__",
@@ -352,9 +499,9 @@
       "publishedAt": "2026-12-09T13:48:01Z",
       "scheduledStart": "2026-12-09T13:48:01Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-10T07:51:21.776Z",
+      "duration": 65000,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -374,7 +521,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T18:17:30.822Z",
-      "updatedAt": "2026-12-09T18:17:30.822Z",
+      "updatedAt": "2026-12-10T07:51:21.776Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -3067,53 +3214,6 @@
       "source": "api",
       "addedAt": "2026-12-08T19:28:23.979Z",
       "updatedAt": "2026-12-08T19:28:23.979Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "Q8ziM0dtsJM",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCBQi4hldyh7jrIU07hL_EbQ",
-      "channelName": "MaewBaew",
-      "channelKind": "virtual",
-      "region": "sea",
-      "gender": "unknown",
-      "languages": [
-        "en"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "[🔴Live] น้องนุ้ยนิหนอยน้อยนะ | MaewBaew Vtuber |",
-      "description": null,
-      "thumbnail": null,
-      "publishedAt": null,
-      "scheduledStart": null,
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
-      "category": "live",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCBQi4hldyh7jrIU07hL_EbQ",
-          "name": "MaewBaew",
-          "kind": "virtual",
-          "region": "sea"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-12-09T18:17:40.624Z",
-      "updatedAt": "2026-12-09T18:17:40.624Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

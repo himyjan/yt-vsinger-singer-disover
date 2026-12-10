@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:53:11.818Z",
+  "generatedAt": "2026-12-10T08:19:23.592Z",
   "items": [
     {
       "id": "fOoSqyr8QAA",
@@ -93,6 +93,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.117Z",
       "updatedAt": "2026-12-05T09:34:33.139Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316406049256",
+      "platform": "twitch",
+      "url": "https://twitch.tv/emilymyc",
+      "type": "live",
+      "channelId": "UCiu6qVLb8CQw-rudyhKGhMA",
+      "channelName": "Emilymyc",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "[EN/中文/粤语] thursday genshin, mats/arti grind a little and some other things~ :D !social !artcom !schedule !kofi",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emilymyc-640x360.jpg",
+      "publishedAt": "2026-12-10T08:09:27Z",
+      "scheduledStart": "2026-12-10T08:09:27Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCiu6qVLb8CQw-rudyhKGhMA",
+          "name": "Emilymyc",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 2,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-10T07:51:22.317Z",
+      "updatedAt": "2026-12-10T07:51:22.317Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:42:40.759Z",
+  "generatedAt": "2026-12-10T08:19:23.592Z",
   "items": [
     {
       "id": "3TxNKzCYIDU",
@@ -117,9 +117,9 @@
       "publishedAt": "2026-12-09T18:00:52Z",
       "scheduledStart": "2026-12-09T18:00:52Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-10T07:51:22.317Z",
+      "duration": 49830,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -139,7 +139,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T18:17:40.624Z",
-      "updatedAt": "2026-12-09T18:17:40.624Z",
+      "updatedAt": "2026-12-10T07:51:22.317Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -164,9 +164,9 @@
       "publishedAt": "2026-12-09T14:28:58Z",
       "scheduledStart": "2026-12-09T14:28:58Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-10T07:51:12.386Z",
+      "duration": 62534,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +186,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T18:17:32.867Z",
-      "updatedAt": "2026-12-09T18:17:32.867Z",
+      "updatedAt": "2026-12-10T07:51:12.386Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1504,7 +1504,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T17:41:21.275Z",
-      "updatedAt": "2026-12-09T18:17:24.976Z",
+      "updatedAt": "2026-12-10T07:51:15.053Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

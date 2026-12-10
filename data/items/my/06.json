@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:42:40.759Z",
+  "generatedAt": "2026-12-10T08:19:23.592Z",
   "items": [
     {
       "id": "nSaIt2gPCYg",
@@ -140,6 +140,100 @@
       "source": "api",
       "addedAt": "2026-10-27T17:58:40.188Z",
       "updatedAt": "2026-12-02T14:05:15.366Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316405825384",
+      "platform": "twitch",
+      "url": "https://twitch.tv/yuneneko",
+      "type": "live",
+      "channelId": "UCBvmvUd1u4f4ia9foHaSDTg",
+      "channelName": "娜喵Yune",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "趕工DAY! grrrrr",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuneneko-640x360.jpg",
+      "publishedAt": "2026-12-10T07:14:31Z",
+      "scheduledStart": "2026-12-10T07:14:31Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCBvmvUd1u4f4ia9foHaSDTg",
+          "name": "娜喵Yune",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 24,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-10T07:51:22.317Z",
+      "updatedAt": "2026-12-10T07:51:22.317Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316455428586",
+      "platform": "twitch",
+      "url": "https://twitch.tv/badgeroomie",
+      "type": "live",
+      "channelId": "UCZYFuJdCJ8z3-duZwA3Wk7g",
+      "channelName": "Badgeroomie",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "Finally get to play this game",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_badgeroomie-640x360.jpg",
+      "publishedAt": "2026-12-10T03:13:01Z",
+      "scheduledStart": "2026-12-10T03:13:01Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCZYFuJdCJ8z3-duZwA3Wk7g",
+          "name": "Badgeroomie",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-10T07:51:12.386Z",
+      "updatedAt": "2026-12-10T07:51:12.386Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
