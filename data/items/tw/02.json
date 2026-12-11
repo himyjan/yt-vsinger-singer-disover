@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:35:36.498Z",
+  "generatedAt": "2026-12-11T21:23:56.383Z",
   "items": [
     {
       "id": "laSJQjHKKl0",
@@ -7648,6 +7648,53 @@
       "source": "api",
       "addedAt": "2026-11-28T13:35:20.012Z",
       "updatedAt": "2026-11-28T13:35:20.012Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316462619498",
+      "platform": "twitch",
+      "type": "live",
+      "channelId": "UC177ZmZ6JQcpZvgqMexw-wQ",
+      "channelName": "夜凕 Small yae Ch.",
+      "channelKind": "virtual",
+      "region": "tw",
+      "gender": "unknown",
+      "languages": [
+        "zh-Hant"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "🔴【Vtuber-夜凕Small Yae Ch】(台灣vtuber) @yt_smallyae 有問題歡迎問~協戰需要幫忙可以++要一起偷蛋也可以++代代我這小萌新",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC177ZmZ6JQcpZvgqMexw-wQ",
+          "name": "夜凕 Small yae Ch.",
+          "kind": "virtual",
+          "region": "tw"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": 7,
+      "source": "api",
+      "addedAt": "2026-12-11T21:23:56.383Z",
+      "updatedAt": "2026-12-11T21:23:56.383Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
