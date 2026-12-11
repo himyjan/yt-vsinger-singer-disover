@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:19:23.592Z",
+  "generatedAt": "2026-12-11T01:35:36.498Z",
   "items": [
     {
       "id": "_FRpoKpDam0",
@@ -140,6 +140,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.567Z",
       "updatedAt": "2026-11-29T02:51:22.863Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "qb0q-Ru4sos",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCi0U_2yAbl7kh3DUsj02xpw",
+      "channelName": "BuBu Ch. @HKVTUBER",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【BUBU】11月置頂時間表💛",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/qb0q-Ru4sos/hq720.jpg",
+      "publishedAt": "2026-12-31T15:45:00.000Z",
+      "scheduledStart": "2026-12-31T15:45:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-11T01:09:24.812Z",
+      "duration": -1780536,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCi0U_2yAbl7kh3DUsj02xpw",
+          "name": "BuBu Ch. @HKVTUBER",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:23.567Z",
+      "updatedAt": "2026-12-11T01:09:24.812Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1167,53 +1214,6 @@
       "source": "api",
       "addedAt": "2026-10-28T05:38:36.215Z",
       "updatedAt": "2026-10-30T07:01:41.522Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "qb0q-Ru4sos",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCi0U_2yAbl7kh3DUsj02xpw",
-      "channelName": "BuBu Ch. @HKVTUBER",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【BUBU】11月置頂時間表💛",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/qb0q-Ru4sos/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2026-12-31T15:45:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCi0U_2yAbl7kh3DUsj02xpw",
-          "name": "BuBu Ch. @HKVTUBER",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:23.567Z",
-      "updatedAt": "2026-12-05T09:34:40.825Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

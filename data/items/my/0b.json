@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:19:23.592Z",
+  "generatedAt": "2026-12-11T01:35:36.498Z",
   "items": [
+    {
+      "id": "_j7R0VjJ-ps",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCUICxta9tJT5W3bdecTugWg",
+      "channelName": "名無しナナ 娜娜希",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "時間表 - 最近都突發直播~",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/_j7R0VjJ-ps/hq720.jpg",
+      "publishedAt": "2027-07-16T23:17:00.000Z",
+      "scheduledStart": "2027-07-16T23:17:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-11T01:09:24.812Z",
+      "duration": -18828456,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": "時間表",
+      "originalArtist": "最近都突發直播~",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCUICxta9tJT5W3bdecTugWg",
+          "name": "名無しナナ 娜娜希",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:27.340Z",
+      "updatedAt": "2026-12-11T01:09:24.812Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "4CEtEg--bKI",
       "platform": "youtube",
@@ -892,53 +939,6 @@
       "source": "api",
       "addedAt": "2026-11-02T11:59:25.595Z",
       "updatedAt": "2026-11-26T23:49:29.115Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "_j7R0VjJ-ps",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCUICxta9tJT5W3bdecTugWg",
-      "channelName": "名無しナナ 娜娜希",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "unknown",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "時間表 - 最近都突發直播~",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/_j7R0VjJ-ps/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-07-16T23:17:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": "時間表",
-      "originalArtist": "最近都突發直播~",
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCUICxta9tJT5W3bdecTugWg",
-          "name": "名無しナナ 娜娜希",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-10T07:52:09.829Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

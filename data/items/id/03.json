@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:42:40.759Z",
+  "generatedAt": "2026-12-11T01:35:36.498Z",
   "items": [
     {
       "id": "l0FrZeZCe0k",
@@ -234,6 +234,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.180Z",
       "updatedAt": "2026-12-07T20:32:31.878Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316459005162",
+      "platform": "twitch",
+      "url": "https://twitch.tv/dodosama_vt",
+      "type": "live",
+      "channelId": "UCNY5h8O5KVJLjO6_iHmuXjg",
+      "channelName": "Dodosama_VT",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "| [EN / ID] ~  game award reaction",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dodosama_vt-640x360.jpg",
+      "publishedAt": "2026-12-10T23:28:36Z",
+      "scheduledStart": "2026-12-10T23:28:36Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCNY5h8O5KVJLjO6_iHmuXjg",
+          "name": "Dodosama_VT",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 2,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:52.353Z",
+      "updatedAt": "2026-12-11T01:09:52.353Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316409028072",
+      "platform": "twitch",
+      "url": "https://twitch.tv/bryantbry",
+      "type": "live",
+      "channelId": "UCOwVDxq9IcUreK_V_dtZMew",
+      "channelName": "bryantbry",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Quarrelling About Games!",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bryantbry-640x360.jpg",
+      "publishedAt": "2026-12-10T23:03:27Z",
+      "scheduledStart": "2026-12-10T23:03:27Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCOwVDxq9IcUreK_V_dtZMew",
+          "name": "bryantbry",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 28,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:22.152Z",
+      "updatedAt": "2026-12-11T01:09:22.152Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

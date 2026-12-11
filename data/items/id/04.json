@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:19:23.592Z",
+  "generatedAt": "2026-12-11T01:35:36.498Z",
   "items": [
+    {
+      "id": "1fiEgV0zY28",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCzBEjqRvkBGTh8SZNtYHLwg",
+      "channelName": "Klein Edward",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "Schedule Stream  13 - 19 April 2026",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/1fiEgV0zY28/hq720.jpg",
+      "publishedAt": "2028-01-31T12:50:00.000Z",
+      "scheduledStart": "2028-01-31T12:50:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-11T01:09:24.812Z",
+      "duration": -35984436,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": "Schedule Stream 13",
+      "originalArtist": "19 April 2026",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCzBEjqRvkBGTh8SZNtYHLwg",
+          "name": "Klein Edward",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:27.340Z",
+      "updatedAt": "2026-12-11T01:09:24.812Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "mSsBjeEXJsc",
       "platform": "youtube",
@@ -234,6 +281,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
       "updatedAt": "2026-12-05T09:34:33.139Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316459114346",
+      "platform": "twitch",
+      "url": "https://twitch.tv/sorrowakoji",
+      "type": "live",
+      "channelId": "UCEPPba6ZFNs__r2otya4JLQ",
+      "channelName": "Sorrow Akoji",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "The Game Awards 2026, May the best games win",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sorrowakoji-640x360.jpg",
+      "publishedAt": "2026-12-11T00:15:17Z",
+      "scheduledStart": "2026-12-11T00:15:17Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCEPPba6ZFNs__r2otya4JLQ",
+          "name": "Sorrow Akoji",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 8,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:29.237Z",
+      "updatedAt": "2026-12-11T01:09:29.237Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1364,53 +1458,6 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "1fiEgV0zY28",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCzBEjqRvkBGTh8SZNtYHLwg",
-      "channelName": "Klein Edward",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "unknown",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "Schedule Stream  13 - 19 April 2026",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/1fiEgV0zY28/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2028-01-31T12:50:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": "Schedule Stream 13",
-      "originalArtist": "19 April 2026",
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCzBEjqRvkBGTh8SZNtYHLwg",
-          "name": "Klein Edward",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-10T07:52:09.829Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
       "id": "1hsF2UOlMeM",
       "platform": "youtube",
       "type": "live",
@@ -1453,7 +1500,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-01T16:29:39.236Z",
-      "updatedAt": "2026-12-10T07:51:37.117Z",
+      "updatedAt": "2026-12-11T01:09:34.822Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1594,7 +1641,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-09T04:18:20.212Z",
-      "updatedAt": "2026-12-10T07:51:21.776Z",
+      "updatedAt": "2026-12-11T01:09:52.353Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

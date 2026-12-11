@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:19:23.592Z",
+  "generatedAt": "2026-12-11T01:35:36.498Z",
   "items": [
     {
       "id": "nSaIt2gPCYg",
@@ -144,6 +144,53 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "B9OjGgkPO_8",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCNzyo1nLyO3Dmwwgbu-ucSw",
+      "channelName": "神無月米哈魯 Kannazuki Miharu",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "一起來米哈魯米哈魯！每周 #史萊姆出沒記錄 行程表預覽！",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/B9OjGgkPO_8/hq720.jpg",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "scheduledStart": "2026-12-25T12:00:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-11T01:09:24.812Z",
+      "duration": -1248636,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCNzyo1nLyO3Dmwwgbu-ucSw",
+          "name": "神無月米哈魯 Kannazuki Miharu",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:16.423Z",
+      "updatedAt": "2026-12-11T01:09:24.812Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316405825384",
       "platform": "twitch",
       "url": "https://twitch.tv/yuneneko",
@@ -164,9 +211,9 @@
       "publishedAt": "2026-12-10T07:14:31Z",
       "scheduledStart": "2026-12-10T07:14:31Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-11T01:09:51.226Z",
+      "duration": 64520,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +233,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-10T07:51:22.317Z",
-      "updatedAt": "2026-12-10T07:51:22.317Z",
+      "updatedAt": "2026-12-11T01:09:51.226Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -211,9 +258,9 @@
       "publishedAt": "2026-12-10T03:13:01Z",
       "scheduledStart": "2026-12-10T03:13:01Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-11T01:09:47.030Z",
+      "duration": 79006,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -233,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-10T07:51:12.386Z",
-      "updatedAt": "2026-12-10T07:51:12.386Z",
+      "updatedAt": "2026-12-11T01:09:47.030Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1507,53 +1554,6 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:17.489Z",
       "updatedAt": "2026-10-31T10:13:03.706Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "B9OjGgkPO_8",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCNzyo1nLyO3Dmwwgbu-ucSw",
-      "channelName": "神無月米哈魯 Kannazuki Miharu",
-      "channelKind": "virtual",
-      "region": "my",
-      "gender": "female",
-      "languages": [
-        "ms"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "一起來米哈魯米哈魯！每周 #史萊姆出沒記錄 行程表預覽！",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/B9OjGgkPO_8/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2026-12-25T12:00:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCNzyo1nLyO3Dmwwgbu-ucSw",
-          "name": "神無月米哈魯 Kannazuki Miharu",
-          "kind": "virtual",
-          "region": "my"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:16.423Z",
-      "updatedAt": "2026-12-09T18:17:44.286Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

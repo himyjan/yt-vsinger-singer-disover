@@ -1,7 +1,107 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:19:23.592Z",
+  "generatedAt": "2026-12-11T01:35:36.498Z",
   "items": [
+    {
+      "id": "TK6LWBzmB_g",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCck5C_M8YNglav2yIut_AVg",
+      "channelName": "Chiya Maawiya Ch.【AISATSET ID】",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "DONOGOALS 2026",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/TK6LWBzmB_g/hq720.jpg",
+      "publishedAt": "2028-04-01T10:15:00.000Z",
+      "scheduledStart": "2028-04-01T10:15:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-11T01:09:24.812Z",
+      "duration": -41245536,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCck5C_M8YNglav2yIut_AVg",
+          "name": "Chiya Maawiya Ch.【AISATSET ID】",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:27.340Z",
+      "updatedAt": "2026-12-11T01:09:24.812Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316437229033",
+      "platform": "twitch",
+      "url": "https://twitch.tv/raddtrap",
+      "type": "live",
+      "channelId": "UCnwavubhNGv15HlChfaZ2jA",
+      "channelName": "raddtrap",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "unknown",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "THE GAME AWARDS w/ Chat | TGA, Yap & Gaming || !yt !socials !MomCrowdfund",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raddtrap-640x360.jpg",
+      "publishedAt": "2026-12-11T00:38:58Z",
+      "scheduledStart": "2026-12-11T00:38:58Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": true,
+      "collaborators": [
+        {
+          "channelId": "UCnwavubhNGv15HlChfaZ2jA",
+          "name": "raddtrap",
+          "kind": "virtual",
+          "region": "id"
+        },
+        {
+          "channelId": null,
+          "name": "Gaming",
+          "kind": "unknown",
+          "region": "unknown"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 17,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:47.030Z",
+      "updatedAt": "2026-12-11T01:09:47.030Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "Ad2uhSqo9vM",
       "platform": "youtube",
@@ -186,7 +286,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-05T09:34:30.281Z",
-      "updatedAt": "2026-12-10T07:51:12.386Z",
+      "updatedAt": "2026-12-11T01:09:47.030Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1359,7 +1459,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-08T07:01:08.388Z",
-      "updatedAt": "2026-12-10T07:51:22.317Z",
+      "updatedAt": "2026-12-11T01:09:51.226Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1500,54 +1600,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.173Z",
-      "updatedAt": "2026-11-28T13:55:12.316Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "TK6LWBzmB_g",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCck5C_M8YNglav2yIut_AVg",
-      "channelName": "Chiya Maawiya Ch.【AISATSET ID】",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "female",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "female_vtuber",
-      "title": "DONOGOALS 2026",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/TK6LWBzmB_g/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2028-04-01T10:15:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCck5C_M8YNglav2yIut_AVg",
-          "name": "Chiya Maawiya Ch.【AISATSET ID】",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-07T06:43:21.532Z",
+      "updatedAt": "2026-12-11T01:09:24.812Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

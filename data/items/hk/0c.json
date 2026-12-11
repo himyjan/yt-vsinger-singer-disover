@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:44:26.014Z",
+  "generatedAt": "2026-12-11T01:35:36.498Z",
   "items": [
     {
       "id": "fBmKQilFYt4",
@@ -281,6 +281,100 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:22.912Z",
       "updatedAt": "2026-11-29T19:58:51.308Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "L8DGhOb-1bo",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC37eB-5OR5VXAxrSl8Ogyng",
+      "channelName": "銀潮的繪畫頻道",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【着ぐるみLIVE】銀潮第一次變公仔同大家見面！仲有RG野！ #hkvtuber #kigurumi #着ぐるみ",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-11T01:09:29.237Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-11T01:09:29.237Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC37eB-5OR5VXAxrSl8Ogyng",
+          "name": "銀潮的繪畫頻道",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-04T09:08:21.384Z",
+      "updatedAt": "2026-12-11T01:09:29.237Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "322815428187",
+      "platform": "twitch",
+      "url": "https://twitch.tv/obakepam",
+      "type": "live",
+      "channelId": "UCZIFph1bYyGxmFkkNNLAKdA",
+      "channelName": "Obake PAM Ch.",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "female",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "GAME AWARDS COPE  !commands",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_obakepam-640x360.jpg",
+      "publishedAt": "2026-12-10T23:40:48Z",
+      "scheduledStart": "2026-12-10T23:40:48Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCZIFph1bYyGxmFkkNNLAKdA",
+          "name": "Obake PAM Ch.",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 23,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:29.237Z",
+      "updatedAt": "2026-12-11T01:09:29.237Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -988,11 +1082,11 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "L8DGhOb-1bo",
+      "id": "SPLgX5rrNUI",
       "platform": "youtube",
       "type": "live",
-      "channelId": "UC37eB-5OR5VXAxrSl8Ogyng",
-      "channelName": "銀潮的繪畫頻道",
+      "channelId": "UCIk3YNDW4YlORFcAeRAJiuw",
+      "channelName": "神崎紫苑Shion Ch.🐱🤍",
       "channelKind": "virtual",
       "region": "hk",
       "gender": "unknown",
@@ -1001,7 +1095,7 @@
       ],
       "isAi": false,
       "variant": "vtuber",
-      "title": "【着ぐるみLIVE】銀潮第一次變公仔同大家見面！仲有RG野！ #hkvtuber #kigurumi #着ぐるみ",
+      "title": "【神運】早安！陪我一起聊天吃早餐🥞無人聲雜談🙊",
       "description": null,
       "thumbnail": null,
       "publishedAt": null,
@@ -1010,15 +1104,15 @@
       "isMember": null,
       "actualEnd": null,
       "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
+      "status": "live",
+      "category": "live",
       "songTitle": null,
       "originalArtist": null,
       "isCollab": false,
       "collaborators": [
         {
-          "channelId": "UC37eB-5OR5VXAxrSl8Ogyng",
-          "name": "銀潮的繪畫頻道",
+          "channelId": "UCIk3YNDW4YlORFcAeRAJiuw",
+          "name": "神崎紫苑Shion Ch.🐱🤍",
           "kind": "virtual",
           "region": "hk"
         }
@@ -1029,8 +1123,8 @@
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
-      "addedAt": "2026-12-04T09:08:21.384Z",
-      "updatedAt": "2026-12-04T09:08:21.384Z",
+      "addedAt": "2026-12-11T01:09:34.822Z",
+      "updatedAt": "2026-12-11T01:09:34.822Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

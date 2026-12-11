@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:19:23.592Z",
+  "generatedAt": "2026-12-11T01:35:36.498Z",
   "items": [
     {
       "id": "f4voFGlbDKA",
@@ -258,9 +258,9 @@
       "publishedAt": "2026-12-10T07:54:04Z",
       "scheduledStart": "2026-12-10T07:54:04Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-11T01:09:52.353Z",
+      "duration": 62148,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -280,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-10T07:51:21.776Z",
-      "updatedAt": "2026-12-10T07:51:21.776Z",
+      "updatedAt": "2026-12-11T01:09:52.353Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1477,6 +1477,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.456Z",
       "updatedAt": "2026-12-04T18:17:23.382Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "DjbI0hx07yo",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCl9MqvfYpupmvcnAa4H6fYQ",
+      "channelName": "Kawasemi Rutha",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "Settlekan Assigned &amp; Optional Quest",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": null,
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "upcoming",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCl9MqvfYpupmvcnAa4H6fYQ",
+          "name": "Kawasemi Rutha",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:22.152Z",
+      "updatedAt": "2026-12-11T01:09:22.152Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:19:23.592Z",
+  "generatedAt": "2026-12-11T01:35:36.498Z",
   "items": [
     {
       "id": "0luc0JQ8QBY",
@@ -379,6 +379,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "9b4VWUUgd7I",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC2ARBFXBM6_GIKJ66zd14Cg",
+      "channelName": "LaroTayoGaming 🎮",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "The Game Awards 2026 Official Co-Stream Watch Party!",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-11T01:09:34.822Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-11T01:09:34.822Z",
+      "duration": 0,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC2ARBFXBM6_GIKJ66zd14Cg",
+          "name": "LaroTayoGaming 🎮",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-09T18:17:24.098Z",
+      "updatedAt": "2026-12-11T01:09:34.822Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316408885608",
+      "platform": "twitch",
+      "url": "https://twitch.tv/fenrirginx",
+      "type": "live",
+      "channelId": "UCmIpBSMKA_3Wgh8azz7ki9A",
+      "channelName": "Fenrir Ginx",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "EN/PH | 18+ | WATCH PARTY | Waiting for Game Awards | !lurk !carrd",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fenrirginx-640x360.jpg",
+      "publishedAt": "2026-12-10T21:54:08Z",
+      "scheduledStart": "2026-12-10T21:54:08Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCmIpBSMKA_3Wgh8azz7ki9A",
+          "name": "Fenrir Ginx",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 9,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:24.812Z",
+      "updatedAt": "2026-12-11T01:09:24.812Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "OAyJOQnsRa0",
       "platform": "youtube",
       "type": "live",
@@ -446,9 +540,9 @@
       "publishedAt": "2026-12-10T07:05:19Z",
       "scheduledStart": "2026-12-10T07:05:19Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-11T01:09:51.226Z",
+      "duration": 65072,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -468,7 +562,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-10T07:51:22.317Z",
-      "updatedAt": "2026-12-10T07:51:22.317Z",
+      "updatedAt": "2026-12-11T01:09:51.226Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -493,9 +587,9 @@
       "publishedAt": "2026-12-10T05:00:42Z",
       "scheduledStart": "2026-12-10T05:00:42Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-11T01:09:29.530Z",
+      "duration": 72527,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -515,7 +609,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-10T07:51:39.095Z",
-      "updatedAt": "2026-12-10T07:51:39.095Z",
+      "updatedAt": "2026-12-11T01:09:29.530Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4254,20 +4348,20 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "9b4VWUUgd7I",
+      "id": "fLbNTNvLS7I",
       "platform": "youtube",
       "type": "live",
-      "channelId": "UC2ARBFXBM6_GIKJ66zd14Cg",
-      "channelName": "LaroTayoGaming 🎮",
+      "channelId": "UCUH2P2QP0-0wbHJkOQbK5WQ",
+      "channelName": "Seiko Vtuber",
       "channelKind": "virtual",
       "region": "sea",
-      "gender": "male",
+      "gender": "unknown",
       "languages": [
         "en"
       ],
       "isAi": false,
-      "variant": "male_vtuber",
-      "title": "The Game Awards 2026 Official Co-Stream Watch Party!",
+      "variant": "vtuber",
+      "title": "【🔴Slap 'em UP】ตีบอสในเกม ตบ ไพ่ดีกว่า",
       "description": null,
       "thumbnail": null,
       "publishedAt": null,
@@ -4283,8 +4377,8 @@
       "isCollab": false,
       "collaborators": [
         {
-          "channelId": "UC2ARBFXBM6_GIKJ66zd14Cg",
-          "name": "LaroTayoGaming 🎮",
+          "channelId": "UCUH2P2QP0-0wbHJkOQbK5WQ",
+          "name": "Seiko Vtuber",
           "kind": "virtual",
           "region": "sea"
         }
@@ -4295,8 +4389,8 @@
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
-      "addedAt": "2026-12-09T18:17:24.098Z",
-      "updatedAt": "2026-12-10T07:51:37.117Z",
+      "addedAt": "2026-12-11T01:09:29.530Z",
+      "updatedAt": "2026-12-11T01:09:29.530Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -4343,7 +4437,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-06T23:57:21.730Z",
-      "updatedAt": "2026-12-10T07:51:15.053Z",
+      "updatedAt": "2026-12-11T01:09:29.237Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:19:23.592Z",
+  "generatedAt": "2026-12-11T01:35:36.498Z",
   "items": [
     {
       "id": "2BWIDDdNiqM",
@@ -144,6 +144,100 @@
       "lastDetailsFetchedAt": null
     },
     {
+      "id": "316436950761",
+      "platform": "twitch",
+      "url": "https://twitch.tv/cleoambr",
+      "type": "live",
+      "channelId": "UCRzn4JaZEh3iyGjedN6mWkg",
+      "channelName": "CleoAmbr",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "male",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "[ENG/FIL/CEB] jamming and chill gaming !donate !socials",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cleoambr-640x360.jpg",
+      "publishedAt": "2026-12-10T23:08:52Z",
+      "scheduledStart": "2026-12-10T23:08:52Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCRzn4JaZEh3iyGjedN6mWkg",
+          "name": "CleoAmbr",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 3,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:51.226Z",
+      "updatedAt": "2026-12-11T01:09:51.226Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316458882282",
+      "platform": "twitch",
+      "url": "https://twitch.tv/asterinoru",
+      "type": "live",
+      "channelId": "UChVGiG7IM7jVr6D5Ub3nouA",
+      "channelName": "Aster Inoru",
+      "channelKind": "virtual",
+      "region": "sea",
+      "gender": "unknown",
+      "languages": [
+        "en"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "AYA AYA AYA Quests [Mass Effect: Andromeda] || !vgen !lurk !discord",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asterinoru-640x360.jpg",
+      "publishedAt": "2026-12-10T22:30:38Z",
+      "scheduledStart": "2026-12-10T22:30:38Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UChVGiG7IM7jVr6D5Ub3nouA",
+          "name": "Aster Inoru",
+          "kind": "virtual",
+          "region": "sea"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 1,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:22.152Z",
+      "updatedAt": "2026-12-11T01:09:22.152Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
       "id": "316433996393",
       "platform": "twitch",
       "url": "https://twitch.tv/czamid",
@@ -164,9 +258,9 @@
       "publishedAt": "2026-12-10T07:57:09Z",
       "scheduledStart": "2026-12-10T07:57:09Z",
       "actualStart": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "live",
+      "actualEnd": "2026-12-11T01:09:34.822Z",
+      "duration": 61945,
+      "status": "past",
       "category": "live",
       "songTitle": null,
       "originalArtist": null,
@@ -186,7 +280,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-12-10T07:51:37.117Z",
-      "updatedAt": "2026-12-10T07:51:37.117Z",
+      "updatedAt": "2026-12-11T01:09:34.822Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

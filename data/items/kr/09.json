@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:19:23.592Z",
+  "generatedAt": "2026-12-11T01:35:36.498Z",
   "items": [
     {
       "id": "_37RmrAAAbg",
@@ -46,6 +46,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:21.011Z",
       "updatedAt": "2026-12-05T09:34:33.139Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "318064153207",
+      "platform": "twitch",
+      "url": "https://twitch.tv/rielle_vt",
+      "type": "live",
+      "channelId": "UCOUSEYGfRDOO8SNEYIN8u0g",
+      "channelName": "리엘 리프",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "unknown",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "TGA + FF7R",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rielle_vt-640x360.jpg",
+      "publishedAt": "2026-12-11T00:44:36Z",
+      "scheduledStart": "2026-12-11T00:44:36Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCOUSEYGfRDOO8SNEYIN8u0g",
+          "name": "리엘 리프",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 10,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:29.237Z",
+      "updatedAt": "2026-12-11T01:09:29.237Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

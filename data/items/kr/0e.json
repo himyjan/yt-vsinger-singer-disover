@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:47:07.663Z",
+  "generatedAt": "2026-12-11T01:35:36.498Z",
   "items": [
     {
       "id": "3QIDwnVt1d0",
@@ -46,6 +46,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:23.042Z",
       "updatedAt": "2026-11-28T04:54:08.843Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "321543959774",
+      "platform": "twitch",
+      "url": "https://twitch.tv/briarbrightsoul",
+      "type": "live",
+      "channelId": "UCyfpQt69IUeJnRQmJAsAJSQ",
+      "channelName": "Briar Brightsoul",
+      "channelKind": "virtual",
+      "region": "kr",
+      "gender": "female",
+      "languages": [
+        "ko"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "it's beginning to look alot like crisis~ | Pixie Holiday Special!!",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_briarbrightsoul-640x360.jpg",
+      "publishedAt": "2026-12-10T23:56:56Z",
+      "scheduledStart": "2026-12-10T23:56:56Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCyfpQt69IUeJnRQmJAsAJSQ",
+          "name": "Briar Brightsoul",
+          "kind": "virtual",
+          "region": "kr"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 15,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:22.152Z",
+      "updatedAt": "2026-12-11T01:09:22.152Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

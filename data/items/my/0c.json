@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:53:11.818Z",
+  "generatedAt": "2026-12-11T01:35:36.498Z",
   "items": [
     {
       "id": "fkAey7fsBk0",
@@ -46,6 +46,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:25.311Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316459022058",
+      "platform": "twitch",
+      "url": "https://twitch.tv/hybridstew",
+      "type": "live",
+      "channelId": "UCUcQHMD9zDU2J-pQsnTR8gg",
+      "channelName": "HybridStew",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "male",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "SONIC NEWS? + THE GAME AWARDS! | Caption available | !youtube !burn",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hybridstew-640x360.jpg",
+      "publishedAt": "2026-12-10T23:36:05Z",
+      "scheduledStart": "2026-12-10T23:36:05Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCUcQHMD9zDU2J-pQsnTR8gg",
+          "name": "HybridStew",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 4,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:47.030Z",
+      "updatedAt": "2026-12-11T01:09:47.030Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },

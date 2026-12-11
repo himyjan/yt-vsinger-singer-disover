@@ -1,7 +1,101 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:19:23.592Z",
+  "generatedAt": "2026-12-11T01:35:36.498Z",
   "items": [
+    {
+      "id": "316409311976",
+      "platform": "twitch",
+      "url": "https://twitch.tv/wyocavt",
+      "type": "live",
+      "channelId": "UCLJo4tWHsXhkPtXhURqT1NQ",
+      "channelName": "wyocaVT",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "female",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "【THE GAME AWARDS 2026】good morning【wyoca／vtuber】",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wyocavt-640x360.jpg",
+      "publishedAt": "2026-12-11T01:01:34Z",
+      "scheduledStart": "2026-12-11T01:01:34Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCLJo4tWHsXhkPtXhURqT1NQ",
+          "name": "wyocaVT",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 5,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:47.030Z",
+      "updatedAt": "2026-12-11T01:09:47.030Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "316436532841",
+      "platform": "twitch",
+      "url": "https://twitch.tv/adc_vr",
+      "type": "live",
+      "channelId": "UC9wV7Px6V6cW3cUMJdCkGlQ",
+      "channelName": "ADC Vr",
+      "channelKind": "virtual",
+      "region": "my",
+      "gender": "unknown",
+      "languages": [
+        "ms"
+      ],
+      "isAi": false,
+      "variant": "unknown",
+      "title": "okay so now what ? !merch !gg",
+      "description": null,
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_adc_vr-640x360.jpg",
+      "publishedAt": "2026-12-10T20:49:11Z",
+      "scheduledStart": "2026-12-10T20:49:11Z",
+      "actualStart": null,
+      "actualEnd": null,
+      "duration": null,
+      "status": "live",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC9wV7Px6V6cW3cUMJdCkGlQ",
+          "name": "ADC Vr",
+          "kind": "virtual",
+          "region": "my"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": 98,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-11T01:09:52.353Z",
+      "updatedAt": "2026-12-11T01:09:52.353Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
     {
       "id": "316430952041",
       "platform": "twitch",

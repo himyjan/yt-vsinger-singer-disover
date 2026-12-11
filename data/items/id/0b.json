@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:19:23.592Z",
+  "generatedAt": "2026-12-11T01:35:36.498Z",
   "items": [
     {
       "id": "5hh8qq0qeG8",
@@ -46,6 +46,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:19.448Z",
       "updatedAt": "2026-11-30T11:07:45.603Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "MHQnMp4Bgkk",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UC4LT5kMlvqTXll4Gu-r9XZg",
+      "channelName": "Ruki Yahea V-Doctor",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "male",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "male_vtuber",
+      "title": "WEEKLY SCHEDULE 21 - 27 SEPTEMBER 2026",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/MHQnMp4Bgkk/hq720.jpg",
+      "publishedAt": "2028-01-30T17:00:00.000Z",
+      "scheduledStart": "2028-01-30T17:00:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-11T01:09:24.812Z",
+      "duration": -35913036,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": "WEEKLY SCHEDULE 21",
+      "originalArtist": "27 SEPTEMBER 2026",
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UC4LT5kMlvqTXll4Gu-r9XZg",
+          "name": "Ruki Yahea V-Doctor",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:27.340Z",
+      "updatedAt": "2026-12-11T01:09:24.812Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -187,6 +234,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
       "updatedAt": "2026-12-04T09:08:31.393Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "DpFaPvdm6Wg",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCA7tDob1IQiKWXnGktjPKQA",
+      "channelName": "Noemi Hestia",
+      "channelKind": "virtual",
+      "region": "id",
+      "gender": "female",
+      "languages": [
+        "id"
+      ],
+      "isAi": false,
+      "variant": "female_vtuber",
+      "title": "3rd Anniversary 🩵🕊️",
+      "description": null,
+      "thumbnail": null,
+      "publishedAt": "2026-12-11T01:09:24.812Z",
+      "scheduledStart": null,
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-11T01:09:24.812Z",
+      "duration": 0,
+      "status": "past",
+      "category": "live",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCA7tDob1IQiKWXnGktjPKQA",
+          "name": "Noemi Hestia",
+          "kind": "virtual",
+          "region": "id"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-12-02T14:05:20.592Z",
+      "updatedAt": "2026-12-11T01:09:24.812Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1132,11 +1226,11 @@
       "lastDetailsFetchedAt": null
     },
     {
-      "id": "DpFaPvdm6Wg",
+      "id": "AD6abD6VJEg",
       "platform": "youtube",
       "type": "live",
-      "channelId": "UCA7tDob1IQiKWXnGktjPKQA",
-      "channelName": "Noemi Hestia",
+      "channelId": "UCH70mNUubnf436bPKxX0HIA",
+      "channelName": "KuroIchigo",
       "channelKind": "virtual",
       "region": "id",
       "gender": "female",
@@ -1145,7 +1239,7 @@
       ],
       "isAi": false,
       "variant": "female_vtuber",
-      "title": "3rd Anniversary 🩵🕊️",
+      "title": "【VTUBER INDONESIA】Lessgooo kita lanjuuut~【KuroKomis Stream】",
       "description": null,
       "thumbnail": null,
       "publishedAt": null,
@@ -1154,15 +1248,15 @@
       "isMember": null,
       "actualEnd": null,
       "duration": null,
-      "status": "live",
-      "category": "live",
+      "status": "upcoming",
+      "category": "premiere",
       "songTitle": null,
       "originalArtist": null,
       "isCollab": false,
       "collaborators": [
         {
-          "channelId": "UCA7tDob1IQiKWXnGktjPKQA",
-          "name": "Noemi Hestia",
+          "channelId": "UCH70mNUubnf436bPKxX0HIA",
+          "name": "KuroIchigo",
           "kind": "virtual",
           "region": "id"
         }
@@ -1173,8 +1267,8 @@
       "likeCount": null,
       "concurrentViewers": null,
       "source": "api",
-      "addedAt": "2026-12-02T14:05:20.592Z",
-      "updatedAt": "2026-12-02T14:05:20.592Z",
+      "addedAt": "2026-12-11T01:09:34.822Z",
+      "updatedAt": "2026-12-11T01:09:34.822Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -1222,53 +1316,6 @@
       "source": "api",
       "addedAt": "2026-12-09T04:19:14.542Z",
       "updatedAt": "2026-12-09T18:17:24.098Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "MHQnMp4Bgkk",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UC4LT5kMlvqTXll4Gu-r9XZg",
-      "channelName": "Ruki Yahea V-Doctor",
-      "channelKind": "virtual",
-      "region": "id",
-      "gender": "male",
-      "languages": [
-        "id"
-      ],
-      "isAi": false,
-      "variant": "male_vtuber",
-      "title": "WEEKLY SCHEDULE 21 - 27 SEPTEMBER 2026",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/MHQnMp4Bgkk/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2028-01-30T17:00:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": "WEEKLY SCHEDULE 21",
-      "originalArtist": "27 SEPTEMBER 2026",
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UC4LT5kMlvqTXll4Gu-r9XZg",
-          "name": "Ruki Yahea V-Doctor",
-          "kind": "virtual",
-          "region": "id"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-11-30T01:53:11.621Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }

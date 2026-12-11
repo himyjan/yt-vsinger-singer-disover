@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:19:23.592Z",
+  "generatedAt": "2026-12-11T01:35:36.498Z",
   "items": [
     {
       "id": "kRBi4XhldrM",
@@ -187,6 +187,53 @@
       "source": "api",
       "addedAt": "2026-10-31T03:16:24.029Z",
       "updatedAt": "2026-11-26T23:49:36.908Z",
+      "lastItemsFetchedAt": null,
+      "lastDetailsFetchedAt": null
+    },
+    {
+      "id": "m5XFPHdur3k",
+      "platform": "youtube",
+      "type": "live",
+      "channelId": "UCZpo0q67hgB0b6U7EEF9uTg",
+      "channelName": "黑澤 Kurosawa Ch.",
+      "channelKind": "virtual",
+      "region": "hk",
+      "gender": "unknown",
+      "languages": [
+        "yue"
+      ],
+      "isAi": false,
+      "variant": "vtuber",
+      "title": "【#96帰沢部】野生盧亭出沒注意🐟🐟🐟【黑澤 ⧔ 香港vtuber】",
+      "description": null,
+      "thumbnail": "https://i.ytimg.com/vi/m5XFPHdur3k/hq720.jpg",
+      "publishedAt": "2027-05-30T14:00:00.000Z",
+      "scheduledStart": "2027-05-30T14:00:00.000Z",
+      "actualStart": null,
+      "isMember": null,
+      "actualEnd": "2026-12-11T01:09:24.812Z",
+      "duration": -14734236,
+      "status": "past",
+      "category": "premiere",
+      "songTitle": null,
+      "originalArtist": null,
+      "isCollab": false,
+      "collaborators": [
+        {
+          "channelId": "UCZpo0q67hgB0b6U7EEF9uTg",
+          "name": "黑澤 Kurosawa Ch.",
+          "kind": "virtual",
+          "region": "hk"
+        }
+      ],
+      "isAcoustic": false,
+      "tags": [],
+      "viewCount": null,
+      "likeCount": null,
+      "concurrentViewers": null,
+      "source": "api",
+      "addedAt": "2026-10-31T03:16:27.340Z",
+      "updatedAt": "2026-12-11T01:09:24.812Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     },
@@ -981,54 +1028,7 @@
       "concurrentViewers": null,
       "source": "api",
       "addedAt": "2026-10-31T03:16:20.256Z",
-      "updatedAt": "2026-12-10T07:51:21.776Z",
-      "lastItemsFetchedAt": null,
-      "lastDetailsFetchedAt": null
-    },
-    {
-      "id": "m5XFPHdur3k",
-      "platform": "youtube",
-      "type": "live",
-      "channelId": "UCZpo0q67hgB0b6U7EEF9uTg",
-      "channelName": "黑澤 Kurosawa Ch.",
-      "channelKind": "virtual",
-      "region": "hk",
-      "gender": "unknown",
-      "languages": [
-        "yue"
-      ],
-      "isAi": false,
-      "variant": "vtuber",
-      "title": "【#96帰沢部】野生盧亭出沒注意🐟🐟🐟【黑澤 ⧔ 香港vtuber】",
-      "description": null,
-      "thumbnail": "https://i.ytimg.com/vi/m5XFPHdur3k/hq720.jpg",
-      "publishedAt": null,
-      "scheduledStart": "2027-05-30T14:00:00.000Z",
-      "actualStart": null,
-      "isMember": null,
-      "actualEnd": null,
-      "duration": null,
-      "status": "upcoming",
-      "category": "premiere",
-      "songTitle": null,
-      "originalArtist": null,
-      "isCollab": false,
-      "collaborators": [
-        {
-          "channelId": "UCZpo0q67hgB0b6U7EEF9uTg",
-          "name": "黑澤 Kurosawa Ch.",
-          "kind": "virtual",
-          "region": "hk"
-        }
-      ],
-      "isAcoustic": false,
-      "tags": [],
-      "viewCount": null,
-      "likeCount": null,
-      "concurrentViewers": null,
-      "source": "api",
-      "addedAt": "2026-10-31T03:16:27.340Z",
-      "updatedAt": "2026-12-08T19:28:12.731Z",
+      "updatedAt": "2026-12-11T01:09:52.353Z",
       "lastItemsFetchedAt": null,
       "lastDetailsFetchedAt": null
     }
